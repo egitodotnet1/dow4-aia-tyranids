@@ -6,7 +6,13 @@ Gaunt broods, Synapse creatures and living artillery for Dawn of War IV, drawn f
 
 [AI Apocalypse](https://github.com/egitodotnet1/dow4-ai-apocalypse) · [Companion faction · Eldar](https://github.com/egitodotnet1/dow4-aia-eldar) · [Credits](CREDITS.md) · [Build guide](Workshop/Docs/Build.md)
 
-## What’s ready
+## Trygon and Tervigon
+
+[View the two conversions](https://github.com/egitodotnet1/dow4-ai-apocalypse/tree/reserve-0.1.0/Workshop/Reserve/) or [download the shared four-model viewer](https://github.com/egitodotnet1/dow4-ai-apocalypse/releases/download/reserve-0.1.0/AIA-Workshop-Reserve-01.zip). The reserve adds 95 skeletal clips for this faction. Extract the ZIP outside the game and open `Workshop/Reserve/Review.html`. Use the [Trygon files](https://github.com/egitodotnet1/dow4-ai-apocalypse/tree/reserve-0.1.0/Workshop/Reserve/tyranids_trygon) or the [Tervigon files](https://github.com/egitodotnet1/dow4-ai-apocalypse/tree/reserve-0.1.0/Workshop/Reserve/tyranids_carnifex_tervigon) for individual GLBs and textures.
+
+The reserve is an offline art preview. It leaves the .6 unit list and recruitment unchanged.
+
+## What’s ready in .6
 
 The workshop includes 20 GLBs, including 18 base actors and two equipment files, 580 named clips and seven finished building meshes. The [roster table](docs/roster.tsv) covers **28 squads and 18 buildings**. Open `index.html` after extraction for a searchable comparison of prices, producers, prerequisites, portraits and renders.
 
