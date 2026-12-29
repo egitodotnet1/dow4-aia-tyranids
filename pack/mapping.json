@@ -1,0 +1,1081 @@
+{
+  "stages": {
+    "recruit": "Training entry",
+    "building": "Building visual",
+    "definition": "Definition only",
+    "model": "Model review",
+    "source": "Roster only"
+  },
+  "records": [
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_biovores.lua",
+      "name": "Biovores",
+      "entity": "ebps/races/tyranids/troops/tyranids_biovores.lua",
+      "ref": "Biovore",
+      "kind": "squad",
+      "stage": "model",
+      "group": "Support",
+      "squad": 0.0,
+      "support": 3.0,
+      "producers": [
+        {
+          "label": "Brood Hive",
+          "ref": "warrior_hive",
+          "slot": "squad_04"
+        }
+      ],
+      "image": "docs/units/Biovore.png",
+      "modelHash": "5b124602252aadd5f77190ce524563ed83a95284ac620f1c45b7377c2bea3246",
+      "sha": "383f6c3ae03fa7847397df931190d8617d53de337a06cb081e48710fcc2a4e9f",
+      "entitySha": "70b0a030aa5a5307cefbfadd29d13163a201d91e858dfcc29327b3e3ac3d01b7"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_broodlord.lua",
+      "name": "Broodlord",
+      "entity": "ebps/races/tyranids/troops/tyranids_broodlord.lua",
+      "ref": "tyranids_squad_broodlord",
+      "kind": "squad",
+      "stage": "source",
+      "squad": 6.0,
+      "support": 0.0,
+      "producers": [
+        {
+          "label": "Brood Hive",
+          "ref": "warrior_hive",
+          "slot": "squad_07"
+        }
+      ],
+      "sha": "7d557209a161b4cec97fa7c07346aa6ac4e292074528bbf18c9935dc28a9fa7e",
+      "entitySha": "77c9f301a3c26801e66342af40b49e8fa53cfa8562eb8c6c6323ac523365a06c"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_broodlord_commander.lua",
+      "name": "Vectori Broodlord",
+      "entity": "ebps/races/tyranids/troops/tyranids_broodlord_commander.lua",
+      "ref": "BroodlordCommander",
+      "kind": "squad",
+      "stage": "definition",
+      "group": "Promotion",
+      "host": "unit_tyr_vectori_broodlord",
+      "template": "unit_adm_sicarian_blades_default",
+      "declaredCap": null,
+      "donorCap": 5,
+      "squad": 0.0,
+      "support": 0.0,
+      "menus": [],
+      "producers": [
+        {
+          "label": "Hive Spire",
+          "ref": "hq",
+          "slot": "squad_03"
+        }
+      ],
+      "image": "docs/units/BroodlordCommander.png",
+      "card": "docs/cards/BroodlordCommander.png",
+      "modelHash": "3aed733e27aceb2eecd05ff922c96dcc5da67af52205b88eeaab0fd9d7714d42",
+      "sha": "e877727c1ae985f170dc85b4ff7d68dc9b631c028a3da821c43840d9cea0174e",
+      "entitySha": "384e1220966680fa12e479c4bf32dec34d72151561067a8e1bfbf11ba44e114d"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_carnifex.lua",
+      "name": "Carnifex",
+      "entity": "ebps/races/tyranids/troops/tyranids_carnifex.lua",
+      "ref": "Carnifex",
+      "kind": "squad",
+      "stage": "definition",
+      "group": "Heavy",
+      "host": "unit_tyr_carnifex",
+      "template": "unit_adm_sicarian_blades_default",
+      "declaredCap": null,
+      "donorCap": 5,
+      "squad": 0.0,
+      "support": 4.0,
+      "menus": [],
+      "producers": [
+        {
+          "label": "Carnifex Chamber",
+          "ref": "carnifex_hive",
+          "slot": "squad_03"
+        }
+      ],
+      "image": "docs/units/Carnifex.png",
+      "card": "docs/cards/Carnifex.png",
+      "modelHash": "91bd0ee8803f088e9f06b50b4f137476ec050766b0a61f3e0e9ade3148846e90",
+      "sha": "71aa2a3321f29ee3bd9f2f7c71d1b279bc41632ddb7737ebf517ffe42550eb04",
+      "entitySha": "8be66ffa4d39335f9ac0d7a7819632fbed92327d1a4e304b8a80020ea3fcae40"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_carnifex_khazi.lua",
+      "name": "Hellfex (Carnifex)",
+      "entity": "ebps/races/tyranids/troops/tyranids_carnifex_khazi.lua",
+      "ref": "tyranids_squad_carnifex_khazi",
+      "kind": "squad",
+      "stage": "source",
+      "squad": 0.0,
+      "support": 2.0,
+      "producers": [
+        {
+          "label": "Carnifex Chamber",
+          "ref": "carnifex_hive",
+          "slot": "squad_01"
+        }
+      ],
+      "sha": "241218bdf1226175fff9cce584d5ba1fbc4b167c209201aadfe20bb4798dda0e",
+      "entitySha": "7ef89222dd4405cd12ad25176d27e3babd80f2c3739d8b155548b495c84a2b78"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_carnifex_skiller.lua",
+      "name": "Screamer Killer (Carnifex)",
+      "entity": "ebps/races/tyranids/troops/tyranids_carnifex_skiller.lua",
+      "ref": "tyranids_squad_carnifex_skiller",
+      "kind": "squad",
+      "stage": "source",
+      "squad": 0.0,
+      "support": 2.0,
+      "producers": [
+        {
+          "label": "Carnifex Chamber",
+          "ref": "carnifex_hive",
+          "slot": "squad_02"
+        }
+      ],
+      "sha": "32bdb7e3dcd66074812ae7125a7e03ccaabb28bc48c95bf9268f882fe8c4879e",
+      "entitySha": "26dd7428f779dd6070440a1d8234756baf4d425572fbd3ceee3ae6938cd9d391"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_carnifex_tervigon.lua",
+      "name": "Tervigon (Carnifex)",
+      "entity": "ebps/races/tyranids/troops/tyranids_carnifex_tervigon.lua",
+      "ref": "tyranids_squad_carnifex_tervigon",
+      "kind": "squad",
+      "stage": "source",
+      "squad": 0.0,
+      "support": 0.0,
+      "producers": [
+        {
+          "label": "Tunnel Warrens",
+          "ref": "tyranids_relic_hive",
+          "slot": "squad_03"
+        }
+      ],
+      "sha": "def090d993ceb08dd76c419000042606f39c3950d28787a647281593e8bd7b12",
+      "entitySha": "2a96b1511ba3483a6a1282f211a1c855ebec73305c058134206ba9614370337a"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_carnifex_uber.lua",
+      "name": "Uberfex (Carnifex)",
+      "entity": "ebps/races/tyranids/troops/tyranids_carnifex_uber.lua",
+      "ref": "tyranids_squad_carnifex_uber",
+      "kind": "squad",
+      "stage": "source",
+      "squad": 0.0,
+      "support": 0.0,
+      "producers": [
+        {
+          "label": "Tunnel Warrens",
+          "ref": "tyranids_relic_hive",
+          "slot": "squad_02"
+        }
+      ],
+      "sha": "a8544938d058ae147ec464d4432924206c506f09e0087d746f72306a2d9c649b",
+      "entitySha": "05c6930d78f4bcaa6b289bf87725c634e589a95f6689a3221d5ca7c1e21bbe25"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_gargoyle.lua",
+      "name": "Gargoyles",
+      "entity": "ebps/races/tyranids/troops/tyranids_gargoyle.lua",
+      "ref": "Gargoyle",
+      "kind": "squad",
+      "stage": "model",
+      "group": "Support",
+      "squad": 2.0,
+      "support": 0.0,
+      "producers": [
+        {
+          "label": "Gaunt Hive",
+          "ref": "gaunt_hive",
+          "slot": "squad_05"
+        }
+      ],
+      "image": "docs/units/Gargoyle.png",
+      "modelHash": "c6acc9c5b68bc315c2f4dad7000460ae733cdc332987be0b8249e0d6ef24e04c",
+      "sha": "b0642b742e415e04dbf7b9b1284f9ad5bf860b98c32e5f0fb46960b6b40f4980",
+      "entitySha": "872b9ad297704d9de4f61eb220a5981a7dc585361077382e71e9670801c2ee85"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_genestealer.lua",
+      "name": "Genestealers",
+      "entity": "ebps/races/tyranids/troops/tyranids_genestealer.lua",
+      "ref": "Genestealer",
+      "kind": "squad",
+      "stage": "definition",
+      "group": "Elites",
+      "host": "unit_tyr_genestealers",
+      "template": "unit_adm_sicarian_blades_default",
+      "declaredCap": 3,
+      "donorCap": 5,
+      "squad": 3.0,
+      "support": 0.0,
+      "menus": [],
+      "producers": [
+        {
+          "label": "Brood Hive",
+          "ref": "warrior_hive",
+          "slot": "squad_05"
+        }
+      ],
+      "image": "docs/units/Genestealer.png",
+      "card": "docs/cards/Genestealer.png",
+      "modelHash": "38c9df5cd26f653feaa3884ac4ba85bfecc20c378a81b6eaa6b6b2a56f0103b5",
+      "sha": "fc110cb5f5f9c80d5f07e209a124050154e53d0fbdf79a5655194ef9a4ba691e",
+      "entitySha": "a1968ca724c3db6587d3a538996613e8eecb2356dc814923ba1eb04636bb492e"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_hierophant.lua",
+      "name": "Hierophant Bio Titan",
+      "entity": "ebps/races/tyranids/troops/tyranids_hierophant.lua",
+      "ref": "tyranids_squad_hierophant",
+      "kind": "squad",
+      "stage": "source",
+      "squad": 0.0,
+      "support": 0.0,
+      "producers": [
+        {
+          "label": "Assimilation Chamber",
+          "ref": "tyranids_biotitan_hive",
+          "slot": "squad_03"
+        }
+      ],
+      "sha": "c2442a776cac75dfd5c072d542da3182aed4807db0981dbd088354626f7af24e",
+      "entitySha": "1038d544f0d4e3b55565326eb140e0c3251b927ca9b5025095b130f40ea4ea37"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_hive_tyrant.lua",
+      "name": "Hive Tyrant",
+      "entity": "ebps/races/tyranids/troops/tyranids_hive_tyrant.lua",
+      "ref": "HiveTyrant",
+      "kind": "squad",
+      "stage": "definition",
+      "group": "Command",
+      "host": "unit_tyr_hive_tyrant",
+      "template": "unit_adm_sicarian_blades_default",
+      "declaredCap": null,
+      "donorCap": 5,
+      "squad": 0.0,
+      "support": 0.0,
+      "menus": [],
+      "producers": [
+        {
+          "label": "Hive Spire",
+          "ref": "hq",
+          "slot": "squad_05"
+        }
+      ],
+      "image": "docs/units/HiveTyrant.png",
+      "card": "docs/cards/HiveTyrant.png",
+      "modelHash": "ed613769375c0ad88aa8366ae6122778690d1d6f6d2aaa43c6be39a35cd3015b",
+      "sha": "7f768ea3192d730245f49a5a11b3568cbf95d80f69b13c2b870b62a307bde0b3",
+      "entitySha": "8405c59e351fe4f094f1a23a97000f0a01fa22f33483c15a62b262faf9f9bedb"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_hormagaunt.lua",
+      "name": "Hormagaunt",
+      "entity": "ebps/races/tyranids/troops/tyranids_hormagaunt.lua",
+      "ref": "HormagauntUA",
+      "kind": "squad",
+      "stage": "recruit",
+      "group": "Compatibility",
+      "host": "unit_tyr_hormagaunt",
+      "template": "unit_adm_sicarian_blades_default",
+      "declaredCap": 2,
+      "donorCap": 5,
+      "squad": 2.0,
+      "support": 0.0,
+      "menus": [
+        "bdg_tyr_gaunt_hive_s1"
+      ],
+      "producers": [
+        {
+          "label": "Gaunt Hive",
+          "ref": "gaunt_hive",
+          "slot": "squad_03"
+        }
+      ],
+      "image": "docs/units/HormagauntUA.png",
+      "card": "docs/cards/HormagauntUA.png",
+      "modelHash": "96876adf76c155b4aa284dffa1e0b76c0efad1006130d3abbb1d9b5833be22d0",
+      "sha": "136fa83e797011116f44f04791b746572cdd2aa9bbc20c7697b91620c77343c3",
+      "entitySha": "9b959e23425c9de78380ccaf1248e78306d39cb3c51dbf6815da4e1013c179bc"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_lictor.lua",
+      "name": "Lictor",
+      "entity": "ebps/races/tyranids/troops/tyranids_lictor.lua",
+      "ref": "Lictor",
+      "kind": "squad",
+      "stage": "definition",
+      "group": "Elites",
+      "host": "unit_tyr_lictor",
+      "template": "unit_adm_sicarian_blades_default",
+      "declaredCap": 1,
+      "donorCap": 5,
+      "squad": 1.0,
+      "support": 0.0,
+      "menus": [],
+      "producers": [
+        {
+          "label": "Brood Hive",
+          "ref": "warrior_hive",
+          "slot": "squad_01"
+        }
+      ],
+      "image": "docs/units/Lictor.png",
+      "card": "docs/cards/Lictor.png",
+      "modelHash": "6128bae9620bc6039d4cf7157ea2187e2afe1a585ac32bd2f1158a69ad2d439a",
+      "sha": "a8315277f0d5f14e8bc97a90cfa12d4c541c715194ff174cff657de8634636af",
+      "entitySha": "87609ecedf8c6900270c36ccd6f43520b125ef935c901f2f020604b9c7125fbf"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_lictor_alpha.lua",
+      "name": "Lictor Alpha",
+      "entity": "ebps/races/tyranids/troops/tyranids_lictor_alpha.lua",
+      "ref": "tyranids_squad_lictor_alpha",
+      "kind": "squad",
+      "stage": "source",
+      "squad": 0.0,
+      "support": 0.0,
+      "producers": [
+        {
+          "label": "Brood Hive",
+          "ref": "warrior_hive",
+          "slot": "squad_08"
+        }
+      ],
+      "sha": "4cff1361e5e7710b7c8479cf3235586921938fd10d0f4270926862bc050e3ac4",
+      "entitySha": "433de88d9d8100053468f679f2fa408861a30b4effe1d0b3d3dc3680e56fba2c"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_neuranthropes.lua",
+      "name": "Neuranthrope",
+      "entity": "ebps/races/tyranids/troops/tyranids_neuranthrope.lua",
+      "ref": "tyranids_squad_neuranthropes",
+      "kind": "squad",
+      "stage": "source",
+      "squad": 0.0,
+      "support": 0.0,
+      "producers": [
+        {
+          "label": "Hive Spire",
+          "ref": "hq",
+          "slot": "squad_06"
+        }
+      ],
+      "sha": "4a051743f9453ba916a8796178f2179b8ae467eb2c1f3427d2d46b8fc45424b9",
+      "entitySha": "a66bbea8339065c08da3b54d9a70b67fa1832708113dce76b054a76c6f5b3467"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_ravener.lua",
+      "name": "Ravener",
+      "entity": "ebps/races/tyranids/troops/tyranids_ravener.lua",
+      "ref": "Ravener",
+      "kind": "squad",
+      "stage": "definition",
+      "group": "Vanguard",
+      "host": "unit_tyr_ravener",
+      "template": "unit_adm_sicarian_blades_default",
+      "declaredCap": 2,
+      "donorCap": 5,
+      "squad": 2.0,
+      "support": 0.0,
+      "menus": [],
+      "producers": [
+        {
+          "label": "Brood Hive",
+          "ref": "warrior_hive",
+          "slot": "squad_02"
+        }
+      ],
+      "image": "docs/units/Ravener.png",
+      "card": "docs/cards/Ravener.png",
+      "modelHash": "ced9a478829f39a65afa7eb5f8c4e2c94eea986b91102f3b96331269783ef126",
+      "sha": "9420ebaf6a6d4b3ee299d34d616f7ba543c7a5ad443438d66aeb9599f7473f69",
+      "entitySha": "38a3a1e0fe365f953dcf0175a03643ce2a02cb2267772631c6ec068f43a55ebe"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_ripperswarm.lua",
+      "name": "Ripper Swarm",
+      "entity": "ebps/races/tyranids/troops/tyranids_ripperswarm.lua",
+      "ref": "RipperSwarm",
+      "kind": "squad",
+      "stage": "recruit",
+      "group": "Compatibility",
+      "host": "unit_tyr_ripperswarm",
+      "template": "unit_nec_scarabs_standard_default",
+      "declaredCap": null,
+      "donorCap": 5,
+      "squad": 0.0,
+      "support": 0.0,
+      "menus": [
+        "bdg_tyr_hq_s1"
+      ],
+      "producers": [
+        {
+          "label": "Hive Spire",
+          "ref": "hq",
+          "slot": "squad_04"
+        }
+      ],
+      "image": "docs/units/RipperSwarm.png",
+      "card": "docs/cards/RipperSwarm.png",
+      "modelHash": "c3df488110bb478eb10ce69fd8fa222fa19f426e8597fe7eb166502db2898c5f",
+      "sha": "93988c1d6b659623202c93a2493c5f18ac2b571e1269758f3c67686a559c3269",
+      "entitySha": "56433cf2840c299bd7fbaffdf8020a86e8d4db10d9476cc66be573a8b8573c64"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_spinegaunt.lua",
+      "name": "Spinegaunt",
+      "entity": "ebps/races/tyranids/troops/tyranids_spinegaunt.lua",
+      "ref": "Spinegaunt",
+      "kind": "squad",
+      "stage": "recruit",
+      "group": "Compatibility",
+      "host": "unit_tyr_spinegaunt",
+      "template": "unit_imp_guardsman_lasgun_default",
+      "declaredCap": 2,
+      "donorCap": 2,
+      "squad": 2.0,
+      "support": 0.0,
+      "menus": [
+        "bdg_tyr_hq_s1",
+        "bdg_tyr_gaunt_hive_s1"
+      ],
+      "producers": [
+        {
+          "label": "Gaunt Hive",
+          "ref": "gaunt_hive",
+          "slot": "squad_01"
+        },
+        {
+          "label": "Hive Spire",
+          "ref": "hq",
+          "slot": "squad_01"
+        }
+      ],
+      "image": "docs/units/Spinegaunt.png",
+      "card": "docs/cards/Spinegaunt.png",
+      "modelHash": "1fde799c7830f8521cc3834fed995bf3451a64d214ea1b3fee23a345d8041aba",
+      "sha": "70aeb84898fd7b885d3341eabcca3727705d5ad3c680a5e0bdb2270fc9c1f7e4",
+      "entitySha": "5d57d2d7447e404f2f9a334f60aa907743af92ec88f610f7de5accc32c74f7ea"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_spore_cluster.lua",
+      "name": "Spore Cluster",
+      "entity": "ebps/races/tyranids/troops/tyranids_spore_cluster.lua",
+      "ref": "SporeCluster",
+      "kind": "squad",
+      "stage": "definition",
+      "group": "Promotion",
+      "host": "unit_tyr_spore_cluster",
+      "template": "unit_nec_scarabs_standard_default",
+      "declaredCap": 2,
+      "donorCap": 5,
+      "squad": 2.0,
+      "support": 0.0,
+      "menus": [],
+      "producers": [
+        {
+          "label": "Gaunt Hive",
+          "ref": "gaunt_hive",
+          "slot": "squad_04"
+        }
+      ],
+      "image": "docs/units/SporeCluster.png",
+      "card": "docs/cards/SporeCluster.png",
+      "modelHash": "b0c3b0b8b0b41493db4dfa9d64fa947df08c277d571b1bcec8b0850701f1c58c",
+      "sha": "e5942e68c8430689bb34015d945e13b99c310bcec46ee270bea26b390e56f4df",
+      "entitySha": "227446b494f3a22aeaff8fa6c38607af9530a7e73a920c6612f177e9d81f6520"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_spore_cluster_spam.lua",
+      "name": "Spore Cluster alternate",
+      "entity": "ebps/races/tyranids/troops/tyranids_spore_cluster_spam.lua",
+      "ref": "tyranids_squad_spore_cluster_spam",
+      "kind": "squad",
+      "stage": "source",
+      "squad": 0.0,
+      "support": 0.0,
+      "producers": [
+        {
+          "label": "Turret",
+          "ref": "tyranids_turret",
+          "slot": "squad_01"
+        },
+        {
+          "label": "Bio Acid Hive Node",
+          "ref": "tyranids_turret_bioacid",
+          "slot": "squad_01"
+        },
+        {
+          "label": "Bio Acid Hive Node",
+          "ref": "tyranids_turret_bioacid_cap",
+          "slot": "squad_01"
+        },
+        {
+          "label": "Turret cap variant",
+          "ref": "tyranids_turret_cap",
+          "slot": "squad_01"
+        }
+      ],
+      "sha": "7ff865519004927ed19e9037f4a28ec21f1f94f43bf2e6dd72926cf196f6d40c",
+      "entitySha": "963cd3ea80878404f1e623bfb9437cb9747b12dd6b2df01629da76d6814f38ca"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_swarmlord.lua",
+      "name": "Swarmlord",
+      "entity": "ebps/races/tyranids/troops/tyranids_swarmlord.lua",
+      "ref": "tyranids_squad_swarmlord",
+      "kind": "squad",
+      "stage": "source",
+      "squad": 0.0,
+      "support": 0.0,
+      "producers": [
+        {
+          "label": "Hive Spire",
+          "ref": "hq",
+          "slot": "squad_07"
+        }
+      ],
+      "sha": "ca8afe03fcbc0355d31c1282b170c3f261bc79ec66878b6cd0dfa6b6e4ec8499",
+      "entitySha": "355bb8e486fc59f8dff28d4551375c45b609dd856248e39b7009ea03d1b9c90c"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_termagant.lua",
+      "name": "Termagant",
+      "entity": "ebps/races/tyranids/troops/tyranids_termagant.lua",
+      "ref": "TermagantUA",
+      "kind": "squad",
+      "stage": "recruit",
+      "group": "Compatibility",
+      "host": "unit_tyr_termagant",
+      "template": "unit_imp_guardsman_lasgun_default",
+      "declaredCap": 2,
+      "donorCap": 2,
+      "squad": 2.0,
+      "support": 0.0,
+      "menus": [
+        "bdg_tyr_gaunt_hive_s1"
+      ],
+      "producers": [
+        {
+          "label": "Gaunt Hive",
+          "ref": "gaunt_hive",
+          "slot": "squad_02"
+        }
+      ],
+      "image": "docs/units/TermagantUA.png",
+      "card": "docs/cards/TermagantUA.png",
+      "modelHash": "17d8cfe69d275a9a4f3c4c181934405c3d7c4c45ac0e350511acf4b18c73af1d",
+      "sha": "ffb981f1e52a474a3cbff6d4b643a8ac104bb24af0da43d2a2daf76136db21ad",
+      "entitySha": "f1e1c351992bc99a833cbcd126f13e2e84f8ff1fff2e6c473a404fa82282b0a7"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_trygon.lua",
+      "name": "Trygon",
+      "entity": "ebps/races/tyranids/troops/tyranids_trygon.lua",
+      "ref": "tyranids_squad_trygon",
+      "kind": "squad",
+      "stage": "source",
+      "squad": 0.0,
+      "support": 0.0,
+      "producers": [
+        {
+          "label": "Tunnel Warrens",
+          "ref": "tyranids_relic_hive",
+          "slot": "squad_01"
+        }
+      ],
+      "sha": "b729fd0d7afaa4f1354b01d211a60d7a85a3ec4d8e068e295846eaa0ef5aa413",
+      "entitySha": "08cd94b71e478dc32688566f7833eda1b52597fad8b868451b35251c771cfb72"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_tyrant_guard.lua",
+      "name": "Tyrant Guard",
+      "entity": "ebps/races/tyranids/troops/tyranids_tyrant_guard.lua",
+      "ref": "TyrantGuard",
+      "kind": "squad",
+      "stage": "definition",
+      "group": "Command",
+      "host": "unit_tyr_tyrant_guard",
+      "template": "unit_adm_sicarian_blades_default",
+      "declaredCap": null,
+      "donorCap": 5,
+      "squad": 0.0,
+      "support": 4.0,
+      "menus": [],
+      "producers": [
+        {
+          "label": "Carnifex Chamber",
+          "ref": "carnifex_hive",
+          "slot": "squad_06"
+        }
+      ],
+      "image": "docs/units/TyrantGuard.png",
+      "card": "docs/cards/TyrantGuard.png",
+      "modelHash": "8bf69b96b5ba0b30a44be132dbf573c331d8ad967004443ccbf8bcf18aa7fe94",
+      "sha": "eec3839634bb8c7d311303ff704b701d796164a0b53053c384968ca14a5384c9",
+      "entitySha": "1fbd32c8c33c78d15a1c1b6b49d12704a13b0df5b000b178c9edb09155a2c103"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_warrior.lua",
+      "name": "Warrior",
+      "entity": "ebps/races/tyranids/troops/tyranids_warrior.lua",
+      "ref": "Warrior",
+      "kind": "squad",
+      "stage": "definition",
+      "group": "Heavy",
+      "host": "unit_tyr_warrior",
+      "template": "unit_adm_sicarian_blades_default",
+      "declaredCap": 3,
+      "donorCap": 5,
+      "squad": 3.0,
+      "support": 0.0,
+      "menus": [],
+      "producers": [
+        {
+          "label": "Brood Hive",
+          "ref": "warrior_hive",
+          "slot": "squad_03"
+        }
+      ],
+      "image": "docs/units/Warrior.png",
+      "card": "docs/cards/Warrior.png",
+      "modelHash": "aed896ed057e7cca93c5883699f4b9325725fe72a9872cb1cb779f776d481bdf",
+      "sha": "0ae36e425c66bd5bd897e63437a165b17ca4d34298310878ad5b2a7a5c399bf8",
+      "entitySha": "a1e0d55cdb374ff7b1c1713edbbb262d399aa4bbc26fae28d539e0bf311c71b8"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_woth.lua",
+      "name": "Hivemind",
+      "entity": "ebps/races/tyranids/troops/tyranids_woth.lua",
+      "ref": "tyranids_squad_woth",
+      "kind": "squad",
+      "stage": "source",
+      "squad": 0.0,
+      "support": 0.0,
+      "producers": [
+        {
+          "label": "Gestation Pod",
+          "ref": "biomorph_hive",
+          "slot": "squad_02"
+        },
+        {
+          "label": "Manipulator Hive",
+          "ref": "xeno_hive",
+          "slot": "squad_02"
+        }
+      ],
+      "sha": "df200c06a41efa5fa2c9552400e275d4d51399828218b9d7cf285ad29b5b902d",
+      "entitySha": "a361c97668bc645b2e03bacbc3084ad399f572076679a7f4fff6d6ac7f6bf0f9"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_zoanthropes.lua",
+      "name": "Zoanthrope",
+      "entity": "ebps/races/tyranids/troops/tyranids_zoanthropes.lua",
+      "ref": "Zoanthrope",
+      "kind": "squad",
+      "stage": "definition",
+      "group": "Vanguard",
+      "host": "unit_tyr_zoanthropes",
+      "template": "unit_imp_guardsman_lasgun_default",
+      "declaredCap": 5,
+      "donorCap": 2,
+      "squad": 5.0,
+      "support": 0.0,
+      "menus": [],
+      "producers": [
+        {
+          "label": "Brood Hive",
+          "ref": "warrior_hive",
+          "slot": "squad_06"
+        }
+      ],
+      "image": "docs/units/Zoanthrope.png",
+      "card": "docs/cards/Zoanthrope.png",
+      "modelHash": "cecabf7d3f31596332735f96662584ecc2e8dfde0215fb88ec2cece07f87d4fb",
+      "sha": "6dda68c7f227085eb0d8d15c391475fba5faedf83b00699af7c0cb82ea55ba7a",
+      "entitySha": "6af379f90a53d15ab2384c1b1b3b8f6c6d768759eee70c4813084505758254c0"
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_adv_magma_vent.lua",
+      "name": "Magma Vent",
+      "entity": "ebps/races/tyranids/structures/tyranids_adv_magma_vent.lua",
+      "ref": "tyranids_adv_magma_vent",
+      "kind": "structure",
+      "stage": "source",
+      "trains": [],
+      "sha": "64d7e07de8e388c73f1102997de6472f8d7d82ba296d8825fa5ccc69238e6349",
+      "entitySha": "64d7e07de8e388c73f1102997de6472f8d7d82ba296d8825fa5ccc69238e6349"
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_biomorph_hive.lua",
+      "name": "Gestation Pod",
+      "entity": "ebps/races/tyranids/structures/tyranids_biomorph_hive.lua",
+      "ref": "biomorph_hive",
+      "kind": "structure",
+      "stage": "model",
+      "group": "Utility",
+      "host": null,
+      "trains": [
+        {
+          "slot": "squad_02",
+          "ref": "tyranids_squad_woth"
+        }
+      ],
+      "image": "docs/buildings/biomorph_hive.png",
+      "modelHash": "5b298448a282372b8876984a9cfb43656f7add2cbacfcc5a0b9148d2e03f5de3",
+      "sha": "ff6a325dab5a684dbe0690c502a32269f5f7861961afd5b91db2f7820996f468",
+      "entitySha": "ff6a325dab5a684dbe0690c502a32269f5f7861961afd5b91db2f7820996f468"
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_biotitan_hive.lua",
+      "name": "Assimilation Chamber",
+      "entity": "ebps/races/tyranids/structures/tyranids_biotitan_hive.lua",
+      "ref": "tyranids_biotitan_hive",
+      "kind": "structure",
+      "stage": "source",
+      "trains": [
+        {
+          "slot": "squad_03",
+          "ref": "tyranids_squad_hierophant"
+        }
+      ],
+      "sha": "bef9eb978cc1e0ac07181b2dd82bd5a9c2ed19615f728bf50836b50b34572f9d",
+      "entitySha": "bef9eb978cc1e0ac07181b2dd82bd5a9c2ed19615f728bf50836b50b34572f9d"
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_capillary_tower.lua",
+      "name": "Capillary Tower",
+      "entity": "ebps/races/tyranids/structures/tyranids_capillary_tower.lua",
+      "ref": "tyranids_capillary_tower",
+      "kind": "structure",
+      "stage": "source",
+      "trains": [],
+      "sha": "9f1829b3a948d8f04ddbe1d8f5e50976ff2dafb91bcd4eb57270cdbf7a219f24",
+      "entitySha": "9f1829b3a948d8f04ddbe1d8f5e50976ff2dafb91bcd4eb57270cdbf7a219f24"
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_capillary_vein.lua",
+      "name": "Capillary Vein",
+      "entity": "ebps/races/tyranids/structures/tyranids_capillary_vein.lua",
+      "ref": "tyranids_capillary_vein",
+      "kind": "structure",
+      "stage": "source",
+      "trains": [],
+      "sha": "0c26de9ef460a56d32712dbd9d2c0a5b54103d099f9de97d671df3f8fb51d867",
+      "entitySha": "0c26de9ef460a56d32712dbd9d2c0a5b54103d099f9de97d671df3f8fb51d867"
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_carnifex_hive.lua",
+      "name": "Carnifex Chamber",
+      "entity": "ebps/races/tyranids/structures/tyranids_carnifex_hive.lua",
+      "ref": "carnifex_hive",
+      "kind": "structure",
+      "stage": "model",
+      "group": "Facilities",
+      "host": null,
+      "trains": [
+        {
+          "slot": "squad_01",
+          "ref": "tyranids_squad_carnifex_khazi"
+        },
+        {
+          "slot": "squad_02",
+          "ref": "tyranids_squad_carnifex_skiller"
+        },
+        {
+          "slot": "squad_03",
+          "ref": "Carnifex"
+        },
+        {
+          "slot": "squad_06",
+          "ref": "TyrantGuard"
+        }
+      ],
+      "image": "docs/buildings/carnifex_hive.png",
+      "modelHash": "69c51488dfbad1c766ab3f0a60f76f011bbb81654f66d113823cee0d34660202",
+      "sha": "bb5639cb7a81c5b5830b4b318ac6aea5f37b41e4bbbc21db3ee726d5d54757d7",
+      "entitySha": "bb5639cb7a81c5b5830b4b318ac6aea5f37b41e4bbbc21db3ee726d5d54757d7"
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_digest_pool.lua",
+      "name": "Reclamation Pool",
+      "entity": "ebps/races/tyranids/structures/tyranids_digest_pool.lua",
+      "ref": "digest_pool",
+      "kind": "structure",
+      "stage": "model",
+      "group": "Utility",
+      "host": null,
+      "trains": [],
+      "image": "docs/buildings/digest_pool.png",
+      "modelHash": "c5800bcc583eaea27b7ef921850d42cc1434c0a464544f908f2360ec90a89e5c",
+      "sha": "9f36987d5810d3d17d0017c82c7222b131373d3ad80cbaf3cd23829fe9c91c1b",
+      "entitySha": "9f36987d5810d3d17d0017c82c7222b131373d3ad80cbaf3cd23829fe9c91c1b"
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_gaunt_hive.lua",
+      "name": "Gaunt Hive",
+      "entity": "ebps/races/tyranids/structures/tyranids_gaunt_hive.lua",
+      "ref": "gaunt_hive",
+      "kind": "structure",
+      "stage": "building",
+      "group": "Structure",
+      "host": "bdg_tyr_gaunt_hive_s1",
+      "trains": [
+        {
+          "slot": "squad_01",
+          "ref": "Spinegaunt"
+        },
+        {
+          "slot": "squad_02",
+          "ref": "TermagantUA"
+        },
+        {
+          "slot": "squad_03",
+          "ref": "HormagauntUA"
+        },
+        {
+          "slot": "squad_04",
+          "ref": "SporeCluster"
+        },
+        {
+          "slot": "squad_05",
+          "ref": "Gargoyle"
+        }
+      ],
+      "image": "docs/buildings/gaunt_hive.png",
+      "card": "docs/cards/gaunt_hive.png",
+      "modelHash": "d955d9b47386159677eed901c1b24ada668e21ec6b034cd31ac2b197b4a82395",
+      "sha": "bb028c831c79009b2366de3b637af232569659bca965f9353f141bc8ae46d01d",
+      "entitySha": "bb028c831c79009b2366de3b637af232569659bca965f9353f141bc8ae46d01d"
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_hq.lua",
+      "name": "Hive Spire",
+      "entity": "ebps/races/tyranids/structures/tyranids_hq.lua",
+      "ref": "hq",
+      "kind": "structure",
+      "stage": "building",
+      "group": "Structure",
+      "host": "bdg_tyr_hq_s1",
+      "trains": [
+        {
+          "slot": "squad_01",
+          "ref": "Spinegaunt"
+        },
+        {
+          "slot": "squad_03",
+          "ref": "BroodlordCommander"
+        },
+        {
+          "slot": "squad_04",
+          "ref": "RipperSwarm"
+        },
+        {
+          "slot": "squad_05",
+          "ref": "HiveTyrant"
+        },
+        {
+          "slot": "squad_06",
+          "ref": "tyranids_squad_neuranthropes"
+        },
+        {
+          "slot": "squad_07",
+          "ref": "tyranids_squad_swarmlord"
+        }
+      ],
+      "image": "docs/buildings/hq.png",
+      "card": "docs/cards/hq.png",
+      "modelHash": "04339d41a8c4820d8a1e8796130203d7c5f88c532566afcecd40697c001939d9",
+      "sha": "bed24a539736c80addf84e15251fa8d600c74979c214f3f1edbab8c2ff57b3dd",
+      "entitySha": "bed24a539736c80addf84e15251fa8d600c74979c214f3f1edbab8c2ff57b3dd"
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_mines.lua",
+      "name": "Frag Spore Mines",
+      "entity": "ebps/races/tyranids/structures/tyranids_mines.lua",
+      "ref": "tyranids_mines",
+      "kind": "structure",
+      "stage": "source",
+      "trains": [],
+      "sha": "1c27c64438348e381a47fe4a179cfd482671a21e0cb64e94505acd99754aba5c",
+      "entitySha": "1c27c64438348e381a47fe4a179cfd482671a21e0cb64e94505acd99754aba5c"
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_relic_hive.lua",
+      "name": "Tunnel Warrens",
+      "entity": "ebps/races/tyranids/structures/tyranids_relic_hive.lua",
+      "ref": "tyranids_relic_hive",
+      "kind": "structure",
+      "stage": "source",
+      "trains": [
+        {
+          "slot": "squad_01",
+          "ref": "tyranids_squad_trygon"
+        },
+        {
+          "slot": "squad_02",
+          "ref": "tyranids_squad_carnifex_uber"
+        },
+        {
+          "slot": "squad_03",
+          "ref": "tyranids_squad_carnifex_tervigon"
+        }
+      ],
+      "sha": "c9047ab0ba72bf5be7e50104354e03c08d6e22ecf07ca0663e6786194fb3926a",
+      "entitySha": "c9047ab0ba72bf5be7e50104354e03c08d6e22ecf07ca0663e6786194fb3926a"
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_spore_chimney.lua",
+      "name": "Spore Chimney",
+      "entity": "ebps/races/tyranids/structures/tyranids_spore_chimney.lua",
+      "ref": "tyranids_spore_chimney",
+      "kind": "structure",
+      "stage": "source",
+      "trains": [],
+      "sha": "2ce8c758ef05d8ee9fb9cc6eab9e1422d22fca14df1e9f491f4ccad583d03540",
+      "entitySha": "2ce8c758ef05d8ee9fb9cc6eab9e1422d22fca14df1e9f491f4ccad583d03540"
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_turret.lua",
+      "name": "Turret",
+      "entity": "ebps/races/tyranids/structures/tyranids_turret.lua",
+      "ref": "tyranids_turret",
+      "kind": "structure",
+      "stage": "source",
+      "trains": [
+        {
+          "slot": "squad_01",
+          "ref": "tyranids_squad_spore_cluster_spam"
+        }
+      ],
+      "sha": "5f9a9312d78b0670881052c462338f8e3c160d1f012a7b51c8350384161fc082",
+      "entitySha": "5f9a9312d78b0670881052c462338f8e3c160d1f012a7b51c8350384161fc082"
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_turret_bioacid.lua",
+      "name": "Bio Acid Hive Node",
+      "entity": "ebps/races/tyranids/structures/tyranids_turret_bioacid.lua",
+      "ref": "tyranids_turret_bioacid",
+      "kind": "structure",
+      "stage": "source",
+      "trains": [
+        {
+          "slot": "squad_01",
+          "ref": "tyranids_squad_spore_cluster_spam"
+        }
+      ],
+      "sha": "d6554a400a11eb2bb6dde87820ba153c014d1775759a33b9d41fc32b466cabbf",
+      "entitySha": "d6554a400a11eb2bb6dde87820ba153c014d1775759a33b9d41fc32b466cabbf"
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_turret_bioacid_cap.lua",
+      "name": "Bio Acid Hive Node",
+      "entity": "ebps/races/tyranids/structures/tyranids_turret_bioacid_cap.lua",
+      "ref": "tyranids_turret_bioacid_cap",
+      "kind": "structure",
+      "stage": "source",
+      "trains": [
+        {
+          "slot": "squad_01",
+          "ref": "tyranids_squad_spore_cluster_spam"
+        }
+      ],
+      "sha": "7aaaca4929e0475136cfd26b33d0121d71c72643850b5a8e59456f9a25d0716d",
+      "entitySha": "7aaaca4929e0475136cfd26b33d0121d71c72643850b5a8e59456f9a25d0716d"
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_turret_cap.lua",
+      "name": "Turret cap variant",
+      "entity": "ebps/races/tyranids/structures/tyranids_turret_cap.lua",
+      "ref": "tyranids_turret_cap",
+      "kind": "structure",
+      "stage": "source",
+      "trains": [
+        {
+          "slot": "squad_01",
+          "ref": "tyranids_squad_spore_cluster_spam"
+        }
+      ],
+      "sha": "d0d032abffb390eb6f7daf92cb8aec7e62e66ee2d5fa28a18fe051166aee96e3",
+      "entitySha": "d0d032abffb390eb6f7daf92cb8aec7e62e66ee2d5fa28a18fe051166aee96e3"
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_warrior_hive.lua",
+      "name": "Brood Hive",
+      "entity": "ebps/races/tyranids/structures/tyranids_warrior_hive.lua",
+      "ref": "warrior_hive",
+      "kind": "structure",
+      "stage": "model",
+      "group": "Facilities",
+      "host": null,
+      "trains": [
+        {
+          "slot": "squad_01",
+          "ref": "Lictor"
+        },
+        {
+          "slot": "squad_02",
+          "ref": "Ravener"
+        },
+        {
+          "slot": "squad_03",
+          "ref": "Warrior"
+        },
+        {
+          "slot": "squad_04",
+          "ref": "Biovore"
+        },
+        {
+          "slot": "squad_05",
+          "ref": "Genestealer"
+        },
+        {
+          "slot": "squad_06",
+          "ref": "Zoanthrope"
+        },
+        {
+          "slot": "squad_07",
+          "ref": "tyranids_squad_broodlord"
+        },
+        {
+          "slot": "squad_08",
+          "ref": "tyranids_squad_lictor_alpha"
+        }
+      ],
+      "image": "docs/buildings/warrior_hive.png",
+      "modelHash": "aefc86b30c07e4d96a222ca02085d30b410d656f03447c85273ca1be2d33a049",
+      "sha": "51bd9a29e84218e5d3c25b1f427b4e5823254e51ed9ee823c9904dfde8220801",
+      "entitySha": "51bd9a29e84218e5d3c25b1f427b4e5823254e51ed9ee823c9904dfde8220801"
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_xeno_hive.lua",
+      "name": "Manipulator Hive",
+      "entity": "ebps/races/tyranids/structures/tyranids_xeno_hive.lua",
+      "ref": "xeno_hive",
+      "kind": "structure",
+      "stage": "model",
+      "group": "Facilities",
+      "host": null,
+      "trains": [
+        {
+          "slot": "squad_02",
+          "ref": "tyranids_squad_woth"
+        }
+      ],
+      "image": "docs/buildings/xeno_hive.png",
+      "modelHash": "150f282e1bafce0a4de2706c4f7ab87ac5dde2aec5a1a9a31581ea9f59e7a884",
+      "sha": "1a8b793a731daf8e142399656a73f95605f22d70689d9cdf303360521969226b",
+      "entitySha": "1a8b793a731daf8e142399656a73f95605f22d70689d9cdf303360521969226b"
+    }
+  ]
+}

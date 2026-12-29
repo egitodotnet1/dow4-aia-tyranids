@@ -1,0 +1,5151 @@
+{
+  "game": "Dawn of War – Soulstorm",
+  "module": "Ultimate Apocalypse 18955a hotfix 2",
+  "attributes": [
+    {
+      "id": "aia/chaos_ua_facts.py",
+      "sha256": "5c4f41a59587066b8e4eaf50661647116f565a2097bf9b7c92fb6b8aacf00614"
+    },
+    {
+      "id": "locale/english/tyranids.ucs",
+      "sha256": "23543c1b2b6e8d3034ed7d26c29b44f443ed6ca3c61790992d68b470ddc5a809"
+    },
+    {
+      "id": "ultimateapocalypse_18955a_hotfix2.module",
+      "sha256": "79c5e5524dd3fac68960d9aedebf952601d354d5e8c9792fff68f22b554d8796"
+    },
+    {
+      "id": "racebps/tyranids_race.rgd",
+      "sha256": "1da89bcdc91f56897dd269bc4d1f006770e043e6831750b440f0a23743e06b77"
+    },
+    {
+      "id": "racebps/tyranids_race.lua",
+      "sha256": "d925f498c5e9337802a93c800a385f79639eac664fbb644503f73b71861dc716"
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_adv_magma_vent.rgd",
+      "sha256": "64d7e07de8e388c73f1102997de6472f8d7d82ba296d8825fa5ccc69238e6349"
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_adv_magma_vent.lua",
+      "sha256": "3fa60a500cfa0f26b7246857cfde789ddee35f295c2ffc35ef497b5c00af2893"
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_biomorph_hive.rgd",
+      "sha256": "ff6a325dab5a684dbe0690c502a32269f5f7861961afd5b91db2f7820996f468"
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_biomorph_hive.lua",
+      "sha256": "3dba479a7d85bebdd4cccd50aecc58bb32c52b55046a3b6a52547d56cb63a495"
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_biotitan_hive.rgd",
+      "sha256": "bef9eb978cc1e0ac07181b2dd82bd5a9c2ed19615f728bf50836b50b34572f9d"
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_biotitan_hive.lua",
+      "sha256": "d79793d3d396f9383dd16a21b7f94650e6a168ccac8f78d396848a4bc31637ad"
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_capillary_tower.rgd",
+      "sha256": "9f1829b3a948d8f04ddbe1d8f5e50976ff2dafb91bcd4eb57270cdbf7a219f24"
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_capillary_tower.lua",
+      "sha256": "89ab9b56c2ab229232d5ecf187c80878a1a5b1f26bbb253da19d6ee47c7b9aa9"
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_capillary_vein.rgd",
+      "sha256": "0c26de9ef460a56d32712dbd9d2c0a5b54103d099f9de97d671df3f8fb51d867"
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_capillary_vein.lua",
+      "sha256": "ec74e2a056040a654e5417e5f68ba2320821b48468a91c33de28de6b4e69e270"
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_carnifex_hive.rgd",
+      "sha256": "bb5639cb7a81c5b5830b4b318ac6aea5f37b41e4bbbc21db3ee726d5d54757d7"
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_carnifex_hive.lua",
+      "sha256": "3cf63d518a3e84081f97e74aa1487340bbdace923aab7b290e31393e7d857c3a"
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_digest_pool.rgd",
+      "sha256": "9f36987d5810d3d17d0017c82c7222b131373d3ad80cbaf3cd23829fe9c91c1b"
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_digest_pool.lua",
+      "sha256": "037aa78587ae151f8f2ddf947ff565c25b39092dfdeb57473b7039d36352fc30"
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_gaunt_hive.rgd",
+      "sha256": "bb028c831c79009b2366de3b637af232569659bca965f9353f141bc8ae46d01d"
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_gaunt_hive.lua",
+      "sha256": "f831b739288bcaa8cb31768811eac6e1b37baac25a2a64b90c7bea736b2fedda"
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_hq.rgd",
+      "sha256": "bed24a539736c80addf84e15251fa8d600c74979c214f3f1edbab8c2ff57b3dd"
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_hq.lua",
+      "sha256": "f071b40d4e0dee0b2d714d25268871ef617aa66fea756d1f8455c005b3549ad3"
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_mines.rgd",
+      "sha256": "1c27c64438348e381a47fe4a179cfd482671a21e0cb64e94505acd99754aba5c"
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_mines.lua",
+      "sha256": "4a7323730970a1e74d3d8324e9b48b4a06fc846e8fa2461043174c116d87a41f"
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_relic_hive.rgd",
+      "sha256": "c9047ab0ba72bf5be7e50104354e03c08d6e22ecf07ca0663e6786194fb3926a"
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_relic_hive.lua",
+      "sha256": "527fe20d4bb455f5d15f1eb475e6c60a78256905357e172eb83dd6ccd1211825"
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_spore_chimney.rgd",
+      "sha256": "2ce8c758ef05d8ee9fb9cc6eab9e1422d22fca14df1e9f491f4ccad583d03540"
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_spore_chimney.lua",
+      "sha256": "3876472f3fc996eebf1732b7941653511497b47ff63ce35a4de534946850ccdc"
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_turret.rgd",
+      "sha256": "5f9a9312d78b0670881052c462338f8e3c160d1f012a7b51c8350384161fc082"
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_turret.lua",
+      "sha256": "2ab371e9a2115c5d8defaf84f92e9a1f8ca9f3352ed2f4bcbcfb73038c9beb46"
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_turret_bioacid.rgd",
+      "sha256": "d6554a400a11eb2bb6dde87820ba153c014d1775759a33b9d41fc32b466cabbf"
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_turret_bioacid.lua",
+      "sha256": "d9e9ece2e4e1539152be2ff93ae1d461d600969a36f54f268afdaec0d06f86ce"
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_turret_bioacid_cap.rgd",
+      "sha256": "7aaaca4929e0475136cfd26b33d0121d71c72643850b5a8e59456f9a25d0716d"
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_turret_bioacid_cap.lua",
+      "sha256": "ffdf6aea6636f992415ff26b4e93b41431d9e7c869cefb2b90249f17d7f963d9"
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_turret_cap.rgd",
+      "sha256": "d0d032abffb390eb6f7daf92cb8aec7e62e66ee2d5fa28a18fe051166aee96e3"
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_turret_cap.lua",
+      "sha256": "34f1fcb8e70e6c5d6d7194ee339b3649f872856a79dfdd1930939dde32be3d6d"
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_warrior_hive.rgd",
+      "sha256": "51bd9a29e84218e5d3c25b1f427b4e5823254e51ed9ee823c9904dfde8220801"
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_warrior_hive.lua",
+      "sha256": "02aad9ccfdf7813d4aebb515485a77e0702ce7cde255b05080a0aa58c9ef9886"
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_xeno_hive.rgd",
+      "sha256": "1a8b793a731daf8e142399656a73f95605f22d70689d9cdf303360521969226b"
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_xeno_hive.lua",
+      "sha256": "1efb02ebeb243165d8399caa981c1367dacf66a41b762d98b4b32d5046275f0d"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_biovores.rgd",
+      "sha256": "383f6c3ae03fa7847397df931190d8617d53de337a06cb081e48710fcc2a4e9f"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_biovores.lua",
+      "sha256": "ae60b04a6219df3594997d63b1a4f7f944b2591c7ccc8cbb7e25c778b85a65b7"
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_biovores.rgd",
+      "sha256": "70b0a030aa5a5307cefbfadd29d13163a201d91e858dfcc29327b3e3ac3d01b7"
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_biovores.lua",
+      "sha256": "5846bf242300bcd4437fe0a286428710461cbd69efee46e3beda5169232b5c77"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_broodlord.rgd",
+      "sha256": "7d557209a161b4cec97fa7c07346aa6ac4e292074528bbf18c9935dc28a9fa7e"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_broodlord.lua",
+      "sha256": "a87c30c1726f0f4c970e397bdaf355f3efd3875ad3ce357feb167ca6fa40e785"
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_broodlord.rgd",
+      "sha256": "77c9f301a3c26801e66342af40b49e8fa53cfa8562eb8c6c6323ac523365a06c"
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_broodlord.lua",
+      "sha256": "1f82b44bd9ce71acc6e9df699131fda2389ea6dede68f962169c79d4856e6119"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_broodlord_commander.rgd",
+      "sha256": "e877727c1ae985f170dc85b4ff7d68dc9b631c028a3da821c43840d9cea0174e"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_broodlord_commander.lua",
+      "sha256": "2881230d0b6c2c9d5a65f3e906681af1ef8d22d4fce087f7214dc78a14068532"
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_broodlord_commander.rgd",
+      "sha256": "384e1220966680fa12e479c4bf32dec34d72151561067a8e1bfbf11ba44e114d"
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_broodlord_commander.lua",
+      "sha256": "2de174d73c7a5353b4d9189a3c52bdac1207a297898af72eb35856b28f968719"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_carnifex.rgd",
+      "sha256": "71aa2a3321f29ee3bd9f2f7c71d1b279bc41632ddb7737ebf517ffe42550eb04"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_carnifex.lua",
+      "sha256": "78cc3199682df554ed15c176dc82ab6e99f3df111b0655b3d1df7e0369e0df5e"
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_carnifex.rgd",
+      "sha256": "8be66ffa4d39335f9ac0d7a7819632fbed92327d1a4e304b8a80020ea3fcae40"
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_carnifex.lua",
+      "sha256": "a4764b993866f35c66ffaf67c0686e18be1469e774cdf88613f7ce03c05fc211"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_carnifex_khazi.rgd",
+      "sha256": "241218bdf1226175fff9cce584d5ba1fbc4b167c209201aadfe20bb4798dda0e"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_carnifex_khazi.lua",
+      "sha256": "7d65bd6287c5148e18866de20ca994af8b5a427cf3cddbd96c7afdce0e8f0909"
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_carnifex_khazi.rgd",
+      "sha256": "7ef89222dd4405cd12ad25176d27e3babd80f2c3739d8b155548b495c84a2b78"
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_carnifex_khazi.lua",
+      "sha256": "451f9ecedd39412d18d0342d3868a03087956f8ac3c1ec1ba9e339f50e6d9dc0"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_carnifex_skiller.rgd",
+      "sha256": "32bdb7e3dcd66074812ae7125a7e03ccaabb28bc48c95bf9268f882fe8c4879e"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_carnifex_skiller.lua",
+      "sha256": "ddddf16aa36436e77022d0f0983bfce723db2a53bb2fc8ab303f98a8205ddc6f"
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_carnifex_skiller.rgd",
+      "sha256": "26dd7428f779dd6070440a1d8234756baf4d425572fbd3ceee3ae6938cd9d391"
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_carnifex_skiller.lua",
+      "sha256": "1f6a8ac153cf85827312ea9df66766391bb8ccd28cd19f916f6239960e62439a"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_carnifex_tervigon.rgd",
+      "sha256": "def090d993ceb08dd76c419000042606f39c3950d28787a647281593e8bd7b12"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_carnifex_tervigon.lua",
+      "sha256": "c8226205223b8bab328c74591d8f2d2a6f086483ce83d5edd2a85177a11db1e6"
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_carnifex_tervigon.rgd",
+      "sha256": "2a96b1511ba3483a6a1282f211a1c855ebec73305c058134206ba9614370337a"
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_carnifex_tervigon.lua",
+      "sha256": "027ae31b4c3fc01b41a0114ed4c9ab85338fd21f3ca6be1a140dfe05f6dc0e4f"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_carnifex_uber.rgd",
+      "sha256": "a8544938d058ae147ec464d4432924206c506f09e0087d746f72306a2d9c649b"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_carnifex_uber.lua",
+      "sha256": "de44d4a8552267f81d34c9519b702e1a07f254017292aa74677a44fea10a194d"
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_carnifex_uber.rgd",
+      "sha256": "05c6930d78f4bcaa6b289bf87725c634e589a95f6689a3221d5ca7c1e21bbe25"
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_carnifex_uber.lua",
+      "sha256": "501c3421857d54332f1b0ee27b2044d0b4f558ceab21b594d6603cc1edbf6546"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_gargoyle.rgd",
+      "sha256": "b0642b742e415e04dbf7b9b1284f9ad5bf860b98c32e5f0fb46960b6b40f4980"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_gargoyle.lua",
+      "sha256": "70e7b21273f9ab6e5c3bad36c31add237af9e6d8dea4019ce0dc1e1dec351939"
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_gargoyle.rgd",
+      "sha256": "872b9ad297704d9de4f61eb220a5981a7dc585361077382e71e9670801c2ee85"
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_gargoyle.lua",
+      "sha256": "e7df00b23d04bd4fc019f1b85571e930178fbb5f6a07ce3f5fc3f99999f14b78"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_genestealer.rgd",
+      "sha256": "fc110cb5f5f9c80d5f07e209a124050154e53d0fbdf79a5655194ef9a4ba691e"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_genestealer.lua",
+      "sha256": "193d21d9c918b950748b94aa1ff8977d7a6d84ab88428e8d535634d08c80a539"
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_genestealer.rgd",
+      "sha256": "a1968ca724c3db6587d3a538996613e8eecb2356dc814923ba1eb04636bb492e"
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_genestealer.lua",
+      "sha256": "af633d5a0751cc434445f313a24ae00df634dffeac2aed373c46e0e76efa4a66"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_hierophant.rgd",
+      "sha256": "c2442a776cac75dfd5c072d542da3182aed4807db0981dbd088354626f7af24e"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_hierophant.lua",
+      "sha256": "6bfd53b367a6c2b659c6a5517d012ae99575fc1e8e2027db3f292eab49f8a4bf"
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_hierophant.rgd",
+      "sha256": "1038d544f0d4e3b55565326eb140e0c3251b927ca9b5025095b130f40ea4ea37"
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_hierophant.lua",
+      "sha256": "ccc57cac9a13c4532740bb671edb351047cd471cac7aeb5306a3f3635e30bcb3"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_hive_tyrant.rgd",
+      "sha256": "7f768ea3192d730245f49a5a11b3568cbf95d80f69b13c2b870b62a307bde0b3"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_hive_tyrant.lua",
+      "sha256": "728f46b2fec53dc9e8f1311a22a1ebdeb29fdafaa174fbf324262fba689f1b22"
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_hive_tyrant.rgd",
+      "sha256": "8405c59e351fe4f094f1a23a97000f0a01fa22f33483c15a62b262faf9f9bedb"
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_hive_tyrant.lua",
+      "sha256": "72df7e64f33750de663b09f017091ac47aaed7db5a49a7ed8285f5a1197ad871"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_hormagaunt.rgd",
+      "sha256": "136fa83e797011116f44f04791b746572cdd2aa9bbc20c7697b91620c77343c3"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_hormagaunt.lua",
+      "sha256": "b863d08b2ed6bfc7e01f029a09e221ddf05cea21df3d5fa8bc007a504a69d401"
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_hormagaunt.rgd",
+      "sha256": "9b959e23425c9de78380ccaf1248e78306d39cb3c51dbf6815da4e1013c179bc"
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_hormagaunt.lua",
+      "sha256": "f9cdc4af9f0f1ccee6f78d19fe1d92847bf38e107ebca140d3c158d9cde6896d"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_lictor.rgd",
+      "sha256": "a8315277f0d5f14e8bc97a90cfa12d4c541c715194ff174cff657de8634636af"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_lictor.lua",
+      "sha256": "50253da283861d21a21735d911228ab41d394a3dd2084a22e74656447724597b"
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_lictor.rgd",
+      "sha256": "87609ecedf8c6900270c36ccd6f43520b125ef935c901f2f020604b9c7125fbf"
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_lictor.lua",
+      "sha256": "e3bb43ce6a8000e9230d186f288ec85c2c27ca0c233f51cad8034b98628e1a75"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_lictor_alpha.rgd",
+      "sha256": "4cff1361e5e7710b7c8479cf3235586921938fd10d0f4270926862bc050e3ac4"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_lictor_alpha.lua",
+      "sha256": "0f55342755e864880f5dfc1d577168cec0ee1e3c640e9410bb04b7738bd8ec3c"
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_lictor_alpha.rgd",
+      "sha256": "433de88d9d8100053468f679f2fa408861a30b4effe1d0b3d3dc3680e56fba2c"
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_lictor_alpha.lua",
+      "sha256": "b06db0710ae22135795053ce771cc9de10126c2b8036f369c397c008346394ce"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_neuranthropes.rgd",
+      "sha256": "4a051743f9453ba916a8796178f2179b8ae467eb2c1f3427d2d46b8fc45424b9"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_neuranthropes.lua",
+      "sha256": "26f156742e02bc09bd15b5a544b09c41fc3d09e961a7dde149a19657070d8ce9"
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_neuranthrope.rgd",
+      "sha256": "a66bbea8339065c08da3b54d9a70b67fa1832708113dce76b054a76c6f5b3467"
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_neuranthrope.lua",
+      "sha256": "510c23ab3741d58cb7c4acb6a05d5ae1fbea3e137235d144b92199dee84642c0"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_ravener.rgd",
+      "sha256": "9420ebaf6a6d4b3ee299d34d616f7ba543c7a5ad443438d66aeb9599f7473f69"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_ravener.lua",
+      "sha256": "63955c0e02a506426f5fc3cca4cdf84f97722582da6aee52a925267518eaa942"
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_ravener.rgd",
+      "sha256": "38a3a1e0fe365f953dcf0175a03643ce2a02cb2267772631c6ec068f43a55ebe"
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_ravener.lua",
+      "sha256": "5444ec1a062a46d175049b20421031e595a329344aec7e228a3900032f6f307a"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_ripperswarm.rgd",
+      "sha256": "93988c1d6b659623202c93a2493c5f18ac2b571e1269758f3c67686a559c3269"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_ripperswarm.lua",
+      "sha256": "d5387208334f21f39eaaf8b64602e3a45567a168f9c8afbc87646c9f3e32439a"
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_ripperswarm.rgd",
+      "sha256": "56433cf2840c299bd7fbaffdf8020a86e8d4db10d9476cc66be573a8b8573c64"
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_ripperswarm.lua",
+      "sha256": "fb3d402707f2344d00caa82009d0dad4a4a24c60b19cfadcc21da6162baa1e2f"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_spinegaunt.rgd",
+      "sha256": "70aeb84898fd7b885d3341eabcca3727705d5ad3c680a5e0bdb2270fc9c1f7e4"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_spinegaunt.lua",
+      "sha256": "a478dfa2566b2758422d5cb2d473916f58b4d85288d0f762b1508edfe13a2a31"
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_spinegaunt.rgd",
+      "sha256": "5d57d2d7447e404f2f9a334f60aa907743af92ec88f610f7de5accc32c74f7ea"
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_spinegaunt.lua",
+      "sha256": "fe274882ed0103244fd1d0c4f408cf08edf8b98e4655e9d2e98dfa0c3bc8384f"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_spore_cluster.rgd",
+      "sha256": "e5942e68c8430689bb34015d945e13b99c310bcec46ee270bea26b390e56f4df"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_spore_cluster.lua",
+      "sha256": "738330aca126c2fd0bcf1bae0407d772067d545e47afe5dca9572d32ed610a2f"
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_spore_cluster.rgd",
+      "sha256": "227446b494f3a22aeaff8fa6c38607af9530a7e73a920c6612f177e9d81f6520"
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_spore_cluster.lua",
+      "sha256": "aa7ea8db2a68a523b06df7388b3bd8e17ea6f8def9f80a366dc6b78f58009ee6"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_spore_cluster_spam.rgd",
+      "sha256": "7ff865519004927ed19e9037f4a28ec21f1f94f43bf2e6dd72926cf196f6d40c"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_spore_cluster_spam.lua",
+      "sha256": "0ae3ed10485b22e24e71b6302c60ee257b544ee4bf100f08119498469abac98c"
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_spore_cluster_spam.rgd",
+      "sha256": "963cd3ea80878404f1e623bfb9437cb9747b12dd6b2df01629da76d6814f38ca"
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_spore_cluster_spam.lua",
+      "sha256": "b68f41f4cd23a930ba9589a2e546e32e21db250db172ebff9ac10a8890c5a0a2"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_swarmlord.rgd",
+      "sha256": "ca8afe03fcbc0355d31c1282b170c3f261bc79ec66878b6cd0dfa6b6e4ec8499"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_swarmlord.lua",
+      "sha256": "bc4d02eedb1c7cbc0eca7c02f0a23d7d890b4826ce981280d1f43406147a6c72"
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_swarmlord.rgd",
+      "sha256": "355bb8e486fc59f8dff28d4551375c45b609dd856248e39b7009ea03d1b9c90c"
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_swarmlord.lua",
+      "sha256": "5116d75c0c58d5eb22f347cfa94ca6bbc8897c404aef790cc5239a8f1787e400"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_termagant.rgd",
+      "sha256": "ffb981f1e52a474a3cbff6d4b643a8ac104bb24af0da43d2a2daf76136db21ad"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_termagant.lua",
+      "sha256": "fcf52ec40ca8f291a67d247346f0bdeb65429ccc57900f0747d2fd93988eadb7"
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_termagant.rgd",
+      "sha256": "f1e1c351992bc99a833cbcd126f13e2e84f8ff1fff2e6c473a404fa82282b0a7"
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_termagant.lua",
+      "sha256": "3675fe3de5c15e47f6b257351e001b9ad9ff0fbd5d5feeeed3c2d17fefd45e20"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_trygon.rgd",
+      "sha256": "b729fd0d7afaa4f1354b01d211a60d7a85a3ec4d8e068e295846eaa0ef5aa413"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_trygon.lua",
+      "sha256": "21960b3bf1218337e26399526a68b7090bcb592229fa26454098c55819b5da7c"
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_trygon.rgd",
+      "sha256": "08cd94b71e478dc32688566f7833eda1b52597fad8b868451b35251c771cfb72"
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_trygon.lua",
+      "sha256": "0fcba7a40aae5b4d6b6390eb307884b5e7389c7cd99e941efb849a9f38d190cc"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_tyrant_guard.rgd",
+      "sha256": "eec3839634bb8c7d311303ff704b701d796164a0b53053c384968ca14a5384c9"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_tyrant_guard.lua",
+      "sha256": "f305d6f1e533bc0fd1f96d284c23292043aa00577b330554f936a9b23d553bd8"
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_tyrant_guard.rgd",
+      "sha256": "1fbd32c8c33c78d15a1c1b6b49d12704a13b0df5b000b178c9edb09155a2c103"
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_tyrant_guard.lua",
+      "sha256": "a7ebd993ab8df47fa07680baaf1b46c7c76b0411910f722fac5955aec493ea67"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_warrior.rgd",
+      "sha256": "0ae36e425c66bd5bd897e63437a165b17ca4d34298310878ad5b2a7a5c399bf8"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_warrior.lua",
+      "sha256": "502e394eab7373a9ebd346ae3c273f5c2bc86fe1cd33bd840118862fc2ff9d2a"
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_warrior.rgd",
+      "sha256": "a1e0d55cdb374ff7b1c1713edbbb262d399aa4bbc26fae28d539e0bf311c71b8"
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_warrior.lua",
+      "sha256": "ab20620575422f3dc00bd182875293ac113cc083740cc3a917cf7beeba0b4a1b"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_woth.rgd",
+      "sha256": "df200c06a41efa5fa2c9552400e275d4d51399828218b9d7cf285ad29b5b902d"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_woth.lua",
+      "sha256": "5c9c1980e6e57260169926a314290fe1b691a4836e0cb59768fd891f02f8c160"
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_woth.rgd",
+      "sha256": "a361c97668bc645b2e03bacbc3084ad399f572076679a7f4fff6d6ac7f6bf0f9"
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_woth.lua",
+      "sha256": "0e95346e1530d678b906bb89bfd025f28d7c0b3bdc3a0a7852dcab0f354f215f"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_zoanthropes.rgd",
+      "sha256": "6dda68c7f227085eb0d8d15c391475fba5faedf83b00699af7c0cb82ea55ba7a"
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_zoanthropes.lua",
+      "sha256": "1f97fa4ff881b27106f64a5370877285b523af50b548ee8b9f50af305970000d"
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_zoanthropes.rgd",
+      "sha256": "6af379f90a53d15ab2384c1b1b3b8f6c6d768759eee70c4813084505758254c0"
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_zoanthropes.lua",
+      "sha256": "f204bb244c6aff006e5dde915df0f6cb1610af72c6578a17ba8be57ff2e1e65b"
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_warrior_hvy.rgd",
+      "sha256": "07b7a7bdf6854d44241a7f7ffe04f299552ce08e72b18487e263e259909c2871"
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_warrior_hvy.lua",
+      "sha256": "86d3b5220a2884c5b306b407963555c846d398bd2c8dd0db65ef79d4f60fc3a9"
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_warrior_hvy_bs.rgd",
+      "sha256": "7c32e93fd6bbae1dc6c5ee4c926b05ae5a8db5bcd10568bbddc49efd2f13c786"
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_warrior_hvy_bs.lua",
+      "sha256": "158544ac6253fd4b1d998f46a15fc838e4676109b7b9ec8ae0a33ae5b35a12ee"
+    },
+    {
+      "id": "weapon/all_generator_dummy_weapon.rgd",
+      "sha256": "9bd994366632de2334420af3a595d9585cb8983e0a255bb6acce4fedc21318ab"
+    },
+    {
+      "id": "weapon/all_generator_dummy_weapon.lua",
+      "sha256": "96ea0e99fdd10ee0e05c110976482e1a3d5b89c6fac365df821da44d07842c5e"
+    },
+    {
+      "id": "weapon/all_generator_dummy_weapon4.rgd",
+      "sha256": "9c5c40cbed32fcee0c43e2e3f9cd56f46d125c412607c254435d0fc88e47741a"
+    },
+    {
+      "id": "weapon/all_generator_dummy_weapon4.lua",
+      "sha256": "32a4197ed4d8461cc664e78fca22c8c15a8b6d647464760ff922ae0c2ce21ef5"
+    },
+    {
+      "id": "weapon/chaos_marine_dummy_weapon.rgd",
+      "sha256": "7abb027e5c22afe28b7af1acb22c82ed7ca6bd1c7adb5312d15b8a58177be9f5"
+    },
+    {
+      "id": "weapon/chaos_marine_dummy_weapon.lua",
+      "sha256": "6d70e02dbba0552a531e4d0055288e7fc87c7e042401ae05e181b47ce2279c1b"
+    },
+    {
+      "id": "weapon/space_marine_dummy_weapon.rgd",
+      "sha256": "7abb027e5c22afe28b7af1acb22c82ed7ca6bd1c7adb5312d15b8a58177be9f5"
+    },
+    {
+      "id": "weapon/space_marine_dummy_weapon.lua",
+      "sha256": "6d70e02dbba0552a531e4d0055288e7fc87c7e042401ae05e181b47ce2279c1b"
+    },
+    {
+      "id": "weapon/tyranids_barbed_strangler_carnifex.rgd",
+      "sha256": "4eafcf5edc2b55d51dc2016a9a66578c0f9a05f84ca39c96f1cda61c8828050c"
+    },
+    {
+      "id": "weapon/tyranids_barbed_strangler_carnifex.lua",
+      "sha256": "a3448266d46b468d90ed3af4040177c58e1d60de2eaa219e9588730e47724719"
+    },
+    {
+      "id": "weapon/tyranids_barbed_strangler_hivetyrant.rgd",
+      "sha256": "3f83f6e8590b28755c803ef945d1f3ba985e08c32fab0fcb21c6e31bb8e27907"
+    },
+    {
+      "id": "weapon/tyranids_barbed_strangler_hivetyrant.lua",
+      "sha256": "6c623381015262e102c7b8c79a4beb19c635f3473671da555fa3d491a1c09d47"
+    },
+    {
+      "id": "weapon/tyranids_bioplasma_carnifex.rgd",
+      "sha256": "a82cf40ee5eb89a63e63be193ee3cb9ecd7248a36b77d8d1ed5875695f218ee1"
+    },
+    {
+      "id": "weapon/tyranids_bioplasma_carnifex.lua",
+      "sha256": "4cf2cb2b7cb83242363d599519f867634a939bb5d7c6fca365b522131af387e9"
+    },
+    {
+      "id": "weapon/tyranids_bioplasma_hierophant.rgd",
+      "sha256": "af5138ec3b728319296174d4c1b9914ace79409cff139326a0fdca4708f0ba6d"
+    },
+    {
+      "id": "weapon/tyranids_bioplasma_hierophant.lua",
+      "sha256": "2af80d6b370426f0d083d4a1fc4a059cb5a8ec7af13e26b0ba5c0015522f76ee"
+    },
+    {
+      "id": "weapon/tyranids_bioplasma_ravener.rgd",
+      "sha256": "ac1f322a94319629ad635579596e24c2127ce5032a3037e99f9b01821c9c032e"
+    },
+    {
+      "id": "weapon/tyranids_bioplasma_ravener.lua",
+      "sha256": "ad9255049654b951b53d5350702efc4e9b566526108181d58d4c260e1a0b6c24"
+    },
+    {
+      "id": "weapon/tyranids_bioplasma_uberfex.rgd",
+      "sha256": "10983dc303dcc4fa3b68189cb73326b6f0092f5b051501201a1390ddf1ba9426"
+    },
+    {
+      "id": "weapon/tyranids_bioplasma_uberfex.lua",
+      "sha256": "f9d647b433c7c3aff62b26489f033f29772ab86da42bea4c51b881c4a19a5324"
+    },
+    {
+      "id": "weapon/tyranids_bioplasma_warrior.rgd",
+      "sha256": "c635b5054adebc22ad8852f2a6e4f1b2d6fd61a0ccd99257a61472a84f1a1991"
+    },
+    {
+      "id": "weapon/tyranids_bioplasma_warrior.lua",
+      "sha256": "8a323f41c681ca6907d3b21da25b37321b520f3282b72855c60686b5be65ca2b"
+    },
+    {
+      "id": "weapon/tyranids_biovores_spores2_actu_toxin.rgd",
+      "sha256": "07a86619f6af5fbad8932bdfe7200b88fb8a48a81d654f3479f785b853120f5c"
+    },
+    {
+      "id": "weapon/tyranids_biovores_spores2_actu_toxin.lua",
+      "sha256": "c0acfa3a208db248146440838a604eaf9cde7e2151b8c7039531e4ffe230bb14"
+    },
+    {
+      "id": "weapon/tyranids_biovores_spores_frag.rgd",
+      "sha256": "97c81eb2a1421c3222ac3211b7f71ce31bc22470f94c8d2b91a188b1f9554d19"
+    },
+    {
+      "id": "weapon/tyranids_biovores_spores_frag.lua",
+      "sha256": "1d3999718f5855a7fcbfc6f6fd48484565f9b355aca615bc4fa7ed23153479a7"
+    },
+    {
+      "id": "weapon/tyranids_biovores_spores_toxin_actu_bioacid.rgd",
+      "sha256": "0334238011094a9a6bf766c690372c9b30990f13b196046179ae9f62aea74be5"
+    },
+    {
+      "id": "weapon/tyranids_biovores_spores_toxin_actu_bioacid.lua",
+      "sha256": "1c5ce7984306ce7793695b918275cbc8343e955a42d6a25c37bbd08d662a50c3"
+    },
+    {
+      "id": "weapon/tyranids_claw_genestealer.rgd",
+      "sha256": "5f827d0ea7b0651755468b2a39b224df886ee5ccb44595e085f4f7cdb9d52b7a"
+    },
+    {
+      "id": "weapon/tyranids_claw_genestealer.lua",
+      "sha256": "5eaf72da22fcd0e773f5d7f547b526049bc39d9ef013b6955cf190a3986e84d6"
+    },
+    {
+      "id": "weapon/tyranids_deathspitter_khazi_carnifex.rgd",
+      "sha256": "bf2d79bca0bc0314dfdd6438c09926a8050885712808a0fa68799d45a323e73a"
+    },
+    {
+      "id": "weapon/tyranids_deathspitter_khazi_carnifex.lua",
+      "sha256": "2cb6cbe2e23c94b3ebc7086f05342048216bdf6b7838a2ec890bdb9d1c99dde8"
+    },
+    {
+      "id": "weapon/tyranids_deathspitter_ravener.rgd",
+      "sha256": "52e3fb0b1c1a58ee02e650c4925a90065699b35b4ebda9f643123015b8e9a7e3"
+    },
+    {
+      "id": "weapon/tyranids_deathspitter_ravener.lua",
+      "sha256": "1090bba1fa242a6c2db931b1364fcf14b0f62625033b8549d768ad1552f3f06d"
+    },
+    {
+      "id": "weapon/tyranids_deathspitter_warrior.rgd",
+      "sha256": "9e4f4a2eb0992cedbd01779bde88bff9b33f63b619e9673c529c6c051d3cacd8"
+    },
+    {
+      "id": "weapon/tyranids_deathspitter_warrior.lua",
+      "sha256": "30171c4d5988088744e68df2ac6c92b76d31ce7e1e9e7f6be08de4e523cfdb90"
+    },
+    {
+      "id": "weapon/tyranids_devourer_gaunt.rgd",
+      "sha256": "2fc0be2e153481a25fd470005fdd82cc6eec6eacfc7915a9a772dc1e966009ec"
+    },
+    {
+      "id": "weapon/tyranids_devourer_gaunt.lua",
+      "sha256": "c8b27feb882224715fc0a586559bf088a5e511c1cfe6b11aad693a3ff2e00742"
+    },
+    {
+      "id": "weapon/tyranids_devourer_hivetyrant.rgd",
+      "sha256": "1c4121644510b49f0ec25b1c5483a958cf2f471112315b32b8b5bdd2870b0362"
+    },
+    {
+      "id": "weapon/tyranids_devourer_hivetyrant.lua",
+      "sha256": "636253635d9ab899b3499c97a34c023888be619c2b1b5da1dbc8db457035fd49"
+    },
+    {
+      "id": "weapon/tyranids_devourer_khazi_carnifex.rgd",
+      "sha256": "ca74ad261f7803bcb9caf950f7423dbc65c05168f1cd5c639d50a5946b676eeb"
+    },
+    {
+      "id": "weapon/tyranids_devourer_khazi_carnifex.lua",
+      "sha256": "61d0f1f110bf2bea5094e922755f08f30be0f37fa57032915a2894a84e5b3bcf"
+    },
+    {
+      "id": "weapon/tyranids_devourer_warrior.rgd",
+      "sha256": "70bb21f1bf77a9fb1f9db7cd20bb794e2d1814b2ff7933f8b409b949c1243bcf"
+    },
+    {
+      "id": "weapon/tyranids_devourer_warrior.lua",
+      "sha256": "8a449e6614abeb3a0b145c0fa690deff0cfb79ab2bfe1c5fe5cce9f9110edd96"
+    },
+    {
+      "id": "weapon/tyranids_fleshborer_gargoyle.rgd",
+      "sha256": "614e6ac4fb81586f78a7fe410605c8af699dfb78697a588848e13dec6eb9ee24"
+    },
+    {
+      "id": "weapon/tyranids_fleshborer_gargoyle.lua",
+      "sha256": "ed1ca318b4b9a0d4f139e054b7ca62ae3489891a41180099d03fc84b77e433af"
+    },
+    {
+      "id": "weapon/tyranids_fleshborer_gaunt.rgd",
+      "sha256": "e33fdd3b11311af752402ff11a98c443562bf3ac1ff0cb32a2247688bace6b20"
+    },
+    {
+      "id": "weapon/tyranids_fleshborer_gaunt.lua",
+      "sha256": "f803958ee4594265a8c5d9f74b85c3fe9896ad4631765829e422e3f8433b71fb"
+    },
+    {
+      "id": "weapon/tyranids_melee_broodlord.rgd",
+      "sha256": "b21b3c4afb2fbc56a7ea8cf300f7292bef42a3ebe635980c32b4be5e973de638"
+    },
+    {
+      "id": "weapon/tyranids_melee_broodlord.lua",
+      "sha256": "70f77eda6fa68f3b4a9cf28ba866e1eaa47dbc35876090181b29bdcef1acb735"
+    },
+    {
+      "id": "weapon/tyranids_melee_carnifex.rgd",
+      "sha256": "a59b32b8360fd2ddbd76744a383869196a0cede46f2f60476c1be25e0dd95356"
+    },
+    {
+      "id": "weapon/tyranids_melee_carnifex.lua",
+      "sha256": "a7e130f828f8750774eaf684284255dd17714cf8d4bb922e8e51654ad96f75bf"
+    },
+    {
+      "id": "weapon/tyranids_melee_carnifex_crushclaw.rgd",
+      "sha256": "22beb66bde4a1d1c1c2dae7e35007142578bf2d39f8c4516182f927dc6a868db"
+    },
+    {
+      "id": "weapon/tyranids_melee_carnifex_crushclaw.lua",
+      "sha256": "df533b9a5ace31a76d4818d5fd228364f74776fd04d15a84f72df1b66e8b0107"
+    },
+    {
+      "id": "weapon/tyranids_melee_hiero.rgd",
+      "sha256": "cb67be5240eec816eae7d5df87ce8bb70b560ac70e0346ac72de92b62489fd24"
+    },
+    {
+      "id": "weapon/tyranids_melee_hiero.lua",
+      "sha256": "b5769702bbedbbd450f08b9d53456fcbf4658b5f29af5e25d588bb4939837bf3"
+    },
+    {
+      "id": "weapon/tyranids_melee_hiero_improved.rgd",
+      "sha256": "787a229b56e0260b08421e5c51e058f721bdecbeeda064b857fb866eeacc30aa"
+    },
+    {
+      "id": "weapon/tyranids_melee_hiero_improved.lua",
+      "sha256": "f8a75b586f20c1cee9be9f74a5bb0459e096bdc144567f9f3aff393ef88697f8"
+    },
+    {
+      "id": "weapon/tyranids_melee_hiero_improved_left.rgd",
+      "sha256": "74d32886d8715be7d28dcf7bfdd58061e1bd1d86481efe4e91eb3b94ad451ab1"
+    },
+    {
+      "id": "weapon/tyranids_melee_hiero_improved_left.lua",
+      "sha256": "1070233c517273648682af4dd3feb2e0bc92b1b410c1562128004701ee27e9e4"
+    },
+    {
+      "id": "weapon/tyranids_melee_hivetyrant.rgd",
+      "sha256": "264e1d17fdb246b983c702eb113cd0ab3a7560224641f1f7f04bf0d4bf409cba"
+    },
+    {
+      "id": "weapon/tyranids_melee_hivetyrant.lua",
+      "sha256": "c6a94f3967293097417c72c545bbd36956fb21465c599907156f921a0561eb56"
+    },
+    {
+      "id": "weapon/tyranids_melee_hormagaunt.rgd",
+      "sha256": "144c56f6712f7f23a246778f0de973af3886c27290a03457274c9d56d6d9759c"
+    },
+    {
+      "id": "weapon/tyranids_melee_hormagaunt.lua",
+      "sha256": "8c0c1ddf8ffab1d9479ac2f43433a3ae5783fd52f96d07576175b597f17b7314"
+    },
+    {
+      "id": "weapon/tyranids_melee_lictor.rgd",
+      "sha256": "2b62603649ff3030688cf76a821c7403bf99c7932a4690d18727d2c1334a5790"
+    },
+    {
+      "id": "weapon/tyranids_melee_lictor.lua",
+      "sha256": "2b686cfae0c8145a89c32ff4e4eb0e531f90888f91f304a4a6b8aede2429a51e"
+    },
+    {
+      "id": "weapon/tyranids_melee_lictor_alpha.rgd",
+      "sha256": "8fed31799cf66b72e1c5d0310a35bdc06c3f26c1945ba31637386c56d724bd71"
+    },
+    {
+      "id": "weapon/tyranids_melee_lictor_alpha.lua",
+      "sha256": "e5b0794980368df64554a42a449bac0dffb7801765013a3a8ce179b79ebc6b5e"
+    },
+    {
+      "id": "weapon/tyranids_melee_ravener.rgd",
+      "sha256": "856527e61b3c4fa0d0a1ecf6409a97c61909297a7934339023edddacf7581edb"
+    },
+    {
+      "id": "weapon/tyranids_melee_ravener.lua",
+      "sha256": "bf1825a22aaa4dfaa519ed9c29eb82fb465ae8a123c29ddec41fcb4fe9ba3c5b"
+    },
+    {
+      "id": "weapon/tyranids_melee_ravener_rend.rgd",
+      "sha256": "751e1d061d3bfc69b82b7d63a59835b2269ba1e03e0c6886b4b1b9c4b042b8aa"
+    },
+    {
+      "id": "weapon/tyranids_melee_ravener_rend.lua",
+      "sha256": "232c4a9ba4d7b261817056b71a034e72d6047a6bccf620b97912176fba310466"
+    },
+    {
+      "id": "weapon/tyranids_melee_ripperswarm.rgd",
+      "sha256": "b60824b8dc9108d3a0ec0139f42c0487a5f042a685189fa93edbd30ed8ed690d"
+    },
+    {
+      "id": "weapon/tyranids_melee_ripperswarm.lua",
+      "sha256": "9b7d9561880e7e3fc8caad524cb53967d5e0e05218c7dd28d724b5d85c6c10bc"
+    },
+    {
+      "id": "weapon/tyranids_melee_spinegaunt.rgd",
+      "sha256": "4d679fc24a0cab969a36560e9581b14bf243b77a713c8c56a0a14b942b8e673b"
+    },
+    {
+      "id": "weapon/tyranids_melee_spinegaunt.lua",
+      "sha256": "418b96597af4930621f49fbb502776d19c3a846cf25d2f958fc56f69e5adb2d8"
+    },
+    {
+      "id": "weapon/tyranids_melee_swarmlord.rgd",
+      "sha256": "5920261feffa02233d10e71123caf9f3aa470cc32702791e8d5e79e28e2c54e1"
+    },
+    {
+      "id": "weapon/tyranids_melee_swarmlord.lua",
+      "sha256": "fb8708f0a0339e79d3a2ae55bb2dc59c49e0cfa5b25922cf87851a667906b46b"
+    },
+    {
+      "id": "weapon/tyranids_melee_termagant.rgd",
+      "sha256": "f82a50133971a9361355b6178e756f3535b1f0fde314d359cfd2e54029754191"
+    },
+    {
+      "id": "weapon/tyranids_melee_termagant.lua",
+      "sha256": "22b6b1c5febfe456ac533c73c6f68ba5ec388943d37b1e2734cda192b07d9873"
+    },
+    {
+      "id": "weapon/tyranids_melee_trygon.rgd",
+      "sha256": "a263864c5fb168dc75108524f4a3252a8ecec21d37a753042310f4f0778a51db"
+    },
+    {
+      "id": "weapon/tyranids_melee_trygon.lua",
+      "sha256": "94da805245a2281312cdf8b24e97f0d307d576330e79d7957f19e4ab88401b26"
+    },
+    {
+      "id": "weapon/tyranids_melee_trygon_crushclaw.rgd",
+      "sha256": "2bb620645a8438a51a6f803e89c84bfde1f93c9bd8ca8215b410b05417390cbe"
+    },
+    {
+      "id": "weapon/tyranids_melee_trygon_crushclaw.lua",
+      "sha256": "ba864f81d1a2c6b4c1bbebdf3926189fbafe75cc723597e4a2942c6dacce0437"
+    },
+    {
+      "id": "weapon/tyranids_melee_tyrant_guard.rgd",
+      "sha256": "5a3ad1a349e153662307d4d20a553ca8972e004ddb4ba772a23eef8dc057712c"
+    },
+    {
+      "id": "weapon/tyranids_melee_tyrant_guard.lua",
+      "sha256": "b0fc096ae26f1c7c7c1bb32eaaa2793d667cabac92241afb82d26081ff1e873f"
+    },
+    {
+      "id": "weapon/tyranids_melee_tyrant_guard_crushclaw.rgd",
+      "sha256": "9a0fe5662c9e40e92cb8f3097c8528ce393bbb52cdbeec88e9366edb56a25286"
+    },
+    {
+      "id": "weapon/tyranids_melee_tyrant_guard_crushclaw.lua",
+      "sha256": "c81058d11963c801e7a98093de515fd1de7325c7f53cbbdb0ae9b50760ab930f"
+    },
+    {
+      "id": "weapon/tyranids_melee_uberfex.rgd",
+      "sha256": "9b7b43840e4900d8e74d1765eeeeeac90e61e7902053bb60b7fa46aba730b98d"
+    },
+    {
+      "id": "weapon/tyranids_melee_uberfex.lua",
+      "sha256": "79b9613dc957d8b914dedb67a757ea01d8034f2fd8e0257f5383544748ee6917"
+    },
+    {
+      "id": "weapon/tyranids_melee_uberfex_crushclaw.rgd",
+      "sha256": "7258166b4fc71599d31049c2f61a06362c34d309bad48f120eeaa89923c52dbf"
+    },
+    {
+      "id": "weapon/tyranids_melee_uberfex_crushclaw.lua",
+      "sha256": "cc0545a4d0465f224573f8cdbdd61b6b96035d2527fc9357795a7263718050a2"
+    },
+    {
+      "id": "weapon/tyranids_melee_warrior.rgd",
+      "sha256": "f3e0bba9a491a63a8dbcb04d7dfa48b19a6ad58a13b4b4215aaef4d196a83316"
+    },
+    {
+      "id": "weapon/tyranids_melee_warrior.lua",
+      "sha256": "785c3b55bc533a0a911f4d6534ec90c44191269822894ed85201dcca005cef92"
+    },
+    {
+      "id": "weapon/tyranids_melee_warrior_rend.rgd",
+      "sha256": "0757b51a8921edb366ecc53b9edf0d84d1f46775f7feffe57db9243b279e293a"
+    },
+    {
+      "id": "weapon/tyranids_melee_warrior_rend.lua",
+      "sha256": "8e9f400a46a7612faf80cd8d21cd3a5b6fbe5756523e74c2260b51257b5719a6"
+    },
+    {
+      "id": "weapon/tyranids_rending_claw_genestealer.rgd",
+      "sha256": "df3af2eb2364aa9601ad30db2744c1d3ee00e3f3b984c2bbe7699f75b593afb4"
+    },
+    {
+      "id": "weapon/tyranids_rending_claw_genestealer.lua",
+      "sha256": "2600f954c67d7c211cb2a18a8b9956b1c2f7c557b390aad8ddd1f95087ea56b6"
+    },
+    {
+      "id": "weapon/tyranids_scyth_broodlord.rgd",
+      "sha256": "57e5a5cdc483297cd8a68f0af902c3c0991fb1601829aa99e56f96bff7a00b06"
+    },
+    {
+      "id": "weapon/tyranids_scyth_broodlord.lua",
+      "sha256": "7afe794c8026dcddb06781e597595de23fd69e9a4415a63b4e0e11eae5147936"
+    },
+    {
+      "id": "weapon/tyranids_scyth_genestealer.rgd",
+      "sha256": "64f89067661d6797ac6590734ecc8435b12ba3928a97e69bcc130cf17829529d"
+    },
+    {
+      "id": "weapon/tyranids_scyth_genestealer.lua",
+      "sha256": "0ff4e6bb588cf8fb9c9788877df46e656b8b84a935187be77cfd8b9c0fdef359"
+    },
+    {
+      "id": "weapon/tyranids_scyth_hivetyrant.rgd",
+      "sha256": "f196974302939f68f773b781a51c2a9142ab14a7c1385058599b6d8348250df7"
+    },
+    {
+      "id": "weapon/tyranids_scyth_hivetyrant.lua",
+      "sha256": "53d954bdcc35bc92dea78a03af1ca18ad16a793012c6e17d5619076a638e084e"
+    },
+    {
+      "id": "weapon/tyranids_spinefist_carnifex.rgd",
+      "sha256": "7b25919394738e0a5bd98a47e10a88239cccc724d40f4502ea4e24e08c6a0d80"
+    },
+    {
+      "id": "weapon/tyranids_spinefist_carnifex.lua",
+      "sha256": "4890c10de1ca3a8ee41ed2d5f3a7793dca180919ce5217555d2973a8fa510122"
+    },
+    {
+      "id": "weapon/tyranids_spinefist_gaunt.rgd",
+      "sha256": "3a9a3a0a6215f50c13ed6162e27b1910705259c592e6c37d0fe9b4d86c8e18c7"
+    },
+    {
+      "id": "weapon/tyranids_spinefist_gaunt.lua",
+      "sha256": "bbac250dc251f23056a3cc288f970db9133e9414783356987eb237cb58d710ea"
+    },
+    {
+      "id": "weapon/tyranids_spore_cluster.rgd",
+      "sha256": "fbda6444ddeb61547fbfe83d455162056a273fc08498227bfd81a5d8cf873b94"
+    },
+    {
+      "id": "weapon/tyranids_spore_cluster.lua",
+      "sha256": "12e5327272f756b2774939f302993467e70440e1f45f297bb0d67631fed3b76f"
+    },
+    {
+      "id": "weapon/tyranids_turret_mine_hierophant.rgd",
+      "sha256": "d8637c66825b0bbfa60efe4b3278b764837381413ea3167501fdcb9985ac9625"
+    },
+    {
+      "id": "weapon/tyranids_turret_mine_hierophant.lua",
+      "sha256": "70f50651de1ae1523e78436505185f44c22d775cf768243de309080b92d5ba31"
+    },
+    {
+      "id": "weapon/tyranids_turret_mine_launcher.rgd",
+      "sha256": "125ee4a502077bd3d35db9bc91cb30e8b7d6820e3f0eeb14cb7e6586cc3be2be"
+    },
+    {
+      "id": "weapon/tyranids_turret_mine_launcher.lua",
+      "sha256": "c50efafc12a1dae097a3cf18e29b0c0b193388f774f8a8b36b25d56d4c78b963"
+    },
+    {
+      "id": "weapon/tyranids_turret_mine_launcher_bioacid.rgd",
+      "sha256": "d77765c87e619d5443c64cd2cbf31415caf2ab1e0376378094825e60c6e19303"
+    },
+    {
+      "id": "weapon/tyranids_turret_mine_launcher_bioacid.lua",
+      "sha256": "6d7f3149849a9727afbe4d93eabc470a3c26902dd98e76cb2d80e3a8ae024aab"
+    },
+    {
+      "id": "weapon/tyranids_turret_mine_launcher_bioacid_improved.rgd",
+      "sha256": "133769ab0e3fa2cee86d25513812d337ceef510b5c3fe604fdfaeee8bc6608c7"
+    },
+    {
+      "id": "weapon/tyranids_turret_mine_launcher_bioacid_improved.lua",
+      "sha256": "4bf3f5168484805554b67553c90c70a62d3a6838c16c04ab30c26facaedaf6c5"
+    },
+    {
+      "id": "weapon/tyranids_turret_mine_launcher_improved_hierophant.rgd",
+      "sha256": "b40a26731fb0a63c07be362563e6f9fb69e1f16f73da71a5707d6eef353598f1"
+    },
+    {
+      "id": "weapon/tyranids_turret_mine_launcher_improved_hierophant.lua",
+      "sha256": "823d5fd602649fb89137a980d6f9687c58f110311d92127e109c9c6254f8abf7"
+    },
+    {
+      "id": "weapon/tyranids_turret_mine_launcher_pivot.rgd",
+      "sha256": "1d235c8b1a3b634a9c09008f271ed8836f205f6b0a114e1fb9cda874160ca8c6"
+    },
+    {
+      "id": "weapon/tyranids_turret_mine_launcher_pivot.lua",
+      "sha256": "f772c8d2c96a6b39387f705f7be7735f0cd29637402754cccce00a1f7d8bfd51"
+    },
+    {
+      "id": "weapon/tyranids_venom_canon_carnifex.rgd",
+      "sha256": "ccf7d8040d3c208490743d969ac3d4802da125feaeaf356eb0ae4c157a3b5af8"
+    },
+    {
+      "id": "weapon/tyranids_venom_canon_carnifex.lua",
+      "sha256": "ac9cadab5649b53a665c4898f2dc2d2498c02d77df9535a345210d0d0fa37995"
+    },
+    {
+      "id": "weapon/tyranids_venom_canon_hierophant.rgd",
+      "sha256": "c76f969175f6cf7edf16486f6ef5b2ab2c1e4baa36419229360367395dc845cc"
+    },
+    {
+      "id": "weapon/tyranids_venom_canon_hierophant.lua",
+      "sha256": "f010d17f5fe6c2bd410db035c5f7600a17efbc68ea06dc435deeab96c1cc0d28"
+    },
+    {
+      "id": "weapon/tyranids_venom_canon_hivetyrant.rgd",
+      "sha256": "a0cd9317485a48136750069fab26fd7c8e21ec1a818ae165a993064060e54927"
+    },
+    {
+      "id": "weapon/tyranids_venom_canon_hivetyrant.lua",
+      "sha256": "30fcd5e02f7008bf25961040e9f5e7e07b9c540fd8c4a7dc499ad5ae5b2c30c2"
+    },
+    {
+      "id": "weapon/tyranids_venom_canon_improved_hierophant.rgd",
+      "sha256": "0e740c23c1703f8d9a17deac786b3dc5e7c7e4318a4d142ed086f67f265a0942"
+    },
+    {
+      "id": "weapon/tyranids_venom_canon_improved_hierophant.lua",
+      "sha256": "b432dff9edeb15f6c821fbd0816d919ac1494681d605ecf6910c15b52ab438da"
+    },
+    {
+      "id": "weapon/tyranids_venom_canon_improved_left_hierophant.rgd",
+      "sha256": "c81c5a6f3d467e6e6de6865d234fe4e8691e86dd8804b25047031945a71d1583"
+    },
+    {
+      "id": "weapon/tyranids_venom_canon_improved_left_hierophant.lua",
+      "sha256": "1fddac32410d01f954f167426f3afb7970dd297541e5f74dc706944353127e28"
+    },
+    {
+      "id": "weapon/tyranids_venom_canon_khazi_carnifex.rgd",
+      "sha256": "1579ac7a9581ad9086f1012708b728c648654ac5fa2a00f9b6e10baa39cd9b14"
+    },
+    {
+      "id": "weapon/tyranids_venom_canon_khazi_carnifex.lua",
+      "sha256": "81c49efacd11cb14b9fbd935d1c567a465285e4d508962ee33bda67e3ef90b6d"
+    },
+    {
+      "id": "weapon/tyranids_venom_canon_uberfex.rgd",
+      "sha256": "242bafc1dc25d022520369202fdf08e63c2e20f54fe4e828b6b33f342c5af45e"
+    },
+    {
+      "id": "weapon/tyranids_venom_canon_uberfex.lua",
+      "sha256": "37c914caa68264e3104206f31c7a7397d32370e16e1e1fa483fc0939e978c226"
+    },
+    {
+      "id": "weapon/tyranids_venom_canon_warrior.rgd",
+      "sha256": "fe019b2d27ffb9f72ed5a4221b49a25dedee8bb309373787ff3dddfd561653ca"
+    },
+    {
+      "id": "weapon/tyranids_venom_canon_warrior.lua",
+      "sha256": "252b4eb0ad6d06d872e09353c6db4907fae1e36a5b062b1a78ad865387077625"
+    },
+    {
+      "id": "weapon/tyranids_wargear_broodlord_massive_rending_claws.rgd",
+      "sha256": "9becfadef47c36220fadd32c6522f4b752b7b98631a2ccc117183fe63ec55ad4"
+    },
+    {
+      "id": "weapon/tyranids_wargear_broodlord_massive_rending_claws.lua",
+      "sha256": "acc59bbc733c79653f5ad7a339a4c6bd87693681cb3c2561dbcb47a227408497"
+    },
+    {
+      "id": "weapon/tyranids_wargear_broodlord_scything_talons.rgd",
+      "sha256": "fa1a0416568862c75220a984385d8260198f6c129674565ff55d5b450162f811"
+    },
+    {
+      "id": "weapon/tyranids_wargear_broodlord_scything_talons.lua",
+      "sha256": "b5e4e8aa5bdb386b03eadb382071ead243aff9f241569564209d19825fc48fc9"
+    },
+    {
+      "id": "weapon/tyranids_zoanthropes_blast.rgd",
+      "sha256": "1c7c51f06edffa735fae4d4916b53a0818c766ae87b8f42d0870c1c08a98ac58"
+    },
+    {
+      "id": "weapon/tyranids_zoanthropes_blast.lua",
+      "sha256": "6b49105bca53e8987bfa463b25c8a6cc409804d6acce565c47fbed1f95c31492"
+    },
+    {
+      "id": "research/tyranids_apocalypse_research.rgd",
+      "sha256": "07ca3ec04ac9b544b5780a4b43a8c30f98aa660ad907c30c4add1b2167978778"
+    },
+    {
+      "id": "research/tyranids_apocalypse_research.lua",
+      "sha256": "161ccbded26f3ff5f97fcac3992d1d3e89e9f595288874c04076bf6b42cd9708"
+    },
+    {
+      "id": "research/tyranids_arrival3_research.rgd",
+      "sha256": "f6d325ef2cee53db569d9409ea6929a5cecee21348136deea0ab0b5107c3e067"
+    },
+    {
+      "id": "research/tyranids_arrival3_research.lua",
+      "sha256": "d7ffda801fbf44ace64615729b5e55304407f876b6e0213d450c48b48bd89cc9"
+    },
+    {
+      "id": "research/tyranids_assimilation_research.rgd",
+      "sha256": "04e9872f96db2144aee6c7080902d1ac15c2639c83ff247085e0a61405480ead"
+    },
+    {
+      "id": "research/tyranids_assimilation_research.lua",
+      "sha256": "8263622c5b3c9d54a3bdadabb237840772a262823572959e7e45b594d78d0105"
+    },
+    {
+      "id": "research/tyranids_biobomb_research.rgd",
+      "sha256": "30872697e2cba72ed50e05a739601dc1e8611bbfb8cf07c66d9605eb4db0139b"
+    },
+    {
+      "id": "research/tyranids_biobomb_research.lua",
+      "sha256": "1146683d1a385fb1c51608facd2aaa580db0a4010fc027687722f806e247eba8"
+    },
+    {
+      "id": "research/tyranids_building_miasmax2_research.rgd",
+      "sha256": "639455059c3673e3e822addb97f0a982c5a16b121f5e0baf067a63119ca68443"
+    },
+    {
+      "id": "research/tyranids_building_miasmax2_research.lua",
+      "sha256": "cfd4279cfd3832fcdb5bc0687d0a54bc63fc7441e7f553d792e28d9c852068fc"
+    },
+    {
+      "id": "research/tyranids_building_synapse_aurax2_research.rgd",
+      "sha256": "c081a9a042efc90ff1833f973bbeca0d28b2612f2a3e541654372f1af4b304d3"
+    },
+    {
+      "id": "research/tyranids_building_synapse_aurax2_research.lua",
+      "sha256": "a7c819cdf4054ce9f34a31d5b16adf040e007ba6cd06b7eae465194e3c6a645e"
+    },
+    {
+      "id": "research/tyranids_caps_research.rgd",
+      "sha256": "319449e561b8544d1a0b8d424ba47f4b283c69cc1316b56e31033634245f1fda"
+    },
+    {
+      "id": "research/tyranids_caps_research.lua",
+      "sha256": "ec85d7332bcf007e9f25cbc80f5b0c8d670ab22755430cc1fc26bf1f32d43759"
+    },
+    {
+      "id": "research/tyranids_caps_research_1.rgd",
+      "sha256": "dbbfff45f8134aed77d5153e48ca430bf6a8cec6885414f10e6b94fafaafea09"
+    },
+    {
+      "id": "research/tyranids_caps_research_1.lua",
+      "sha256": "0090ae16a6fdc77cbc5fdb6941c17a9e35321772381832a204769a64f9dddb90"
+    },
+    {
+      "id": "research/tyranids_caps_research_2.rgd",
+      "sha256": "51b3bba7ca752887e70a1123c624d169c0fb75cef4cdd943656a15f1ffe2a2d2"
+    },
+    {
+      "id": "research/tyranids_caps_research_2.lua",
+      "sha256": "a35753203132cf75d52a63e6cfcf1fa74c98e712eb84c46b8642961f12577e73"
+    },
+    {
+      "id": "research/tyranids_caps_research_3.rgd",
+      "sha256": "85b04ee906850fc3f8857fe150a50a86c2e9b835956a51387db16bd8f8ca4f72"
+    },
+    {
+      "id": "research/tyranids_caps_research_3.lua",
+      "sha256": "0eb50fa9647be45d67b66147825289f99505d10b800b0de6f298e1dfff4f5b9c"
+    },
+    {
+      "id": "research/tyranids_caps_research_4.rgd",
+      "sha256": "491fd157c89e02775bc4798b90b71d82aaa6d37290f41c5697158fdd386fd792"
+    },
+    {
+      "id": "research/tyranids_caps_research_4.lua",
+      "sha256": "fc9349963a65a19d63831f0ceb1b8546d1f53da8480e8c5af697da81b68e283d"
+    },
+    {
+      "id": "research/tyranids_carnifex_ext_carapace_research.rgd",
+      "sha256": "08d2a4ec8595307540dd29e37172f5f381ce32d644888fb79417a65c79e2d798"
+    },
+    {
+      "id": "research/tyranids_carnifex_ext_carapace_research.lua",
+      "sha256": "2de0fca2873206d870b12a02597ad924a4796e9f686fb8a331eb1991213c5432"
+    },
+    {
+      "id": "research/tyranids_carnifex_implant_research.rgd",
+      "sha256": "5e34f8998338b153e88d5d78988e6bb395343c307821bfe7f01076b4fed895db"
+    },
+    {
+      "id": "research/tyranids_carnifex_implant_research.lua",
+      "sha256": "2436efe62baa7b23028c855a621156f7605ed60bdb6d565d4149bef8e7edfdf2"
+    },
+    {
+      "id": "research/tyranids_carnifex_regeneration_research.rgd",
+      "sha256": "29720f9c11e2297be28f245a1b1186684c3b4a6f666c4408af518bd61f286b24"
+    },
+    {
+      "id": "research/tyranids_carnifex_regeneration_research.lua",
+      "sha256": "dd81245d4a49e8943ae5f032bb78a1255daeeea446903c1c9e4779c1f97e5549"
+    },
+    {
+      "id": "research/tyranids_carnifex_thorned_carapace_research.rgd",
+      "sha256": "bdb5233747de7b8c07df1321a3e1beb2330a97610b8fb39a339edecddabea7c0"
+    },
+    {
+      "id": "research/tyranids_carnifex_thorned_carapace_research.lua",
+      "sha256": "89b61b75c0979a87f876546ed2144a6d2d0fd129b88ddd64dcc9839fac5ccf6b"
+    },
+    {
+      "id": "research/tyranids_carnifex_toxic_miasma_research.rgd",
+      "sha256": "b28e6755b859f56886d2101d6fded75c6febd74f3a417e3d878484079df2e36f"
+    },
+    {
+      "id": "research/tyranids_carnifex_toxic_miasma_research.lua",
+      "sha256": "cc84cbb4e6d9a4dc3d96d7803a1bca484868f22a9321bd5727cea6d3bfbefe73"
+    },
+    {
+      "id": "research/tyranids_commander_level1_research.rgd",
+      "sha256": "73b9157b5973e384ad408ff91a265d2f57aa493b54eebd18a9cbcb3801154c4a"
+    },
+    {
+      "id": "research/tyranids_commander_level1_research.lua",
+      "sha256": "7b83699da051f9fc7b50370eb41d3f18cbfddcaba93da35638b2d92ec5c083e3"
+    },
+    {
+      "id": "research/tyranids_commander_level2_research.rgd",
+      "sha256": "b4ead52cbc00ecdbbeeb22880b52e511c726b7bbbf497b0c8c2050b37ad20c31"
+    },
+    {
+      "id": "research/tyranids_commander_level2_research.lua",
+      "sha256": "f0cbf690cb1cb78f9a52781675f734078d9838cf9adb3c78d4fd75ab2a225633"
+    },
+    {
+      "id": "research/tyranids_commander_level3_research.rgd",
+      "sha256": "f09d1fed6355828c24decd541e23b0fcaaa3ce2912c5f9602bb42e6c219ced7a"
+    },
+    {
+      "id": "research/tyranids_commander_level3_research.lua",
+      "sha256": "536f240b9d5fe6ec3defd273d50b71df23997f905fc75ee36d1eedd95197ec90"
+    },
+    {
+      "id": "research/tyranids_commander_level4_research.rgd",
+      "sha256": "6b6a6b11edafa8ea4add6af0ea1c44bcf9015d29fa8108046822ff0715751c47"
+    },
+    {
+      "id": "research/tyranids_commander_level4_research.lua",
+      "sha256": "30b978592319cee180bf74ab214761d706b6264a6556bebbfc8d61100540490e"
+    },
+    {
+      "id": "research/tyranids_commander_level5_research.rgd",
+      "sha256": "aeae608dbcc745011360e7676b6db70482f518ec520daef5300c8398e3d7aaca"
+    },
+    {
+      "id": "research/tyranids_commander_level5_research.lua",
+      "sha256": "0bc8b9deeebe23fcbbc8906520ff44b17df8fe6d4bcc7bcc15556e281df533cc"
+    },
+    {
+      "id": "research/tyranids_commander_level6_research.rgd",
+      "sha256": "5e9f46ed4684eb1723fcde44777ed1fd6f0e8f21df9e1d2e3fcba5253a123f7b"
+    },
+    {
+      "id": "research/tyranids_commander_level6_research.lua",
+      "sha256": "01bbfa73660d68dbee63ae683257d5194ebab5832bee8a233a34a5c0d96dfb2e"
+    },
+    {
+      "id": "research/tyranids_commander_level7_research.rgd",
+      "sha256": "9c92cd4b4cf5c5d5c0b23b3c41e1c4b3b3a40338ef14b5e1e5d3176bbfba3d2c"
+    },
+    {
+      "id": "research/tyranids_commander_level7_research.lua",
+      "sha256": "f9b51ddbc8b0e50a115e55996866f6bf595053d6b257585455cb4ece9d087c2a"
+    },
+    {
+      "id": "research/tyranids_eatworld_research.rgd",
+      "sha256": "769ce8851c5711c0abbb1e54974a07a8f9c9ac203ae23bb8d33b06042b23ca44"
+    },
+    {
+      "id": "research/tyranids_eatworld_research.lua",
+      "sha256": "d10b5ca072b1987a01ae7023a79d566ab0fe51f1427c68ee0796ea05e1847627"
+    },
+    {
+      "id": "research/tyranids_errection_research.rgd",
+      "sha256": "643f8d13fbe87f3b2b37374f52fc901c322dd4d6dbafe2ac830ff60dd76da976"
+    },
+    {
+      "id": "research/tyranids_errection_research.lua",
+      "sha256": "8521a8146d999419ac56320a00236c8d2cc069deb8799059339fff86e96defce"
+    },
+    {
+      "id": "research/tyranids_gaunt_devourer_research.rgd",
+      "sha256": "da40fc915303b01243fe6b1f94a6bab16464540128f898ada8c335fbd7f60d15"
+    },
+    {
+      "id": "research/tyranids_gaunt_devourer_research.lua",
+      "sha256": "9194caeecb90bdb4a6bcdededa6b3f294d50629d4adcc29c250d5470cf0fb0a4"
+    },
+    {
+      "id": "research/tyranids_gaunt_upgrade_research_1.rgd",
+      "sha256": "d171d9a1217ae3e9d14c2106c21dc62261dfc9c90f6503b086ebdb27850bca46"
+    },
+    {
+      "id": "research/tyranids_gaunt_upgrade_research_1.lua",
+      "sha256": "236307641dd8033af096a621786f1ee00b902af2990135ac4369fbac74ca20fc"
+    },
+    {
+      "id": "research/tyranids_gaunt_upgrade_research_11.rgd",
+      "sha256": "d5b591cfab4dc5e94d0e1dc6e48143600ec46744cb3d72f3f66d2603147e1aae"
+    },
+    {
+      "id": "research/tyranids_gaunt_upgrade_research_11.lua",
+      "sha256": "6fc4c9895aa636e7377912a03884daf87071e1a30e7e0e80b35fc62e5d172ef6"
+    },
+    {
+      "id": "research/tyranids_gaunt_upgrade_research_2.rgd",
+      "sha256": "47ec3e83fe0c455f0209f90583666bb80a39fcde06ab6302f493556fe38a7a10"
+    },
+    {
+      "id": "research/tyranids_gaunt_upgrade_research_2.lua",
+      "sha256": "e60b3b9bedd44d500795d564ecaae67ab629ef83df7ca00619f8781adc697a4b"
+    },
+    {
+      "id": "research/tyranids_gaunt_upgrade_research_22.rgd",
+      "sha256": "27b535510287b6c848152ec2b33f5164cb4f174f55c5e12f0b5ebe3b1030dfe3"
+    },
+    {
+      "id": "research/tyranids_gaunt_upgrade_research_22.lua",
+      "sha256": "bd9a88aa0d1a47265a921d84e93c51736b82b0ccdad4e07d3fc0aa99ccef196f"
+    },
+    {
+      "id": "research/tyranids_gaunt_upgrade_research_3.rgd",
+      "sha256": "bcd9222e3fdffe8abac37ca7d4d1a9f540a815903ee3aefb4a25bfdb58997441"
+    },
+    {
+      "id": "research/tyranids_gaunt_upgrade_research_3.lua",
+      "sha256": "b83db9d46d7fee88cf77c687ec433fef6b25feb67eab66396f5177654f150128"
+    },
+    {
+      "id": "research/tyranids_gaunt_won.rgd",
+      "sha256": "d3e45b5b5d25aab4335108ef545ed34a0714d08ca09f8b5ca6329f4bccecc11b"
+    },
+    {
+      "id": "research/tyranids_gaunt_won.lua",
+      "sha256": "73dfbbc56ccfeda5f3a01376bea5476c1e01a1318214c1974aa0ab1ff3e3b139"
+    },
+    {
+      "id": "research/tyranids_generator_boost_research_1.rgd",
+      "sha256": "7a16476fae517a23f3b02e9d4bdc88b50c71127729b2c20ecd02650ec21ce476"
+    },
+    {
+      "id": "research/tyranids_generator_boost_research_1.lua",
+      "sha256": "52afb8f9cb04a97023e5ad5da8fcf8da7989eaae25bf6c61b5f118a5d6298ea6"
+    },
+    {
+      "id": "research/tyranids_generator_boost_research_2.rgd",
+      "sha256": "3501587146e0bc57e1a597a30186ba9fbeb4f773b3e12a99f05e7acca73cebe1"
+    },
+    {
+      "id": "research/tyranids_generator_boost_research_2.lua",
+      "sha256": "3b023ff37642fdd34482b57740db8a1f5c8a806bb8582702f742e428f2014366"
+    },
+    {
+      "id": "research/tyranids_generator_boost_research_3.rgd",
+      "sha256": "24482f27cc858d91def0a810e2cdbbd0eb483a18ae5e4fd46d2bd0ee38e6a80c"
+    },
+    {
+      "id": "research/tyranids_generator_boost_research_3.lua",
+      "sha256": "5de7ce481581df2166d99cea58b31715f14f1dee2dd9e986d7d81ad9fbc02475"
+    },
+    {
+      "id": "research/tyranids_generator_boost_research_4.rgd",
+      "sha256": "5691056dbd08317f665f3ed56ed0ea37ad943b7c5f93184209c1216dcd41649e"
+    },
+    {
+      "id": "research/tyranids_generator_boost_research_4.lua",
+      "sha256": "77d529a35071d412778c030a732f8f880a5e9e045637c344fbd212f94a6639bc"
+    },
+    {
+      "id": "research/tyranids_generator_boost_research_5.rgd",
+      "sha256": "faf5c9be637c984ed9a094372f02692c761e2b9ed1793b52942b35b9ad32e759"
+    },
+    {
+      "id": "research/tyranids_generator_boost_research_5.lua",
+      "sha256": "44195be10d04216e6e84802ca795059e16f24011706438dada25a3365f4ad0f6"
+    },
+    {
+      "id": "research/tyranids_genestealer_bl_infiltration_research.rgd",
+      "sha256": "1dd9d64c79089a6cc4d0b68313072c474310ff7186852fe4c5f3ccb9f66a4537"
+    },
+    {
+      "id": "research/tyranids_genestealer_bl_infiltration_research.lua",
+      "sha256": "61fc8262ebfd4fd70fc69422a432f3956d7ba3a95fd775e83b0634cd9661fca6"
+    },
+    {
+      "id": "research/tyranids_genestealer_heavy_armor.rgd",
+      "sha256": "bb2813fac952e788acd20e89f628a94cad176ab08844e88666694bd821e4a934"
+    },
+    {
+      "id": "research/tyranids_genestealer_heavy_armor.lua",
+      "sha256": "08870669b166b10a1af0f426f50fdb1dd50b4bf64383bd083557bee25838f44e"
+    },
+    {
+      "id": "research/tyranids_genestealer_implant_research.rgd",
+      "sha256": "26b7fdb1a7cebbeea15b39cebab854d6a7cad43ed732987e65f2ec33d511e5f4"
+    },
+    {
+      "id": "research/tyranids_genestealer_implant_research.lua",
+      "sha256": "6f7cf2dc8d087ca7099bc7a538a9be411d596a87d04ec068c6ec6139407779cb"
+    },
+    {
+      "id": "research/tyranids_genestealer_scyth_research.rgd",
+      "sha256": "1a9f841a215a06fce8ff1262bd2e543fd7f91392277540176f652f4f4a7517ab"
+    },
+    {
+      "id": "research/tyranids_genestealer_scyth_research.lua",
+      "sha256": "7d9866a1d465262c68aebc24d3c9656f80e1c650876bf42fa2be34b0b9fe0e8d"
+    },
+    {
+      "id": "research/tyranids_genestealer_senses_research.rgd",
+      "sha256": "081f644abfdbee983cb826ac53d2d68c01a8598ea33c203123c925e0aabe335a"
+    },
+    {
+      "id": "research/tyranids_genestealer_senses_research.lua",
+      "sha256": "d797d39e968c943877b654407328dbbce18e750ae1d97154992ab39011a0b6d3"
+    },
+    {
+      "id": "research/tyranids_genestealer_tendrils_research.rgd",
+      "sha256": "5b64ee3c76b14cf628094df7fc0f366f4c635f52788b262651ac296a611dfd5e"
+    },
+    {
+      "id": "research/tyranids_genestealer_tendrils_research.lua",
+      "sha256": "d56736e6697c71c1b6cee21f5af2c52429290838951bc1d02d33487a4cf6501d"
+    },
+    {
+      "id": "research/tyranids_genestealer_upgrade_research_1.rgd",
+      "sha256": "5389abae33e22f686eba061cdbd6cc11cabfd3fa3f3db4a9d563f5b64fa52432"
+    },
+    {
+      "id": "research/tyranids_genestealer_upgrade_research_1.lua",
+      "sha256": "89829e2f510d4b639aa70cb89c2bcec182cd4aae19876df4f9448d678ff37666"
+    },
+    {
+      "id": "research/tyranids_genestealer_upgrade_research_2.rgd",
+      "sha256": "b465996fb16685b4997a889de05625dfed9153b83f6a2808f7c06e79b1872061"
+    },
+    {
+      "id": "research/tyranids_genestealer_upgrade_research_2.lua",
+      "sha256": "3cebf32c98cc7470303e9f3712b1564e29352cf34a947f68954282fb0c7447d1"
+    },
+    {
+      "id": "research/tyranids_genestealer_upgrade_research_3.rgd",
+      "sha256": "1e16aef7eda322055da5b2ebf68be44dc0155d27e5da146442faf23aa9de22fe"
+    },
+    {
+      "id": "research/tyranids_genestealer_upgrade_research_3.lua",
+      "sha256": "8957fe91a939beb92e614625ce4440b00dcff08d993779778f44d9d88c5c057d"
+    },
+    {
+      "id": "research/tyranids_genestealer_won.rgd",
+      "sha256": "7f1e290083ec7351e4f078154330f6efac974b4a1fb7603117475cd30c367bf4"
+    },
+    {
+      "id": "research/tyranids_genestealer_won.lua",
+      "sha256": "d87a0e74a7139b485d673ddd14816656411126b744cc64057b07e54ec4ae5679"
+    },
+    {
+      "id": "research/tyranids_hivefleet_research.rgd",
+      "sha256": "ebf2fda8ef335d8b29042c106f906482f7ab5d19d409e2a2b690883d97ed40d2"
+    },
+    {
+      "id": "research/tyranids_hivefleet_research.lua",
+      "sha256": "7b3c914d3f1063b871e48ad0aa26e8ba24f2e986f8de906ef403df74e37e9c3a"
+    },
+    {
+      "id": "research/tyranids_hivetyrant_adrenal_research.rgd",
+      "sha256": "60be06905f238b8d7b25392d5c80ed21e4862dc967ecf65b18cdab6a696e7436"
+    },
+    {
+      "id": "research/tyranids_hivetyrant_adrenal_research.lua",
+      "sha256": "d4494073d203cd349ef954d89c5a2a3eb2ae63d782cf5691f4b65a5e5b26f17f"
+    },
+    {
+      "id": "research/tyranids_hivetyrant_carapace_research.rgd",
+      "sha256": "f5eccb0006374bf642bbee50bf7abe43908359fcd7af583a21fd173a11cef865"
+    },
+    {
+      "id": "research/tyranids_hivetyrant_carapace_research.lua",
+      "sha256": "35107aa37dd427d0d136522bd2fb0dbd4650c74e916003a44a21498ff9ca5b3d"
+    },
+    {
+      "id": "research/tyranids_hivetyrant_implant_research.rgd",
+      "sha256": "7ce5631a0cea2ed5a2980e1c31842372df14d2041813bc19193abf4bacfe71a2"
+    },
+    {
+      "id": "research/tyranids_hivetyrant_implant_research.lua",
+      "sha256": "d234796670e5bd2e6ba473b8c7849fceb0dbdeb0fd206fde9e29c982e240021f"
+    },
+    {
+      "id": "research/tyranids_hivetyrant_toxic_miasma_research.rgd",
+      "sha256": "16e92d6d5af4dbfea5a46002b7804bb285f978267b4b377f2cbb18e630d33531"
+    },
+    {
+      "id": "research/tyranids_hivetyrant_toxic_miasma_research.lua",
+      "sha256": "04f11df8b3fd2ff907aefd1561b24cef64556984b9d14b4c0bba8c8f9e9eb12a"
+    },
+    {
+      "id": "research/tyranids_hivetyrant_warp_field_research.rgd",
+      "sha256": "fde0a1e737b4b06f7beb80c1533ca1b232a53013014a118f969bd2bce5dfdb9a"
+    },
+    {
+      "id": "research/tyranids_hivetyrant_warp_field_research.lua",
+      "sha256": "763cbcd030deb85be3c7f5daabd2260f458806a768a9e86cce2af0cb701e9b7f"
+    },
+    {
+      "id": "research/tyranids_hivetyrant_wings_research.rgd",
+      "sha256": "db2a1ef6b70f3fa7cff30c27bab4abe582a01ad1a5e09169e6a6ea05539d50b5"
+    },
+    {
+      "id": "research/tyranids_hivetyrant_wings_research.lua",
+      "sha256": "c75e814f069b8b178dbd8454fcc418c962712fbd8a13cb412da64030490cb16c"
+    },
+    {
+      "id": "research/tyranids_hormagaunt_adrenal_glands_research.rgd",
+      "sha256": "a354698a772af057efec1c32e5baaf4063758ecae8ba1d2bcf674bf0e196731f"
+    },
+    {
+      "id": "research/tyranids_hormagaunt_adrenal_glands_research.lua",
+      "sha256": "aa37a6cb66ba4216b5c668612f6fc46100f07fe9056dde606779ac33d80798a5"
+    },
+    {
+      "id": "research/tyranids_lictor_adrenal_research.rgd",
+      "sha256": "226a16afba57c46cc1a3bb6f2bc23c7e89ed1b1659da0e4d6915eabf7574fc93"
+    },
+    {
+      "id": "research/tyranids_lictor_adrenal_research.lua",
+      "sha256": "c59820cf625592a3738b3b2804c1c6f15c5a7eb91288ef419d0bdedb0a8a9f35"
+    },
+    {
+      "id": "research/tyranids_lictor_implant_research.rgd",
+      "sha256": "e19aa1670a770cd3a4a30c996e07b65644847d561c4d0ad50533aef5b8db3c7a"
+    },
+    {
+      "id": "research/tyranids_lictor_implant_research.lua",
+      "sha256": "0e9c558db5a8c10369e622e244a00f8af5507ea1575a54d5733c8c09f15c5c9b"
+    },
+    {
+      "id": "research/tyranids_lictor_senses_research.rgd",
+      "sha256": "8c56880478ad903c8a1367e224cc6e47bab752456d3dc713564d3f154ecf8698"
+    },
+    {
+      "id": "research/tyranids_lictor_senses_research.lua",
+      "sha256": "41f45cc6e2ee9529819d9207217f7f133cb832efb8bba6be075ae8e0681fd647"
+    },
+    {
+      "id": "research/tyranids_lictor_tendrils_research.rgd",
+      "sha256": "3ecc1f00bc36cb6e7e84e5c52742334a77bf7f3b8820658ea4e311a0385291d2"
+    },
+    {
+      "id": "research/tyranids_lictor_tendrils_research.lua",
+      "sha256": "0475f653fcc1e9861ef77aba3c84ab85b36d9bdf5b3452f49d8d00adc4f78663"
+    },
+    {
+      "id": "research/tyranids_lictor_upgrade_research_1.rgd",
+      "sha256": "52af7c7c53c7a35d268a3aba4b3d08b867eb8536b0d2578cb215513eb55d215e"
+    },
+    {
+      "id": "research/tyranids_lictor_upgrade_research_1.lua",
+      "sha256": "6b4951bf9a92c1d0e1cfff59a2c2b9fdf243be4e3a070bb8455f87cd6a4b70b0"
+    },
+    {
+      "id": "research/tyranids_lictor_upgrade_research_2.rgd",
+      "sha256": "b4f702eb02618566c28a704089f6fca6f0cfa10a7486bb5dfe9fd16ac5b91f02"
+    },
+    {
+      "id": "research/tyranids_lictor_upgrade_research_2.lua",
+      "sha256": "5d15af99b527578d98999048f42ee5dd504a8a263af1d3737531cf07f2895ae4"
+    },
+    {
+      "id": "research/tyranids_lictor_upgrade_research_3.rgd",
+      "sha256": "b123b283257c8efd945a03b488749d082c8cc8f54720c29dd71b0920aef1d589"
+    },
+    {
+      "id": "research/tyranids_lictor_upgrade_research_3.lua",
+      "sha256": "038ffa1de1ef30435f8faf4e6a2a9f8fb24d8c3b88bc00b7c59c08fbacb34fe9"
+    },
+    {
+      "id": "research/tyranids_lp_toxic_miasma_research.rgd",
+      "sha256": "637e0082e49be4b48dac9ffb6c534927c73d16e82a1bf29f4f26ab4b21c87d63"
+    },
+    {
+      "id": "research/tyranids_lp_toxic_miasma_research.lua",
+      "sha256": "e977b609935a449ff5eb346f03ac8dcab6d53374c2dd427aa484ab2cac9f8124"
+    },
+    {
+      "id": "research/tyranids_power_research.rgd",
+      "sha256": "5ba3c0edf904cd3777f600e0af1af6f43da5936f0dc7a07c211a19e91f42cdf7"
+    },
+    {
+      "id": "research/tyranids_power_research.lua",
+      "sha256": "6d9b599605ba91596779e5d21c578d588d17ff3829eec2da4089b735fd254be6"
+    },
+    {
+      "id": "research/tyranids_power_research_2.rgd",
+      "sha256": "9e989f41807e71335f824e95386e0c91105fe145cf4391199ba24838b9492c97"
+    },
+    {
+      "id": "research/tyranids_power_research_2.lua",
+      "sha256": "e5691d01c319e0b7c6bce1e56660fda0ca88fd876024abcb004dd04843a2baa9"
+    },
+    {
+      "id": "research/tyranids_power_research_3.rgd",
+      "sha256": "49a3292295e8f01d2e4a2a2b34f70ae88034e73c0a0b36f9d6afe55789368045"
+    },
+    {
+      "id": "research/tyranids_power_research_3.lua",
+      "sha256": "4cff9ca82522541f52cfda0af5bd8f9cf46e4325f26428a393579cfd2136b3e1"
+    },
+    {
+      "id": "research/tyranids_power_research_4.rgd",
+      "sha256": "71762ad9c5de65a1ceedf8eb9db8e8f1669cde8d71a82459378918729ad30391"
+    },
+    {
+      "id": "research/tyranids_power_research_4.lua",
+      "sha256": "d9091797fee2c02cb63bd3c3cc557bcb218f941d2b71693a93f555bca754fa4d"
+    },
+    {
+      "id": "research/tyranids_power_research_5.rgd",
+      "sha256": "2020eaa6971af7ad9ec5d0033747be58e75f4abed43e89a2837b1cae01673138"
+    },
+    {
+      "id": "research/tyranids_power_research_5.lua",
+      "sha256": "4661e19688346a217e0e4c8d3b8c426a60a9639daf62a3cace6a2636e936618e"
+    },
+    {
+      "id": "research/tyranids_relic_research_1.rgd",
+      "sha256": "9c31297afaabab5f0f3d20b059a8728ac7aaf1359cad995dc038245353e929fa"
+    },
+    {
+      "id": "research/tyranids_relic_research_1.lua",
+      "sha256": "5f9175290d02ef715a4c03ba569d744e6dd665a8153ebf9d48e29afb6e51dd5f"
+    },
+    {
+      "id": "research/tyranids_relic_research_2.rgd",
+      "sha256": "6c8de3372a6ce3f36bdea3a692b50d26c1c511b89d8b16c66732bbd1560cca93"
+    },
+    {
+      "id": "research/tyranids_relic_research_2.lua",
+      "sha256": "de853e853d4b5fea8f58f61a6d6945e4763a2ef4efcdf68398d905792141d018"
+    },
+    {
+      "id": "research/tyranids_requisition_research_1.rgd",
+      "sha256": "d5d641d105f2f06f5cdd54ce050d55ecf251e348f8b040ba393a1c4064ed0352"
+    },
+    {
+      "id": "research/tyranids_requisition_research_1.lua",
+      "sha256": "5be001d87174ab8081b298325d8a53725ffcb39df5e3f2a5618f086daf841c63"
+    },
+    {
+      "id": "research/tyranids_requisition_research_2.rgd",
+      "sha256": "7bb86dbba473124f5bf4bd15f78875198c92f0f7b53f227a487f1e3741cab4b7"
+    },
+    {
+      "id": "research/tyranids_requisition_research_2.lua",
+      "sha256": "7dd6918974f88691b1c989716cb7a9af94e4087eddcaa47ff30b8c1e89387579"
+    },
+    {
+      "id": "research/tyranids_requisition_research_3.rgd",
+      "sha256": "0824a66c781ca37ae4a565bdc6944113eb6c4ddd0ccd23bb41b7b90a7f300710"
+    },
+    {
+      "id": "research/tyranids_requisition_research_3.lua",
+      "sha256": "8d27f7dacce001ee0d047d4a907201deff5c26f0be26e650b04608ac551f3ffd"
+    },
+    {
+      "id": "research/tyranids_requisition_research_4.rgd",
+      "sha256": "f44c31abfb579a6ff36242084504082631ad8d61e25d90a13ec199e690fba696"
+    },
+    {
+      "id": "research/tyranids_requisition_research_4.lua",
+      "sha256": "ad05d1912a94eadbcf90394309c62ba6f4a5a908561a732b2984c86fd7c7a9ba"
+    },
+    {
+      "id": "research/tyranids_requisition_research_5.rgd",
+      "sha256": "73ceab62e91f74a52795c5a7098d61ec1de12ea63d8b2d5fc6ef97b66e8fb777"
+    },
+    {
+      "id": "research/tyranids_requisition_research_5.lua",
+      "sha256": "4d3f4b92c51bf7b9f2209b10c665d268eca9c0969c426b148c3e0c7b85cbcab2"
+    },
+    {
+      "id": "research/tyranids_ripper_leaping_research.rgd",
+      "sha256": "b781c2d27bc592e65d58df9971390f20d78d8596656af3a74fe56b31f658a598"
+    },
+    {
+      "id": "research/tyranids_ripper_leaping_research.lua",
+      "sha256": "b004761c3654c4c9b3c11dd9883a34767c45f6ee5209926006cbdafac40a04a8"
+    },
+    {
+      "id": "research/tyranids_ripper_toxin_sacs_research.rgd",
+      "sha256": "e12fa0df9cc9fcdefd3069c00b24cfa670238f76f5f42fbe8b35eb82cd57d45c"
+    },
+    {
+      "id": "research/tyranids_ripper_toxin_sacs_research.lua",
+      "sha256": "492bc594445bb203769c312294ec1ccfa3fb634791edff8facde2e4bdd730bcc"
+    },
+    {
+      "id": "research/tyranids_swarmlord_abilities_research.rgd",
+      "sha256": "a85037f6c74fda2b0f7ad0ff9da02f7fc493d2aeecf103ed49ec05ace0a7d59c"
+    },
+    {
+      "id": "research/tyranids_swarmlord_abilities_research.lua",
+      "sha256": "7a6d2d2f8ea0b0f9c305b2255e55979b1f29875c5cbcd23c67d7335b2dde5d4c"
+    },
+    {
+      "id": "research/tyranids_swarmlord_blades_research.rgd",
+      "sha256": "8bc20db699659adfc39c0f31ec5ba9d311b79cfeba2ced58b048a8e28e39b39e"
+    },
+    {
+      "id": "research/tyranids_swarmlord_blades_research.lua",
+      "sha256": "ad6975051b59e4aef05bd37c74929b1bb453c3ba02363d9b1f4bf2449c4f7ef1"
+    },
+    {
+      "id": "research/tyranids_swarmlord_carapace_research.rgd",
+      "sha256": "e328659cc688bfac55ff0b7974517b090c022969a4c125b288dca74abc0f2c57"
+    },
+    {
+      "id": "research/tyranids_swarmlord_carapace_research.lua",
+      "sha256": "e8f463349b72e590ddb8da3f8663146b84f9a0677d5571251a88b4753ccf8ee8"
+    },
+    {
+      "id": "research/tyranids_swarmlord_regeneration_research.rgd",
+      "sha256": "95b82f0463925ce49ab87a85381b1cb8976fe7b9a002962d9f29c16584efd61c"
+    },
+    {
+      "id": "research/tyranids_swarmlord_regeneration_research.lua",
+      "sha256": "42860c21094d01a3e67170ed8a16d8321d9b8914b232f8068ce908966cc6a1f2"
+    },
+    {
+      "id": "research/tyranids_titan_armor2_research.rgd",
+      "sha256": "ea3aabdabd5c4f38d405cd46adb059f7a3a478a4e4a1730d22e35db1822ef7a2"
+    },
+    {
+      "id": "research/tyranids_titan_armor2_research.lua",
+      "sha256": "200907a889f42085d1f219267677c54dd52e80c82a1cef4d0577d71d53f2a019"
+    },
+    {
+      "id": "research/tyranids_titan_armor_research.rgd",
+      "sha256": "604cd9ba58f7b732b813cd61cd755ddc61c6a9ec555915f91a09ec4a09a41ca9"
+    },
+    {
+      "id": "research/tyranids_titan_armor_research.lua",
+      "sha256": "a8b74489ccf68637eb898170d5864e108a2ba2c5918d6396598f2a17a0493bd7"
+    },
+    {
+      "id": "research/tyranids_titan_bioplasma_research.rgd",
+      "sha256": "13d4c88972c28334269ac79b9078dd3cebe3b5d08871cbf1143f2f90595d5750"
+    },
+    {
+      "id": "research/tyranids_titan_bioplasma_research.lua",
+      "sha256": "b83f154ab4b3bc1944720ef164757a91e971759e2db168284f8794689592af5a"
+    },
+    {
+      "id": "research/tyranids_titan_melee_research.rgd",
+      "sha256": "bf9931023ae11413ea46abf52fb2b84f0d7a7540504c682c401cba090d564659"
+    },
+    {
+      "id": "research/tyranids_titan_melee_research.lua",
+      "sha256": "d0a381fba7c5d13406b9709ad3fb709d4f6239ea8f990e38a9dd6733ff929b1e"
+    },
+    {
+      "id": "research/tyranids_titan_regen_research.rgd",
+      "sha256": "8d65bf1e4f7ff1640af5c306563e7a82640993a4ff18e841fd586dc43cad6043"
+    },
+    {
+      "id": "research/tyranids_titan_regen_research.lua",
+      "sha256": "a3bad4cec85fc81fee3ac2d11f79cd4a3a973e8ef9f8c43cae3ac67ae5f192d3"
+    },
+    {
+      "id": "research/tyranids_wargear_broodlord_adrenalin_glands.rgd",
+      "sha256": "3bb66a521016db443ceb2c61c942e73dac55d72ede147ae6b27ca4a9a1f45044"
+    },
+    {
+      "id": "research/tyranids_wargear_broodlord_adrenalin_glands.lua",
+      "sha256": "35c24097dd0f5a05e210f3cb31f18f08c537d7536d342ceaecec29a66ecb755c"
+    },
+    {
+      "id": "research/tyranids_wargear_broodlord_aura_of_despair.rgd",
+      "sha256": "9440911be7a7cd7b71eada46e9f9a277a779f18b49654be6596c4156760fe3a8"
+    },
+    {
+      "id": "research/tyranids_wargear_broodlord_aura_of_despair.lua",
+      "sha256": "f8c9e8ff5ab9dd864f5a03db0041d23090a96023aea2dec97a059f2e3641ccb4"
+    },
+    {
+      "id": "research/tyranids_wargear_broodlord_corrosive_miasma.rgd",
+      "sha256": "c04417babe86125914c57fdd33ecac3f2aa76e4f460826bd99644a0ff24b8921"
+    },
+    {
+      "id": "research/tyranids_wargear_broodlord_corrosive_miasma.lua",
+      "sha256": "d9aded6a9e5495df59ee858e5bc2a48050359132c0d7f8a144d7355b5a6e5d14"
+    },
+    {
+      "id": "research/tyranids_wargear_broodlord_hypnotic_gaze.rgd",
+      "sha256": "76e44822dde67ce2791ba259d5280b900c1d0be6d97584528ba15aaddf9bbb10"
+    },
+    {
+      "id": "research/tyranids_wargear_broodlord_hypnotic_gaze.lua",
+      "sha256": "6eb45cefee5ac5e47977959d0fec603a8b0cc235332dffb1c52416580402c3c9"
+    },
+    {
+      "id": "research/tyranids_wargear_broodlord_massive_rending_claws.rgd",
+      "sha256": "413df6bf101a7ff6b2622475ea8924d8cf0c79d0910d1713a2b3908f5c6a47fc"
+    },
+    {
+      "id": "research/tyranids_wargear_broodlord_massive_rending_claws.lua",
+      "sha256": "19e07164e25ad0c36d0cc7d8436902cf61762ebf176b46e2c7e897d124351b94"
+    },
+    {
+      "id": "research/tyranids_wargear_broodlord_scything_talons.rgd",
+      "sha256": "4129955f1e3406765fb4e2a31ce66cdba3be39d3237d999737e71851d77490ce"
+    },
+    {
+      "id": "research/tyranids_wargear_broodlord_scything_talons.lua",
+      "sha256": "eb5174c3934b15b553e5ec2d67e2149326d27f6eb4392a97ddf67e3510949d33"
+    },
+    {
+      "id": "research/tyranids_wargear_broodlord_sharp_senses.rgd",
+      "sha256": "7f1772d569468a5fe44b0e3c96eb8d65a18a34f1027d37e983953ab24948521f"
+    },
+    {
+      "id": "research/tyranids_wargear_broodlord_sharp_senses.lua",
+      "sha256": "e4fe23041694d1d3ebd36a512ba74db215b4500c7c8c54db7221e836608b6fbd"
+    },
+    {
+      "id": "research/tyranids_wargear_broodlord_the_ymgarl_factor.rgd",
+      "sha256": "9498a039b58ee0128441ea2d7154b1b593c9777a85f7109ad8d1e714b56efdd3"
+    },
+    {
+      "id": "research/tyranids_wargear_broodlord_the_ymgarl_factor.lua",
+      "sha256": "bafc25113a34fe78b7929f893ef0b6e40c5370355a41a88d93866f671147a70c"
+    },
+    {
+      "id": "research/tyranids_wargear_broodlord_toxin_sacs.rgd",
+      "sha256": "5a13f493a8360a371f915820643ada4212419a5751dc6dc764e069127debe99b"
+    },
+    {
+      "id": "research/tyranids_wargear_broodlord_toxin_sacs.lua",
+      "sha256": "9bbecd9b439c7a6fa0243ecc95077c8dd83380789894f931e7737de298b4acd7"
+    },
+    {
+      "id": "research/tyranids_wargear_upgrade_01_bonewhip_research.rgd",
+      "sha256": "7689510b6b170b46a7b94e6ef3f5bf48233d525b49073aad05309e4eaad9f175"
+    },
+    {
+      "id": "research/tyranids_wargear_upgrade_01_bonewhip_research.lua",
+      "sha256": "c7093a50b259e96c92ea40148fd2481bef4c76ec037866dcee16459ef7ffd2d7"
+    },
+    {
+      "id": "research/tyranids_wargear_upgrade_05_adrenal_research.rgd",
+      "sha256": "3d03b795bd8f8e86236739f87bf7fc98411d316eb778966bdb8482a8621256e9"
+    },
+    {
+      "id": "research/tyranids_wargear_upgrade_05_adrenal_research.lua",
+      "sha256": "f2fd4394cc2d9c9c946fd1f071d2033fcb8096fc2b12bee369f4ab15b8454cd6"
+    },
+    {
+      "id": "research/tyranids_warrior_adrenal_glands_research.rgd",
+      "sha256": "653c7d86381f3a99b25dc92263070f1e5067f71fc402a3b1152789ad7a8ea82a"
+    },
+    {
+      "id": "research/tyranids_warrior_adrenal_glands_research.lua",
+      "sha256": "40b9d4078e3ef0a7c78460c5e077efd94036e52edcb885c7cc1a38076f75c2c4"
+    },
+    {
+      "id": "research/tyranids_warrior_adrenal_glands_research_2.rgd",
+      "sha256": "e80f95457f9f87b3eab46bbbf102e0607b1479817cb08423cc1d2e856487a452"
+    },
+    {
+      "id": "research/tyranids_warrior_adrenal_glands_research_2.lua",
+      "sha256": "8bf08cc6a92db7a724f7a6d06f93fda7c91f04dc591dd5e4ac0bb5ae9700116d"
+    },
+    {
+      "id": "research/tyranids_warrior_ext_carapace_research.rgd",
+      "sha256": "22727b4ddad5ef1eccacbabde26d10c7930e8e02b2d1ae63606422d90d8d8210"
+    },
+    {
+      "id": "research/tyranids_warrior_ext_carapace_research.lua",
+      "sha256": "812bc06398b85644a46b3f995dbb56562cc1adb958cd16e286194f5c4ffe9522"
+    },
+    {
+      "id": "research/tyranids_warrior_ext_carapace_research_t3.rgd",
+      "sha256": "5d26bbcf21d1ee6f4bb23abb5b7d0db32e8d29e79a03a5d0278625b0e4ca4941"
+    },
+    {
+      "id": "research/tyranids_warrior_ext_carapace_research_t3.lua",
+      "sha256": "faec7f2209412a156f8d287e1aa426003f92c4d209b1645cc0b5ef4a8e9ddfe1"
+    },
+    {
+      "id": "research/tyranids_warrior_leaping_research.rgd",
+      "sha256": "cd8a12606d5015745ad9c7c8b363d3320fd03d3cc22e7a4de5b3e580d9642264"
+    },
+    {
+      "id": "research/tyranids_warrior_leaping_research.lua",
+      "sha256": "d10d05a93d4a2568accf734f55b2bf44e53a295d525e4096d90e1579dd4d925b"
+    },
+    {
+      "id": "research/tyranids_warrior_weapons_research.rgd",
+      "sha256": "985f63ae91486c55fbf16533fd69832e799a9e1606dbc21a7241f4b132b0a264"
+    },
+    {
+      "id": "research/tyranids_warrior_weapons_research.lua",
+      "sha256": "028d99badda83d3d7788f6b6cebed9403b73c8f16dd9d762d93c8ed82750f815"
+    },
+    {
+      "id": "research/tyranids_xeno_upgrade_research_1.rgd",
+      "sha256": "cd71f010ee6b5d679cbdf391190a470a542d359d9da8251c25e110760d736597"
+    },
+    {
+      "id": "research/tyranids_xeno_upgrade_research_1.lua",
+      "sha256": "72b4f275773a95a3733774d32447125bf013a045ad944de876dfc781abddebf5"
+    },
+    {
+      "id": "research/tyranids_xeno_upgrade_research_2.rgd",
+      "sha256": "6201babc9151c5c68255ed16c60cc91a05d4e213a88649b8af2bb466dbeaffb1"
+    },
+    {
+      "id": "research/tyranids_xeno_upgrade_research_2.lua",
+      "sha256": "3c9b9dc3a1e70baa7bdd5e8a5a70ba847996f38f410f8084912c0077c53e3b04"
+    },
+    {
+      "id": "addons/addon_superweapon.rgd",
+      "sha256": "a29b2de506349eb883ea9c50170bafdc2f0801de3e384c413fb20033fca9aaee"
+    },
+    {
+      "id": "addons/addon_superweapon.lua",
+      "sha256": "1c7ea5219d5dee0f26fc96368f4ebe920e26c6a91cc9b3836dc1d43ac8a73d27"
+    },
+    {
+      "id": "addons/addon_tyranids_commanders_cap_relic.rgd",
+      "sha256": "616beb17298e1317352ff29586715667073e0c7f8e26ddf9dfb20cf4008653a5"
+    },
+    {
+      "id": "addons/addon_tyranids_commanders_cap_relic.lua",
+      "sha256": "b802a51fa3158ebba42fd49c54228509e61faf2b1445d29ed414a3f4cb8952ad"
+    },
+    {
+      "id": "addons/addon_tyranids_commanders_cap_squad.rgd",
+      "sha256": "616beb17298e1317352ff29586715667073e0c7f8e26ddf9dfb20cf4008653a5"
+    },
+    {
+      "id": "addons/addon_tyranids_commanders_cap_squad.lua",
+      "sha256": "b802a51fa3158ebba42fd49c54228509e61faf2b1445d29ed414a3f4cb8952ad"
+    },
+    {
+      "id": "addons/addon_tyranids_commanders_cap_squad_2.rgd",
+      "sha256": "616beb17298e1317352ff29586715667073e0c7f8e26ddf9dfb20cf4008653a5"
+    },
+    {
+      "id": "addons/addon_tyranids_commanders_cap_squad_2.lua",
+      "sha256": "b802a51fa3158ebba42fd49c54228509e61faf2b1445d29ed414a3f4cb8952ad"
+    },
+    {
+      "id": "addons/addon_tyranids_commanders_cap_support.rgd",
+      "sha256": "616beb17298e1317352ff29586715667073e0c7f8e26ddf9dfb20cf4008653a5"
+    },
+    {
+      "id": "addons/addon_tyranids_commanders_cap_support.lua",
+      "sha256": "b802a51fa3158ebba42fd49c54228509e61faf2b1445d29ed414a3f4cb8952ad"
+    },
+    {
+      "id": "addons/addon_tyranids_commanders_cap_support_2.rgd",
+      "sha256": "616beb17298e1317352ff29586715667073e0c7f8e26ddf9dfb20cf4008653a5"
+    },
+    {
+      "id": "addons/addon_tyranids_commanders_cap_support_2.lua",
+      "sha256": "b802a51fa3158ebba42fd49c54228509e61faf2b1445d29ed414a3f4cb8952ad"
+    },
+    {
+      "id": "addons/addon_tyranids_commanders_increase_health.rgd",
+      "sha256": "616beb17298e1317352ff29586715667073e0c7f8e26ddf9dfb20cf4008653a5"
+    },
+    {
+      "id": "addons/addon_tyranids_commanders_increase_health.lua",
+      "sha256": "b802a51fa3158ebba42fd49c54228509e61faf2b1445d29ed414a3f4cb8952ad"
+    },
+    {
+      "id": "addons/addon_tyranids_commanders_increase_morale.rgd",
+      "sha256": "616beb17298e1317352ff29586715667073e0c7f8e26ddf9dfb20cf4008653a5"
+    },
+    {
+      "id": "addons/addon_tyranids_commanders_increase_morale.lua",
+      "sha256": "b802a51fa3158ebba42fd49c54228509e61faf2b1445d29ed414a3f4cb8952ad"
+    },
+    {
+      "id": "addons/addon_tyranids_commanders_increase_production.rgd",
+      "sha256": "616beb17298e1317352ff29586715667073e0c7f8e26ddf9dfb20cf4008653a5"
+    },
+    {
+      "id": "addons/addon_tyranids_commanders_increase_production.lua",
+      "sha256": "b802a51fa3158ebba42fd49c54228509e61faf2b1445d29ed414a3f4cb8952ad"
+    },
+    {
+      "id": "addons/addon_tyranids_commanders_increase_production_2.rgd",
+      "sha256": "616beb17298e1317352ff29586715667073e0c7f8e26ddf9dfb20cf4008653a5"
+    },
+    {
+      "id": "addons/addon_tyranids_commanders_increase_production_2.lua",
+      "sha256": "b802a51fa3158ebba42fd49c54228509e61faf2b1445d29ed414a3f4cb8952ad"
+    },
+    {
+      "id": "addons/tyranids_hq_addon_1.rgd",
+      "sha256": "cb6534c8c5b6180ff00f308776fdc8b556bcc6b67132b6bec3bfaad8ac9afd47"
+    },
+    {
+      "id": "addons/tyranids_hq_addon_1.lua",
+      "sha256": "86059eca82d85779a14400558d759e91180c426ebd8de1a8c771f963768a63a9"
+    },
+    {
+      "id": "addons/tyranids_hq_addon_2.rgd",
+      "sha256": "d7154caf19ea4b275913a291c65fb44cae77357d76d054963b5f366e5fd7289a"
+    },
+    {
+      "id": "addons/tyranids_hq_addon_2.lua",
+      "sha256": "cc91d247c61dea2ea4883d203c1632b8411ea3b5f5c11627bc86cf3278183045"
+    },
+    {
+      "id": "addons/tyranids_ht_bs_addon.rgd",
+      "sha256": "8f7eedd428d808b8c7258a433a82c814d408655fe5de76b7dfc04fafa92c7dae"
+    },
+    {
+      "id": "addons/tyranids_ht_bs_addon.lua",
+      "sha256": "52aa24463d9873a46838f37678b54cfcc2c081fa0b1cffd6ff919cc91a14ebb7"
+    },
+    {
+      "id": "addons/tyranids_ht_bw_addon.rgd",
+      "sha256": "6131d78a40194a2d511e183e8fb1f986a3dc1e8a99513b05271f8e71a2ce7cf7"
+    },
+    {
+      "id": "addons/tyranids_ht_bw_addon.lua",
+      "sha256": "b2ae07f7c782b03dd81bce16a650d04dcf6f8d3ac2c07bf25ce07052e408c794"
+    },
+    {
+      "id": "addons/tyranids_ht_dvh2_addon.rgd",
+      "sha256": "a82614cd834444130ce98ee6b99635ee7e324a408f9ca92d4690cf0eb39fe103"
+    },
+    {
+      "id": "addons/tyranids_ht_dvh2_addon.lua",
+      "sha256": "f665b4d821282d1bd0d8185f4ab8f5abc34843866b3fdd363d297d31d1a59a33"
+    },
+    {
+      "id": "addons/tyranids_ht_dvh_addon.rgd",
+      "sha256": "e146874a1a757fb4c413910f8d8a5e1567caff09007609420735cf3f2ee2a30a"
+    },
+    {
+      "id": "addons/tyranids_ht_dvh_addon.lua",
+      "sha256": "35375df5195b354d01bb8410aea813ccd83890a8a591eb4515704d1b63ca3761"
+    },
+    {
+      "id": "addons/tyranids_ht_stl_addon.rgd",
+      "sha256": "02b5fd123b82a840b4d2ac46fc49919f11fc5bd7b26923b4d6aaa0e21a987adc"
+    },
+    {
+      "id": "addons/tyranids_ht_stl_addon.lua",
+      "sha256": "5e27dc06e5f305d2d44c3c908ce72f2a4d0a3b2c8e3dd6128471777a6e4cbdc2"
+    },
+    {
+      "id": "addons/tyranids_ht_vc_addon.rgd",
+      "sha256": "d8558b2c5eb8e6cb611b83af62aa73e5ac615f0d191256f657cc61eaf69e8179"
+    },
+    {
+      "id": "addons/tyranids_ht_vc_addon.lua",
+      "sha256": "20ab46a72428198b9d958a8ad31bc0bbc00ecd73f94c335f8eb9df9125f57b46"
+    },
+    {
+      "id": "addons/tyranids_list_post_addon_1.rgd",
+      "sha256": "560b8f782b4fd0b51763549f6d69a64aaa705c2d6fa0b2294e6359ef0ee9b5ce"
+    },
+    {
+      "id": "addons/tyranids_list_post_addon_1.lua",
+      "sha256": "de65ca810a6b1695356135348484cf4fde38bbf54d4d36d329c906a3462a8e1d"
+    },
+    {
+      "id": "addons/tyranids_list_post_addon_2.rgd",
+      "sha256": "193b54f948216d47f39a18d5ccae77bdd56d8210752b515c67761151f2205cfc"
+    },
+    {
+      "id": "addons/tyranids_list_post_addon_2.lua",
+      "sha256": "acd706500c28ac9c1896567bd75ad2020a50a3e65bb30e42ea677945a8aa17ac"
+    },
+    {
+      "id": "addons/tyranids_structure_production_addon.rgd",
+      "sha256": "bd90d35f8c56692e7222fc681755fb859e6a24a572d19bcedcd8b853dc2a82c0"
+    },
+    {
+      "id": "addons/tyranids_structure_production_addon.lua",
+      "sha256": "69368c3a5bff3c60a84084411d0e99fb53059fd7d91bba6659fb655efd4cea3d"
+    },
+    {
+      "id": "addons/tyranids_structure_regeneration_addon.rgd",
+      "sha256": "db23597024eb692f0cbaba5dee2e14409dfe6a76805669d837948e61862c3948"
+    },
+    {
+      "id": "addons/tyranids_structure_regeneration_addon.lua",
+      "sha256": "10fa5fc6723dd5e46b29d960bb124ace6a3b840b90741b63c0be9e5cb6b800e0"
+    },
+    {
+      "id": "addons/tyranids_structure_shield_addon.rgd",
+      "sha256": "bf37e3ab110f257615518271b3e12153b9f403234c6a2660122c5cecffda7305"
+    },
+    {
+      "id": "addons/tyranids_structure_shield_addon.lua",
+      "sha256": "d1fa901f99b01834da8f0037db9ef547fb36466eaedc91a48adc16512c93f455"
+    },
+    {
+      "id": "addons/tyranids_structure_sight_addon.rgd",
+      "sha256": "9f48413e46af499a424f4dcaf238744368b34d8c2e74cb4ef1f767151c0c4153"
+    },
+    {
+      "id": "addons/tyranids_structure_sight_addon.lua",
+      "sha256": "97a15e39779e1078c91dc2880790f78d13df0b0c8e6e1e3b15aa3da0b5ad33ca"
+    },
+    {
+      "id": "addons/tyranids_titanchamber_addon_1.rgd",
+      "sha256": "feb08d12aa315f624ecaf14e5857ba5576aae45cc767cf862a3f0e590770f7a8"
+    },
+    {
+      "id": "addons/tyranids_titanchamber_addon_1.lua",
+      "sha256": "8b04a184d8f744ae6be8c03efcc01733ae37203c2348385487319350e1c9f165"
+    },
+    {
+      "id": "addons/tyranids_titanchamber_addon_2.rgd",
+      "sha256": "c61ba372038356c7add103857db19c88f909bb0d95494f0aa605b99c8c0bf48f"
+    },
+    {
+      "id": "addons/tyranids_titanchamber_addon_2.lua",
+      "sha256": "bb523d514f049634d12d61b8864ad7e3f4f7483e5ce81b47c9a59f5c23ab27fa"
+    },
+    {
+      "id": "addons/tyranids_turret_bioacid_addon.rgd",
+      "sha256": "65f709b952b7c7579e9d2255a4c362bfb670443952ed8b2a3559ca4619e3cfb8"
+    },
+    {
+      "id": "addons/tyranids_turret_bioacid_addon.lua",
+      "sha256": "50e9ce37fe04ff8f2e327ee90c4e3eeee5d24807d531913f73f6a5549da0b025"
+    },
+    {
+      "id": "addons/tyranids_turret_launcher_addon.rgd",
+      "sha256": "ad543e37847640a20f1c0c09fcb2a668f6595a45077884fc359cbe0d48e4aa15"
+    },
+    {
+      "id": "addons/tyranids_turret_launcher_addon.lua",
+      "sha256": "f6e851f5e2b95b1c84015400d956d487911fec5a9827dfefa79dd043bd594508"
+    },
+    {
+      "id": "addons/tyranids_turret_production_addon.rgd",
+      "sha256": "0de418b5143d180b4c572ab0db599a24bbbf0e73c3d8e193f5bfd0a1e3d814cd"
+    },
+    {
+      "id": "addons/tyranids_turret_production_addon.lua",
+      "sha256": "5ccfbe571dfd416f5b43db55f0ed8771645655957567b0fa60a688ad15724ad4"
+    },
+    {
+      "id": "addons/tyranids_wargear_broodlord_chameleon_skin.rgd",
+      "sha256": "422a0f02e9f59b6a98aec3f8322a118c408c4eafec5cf038f2ba1e6a82886bdb"
+    },
+    {
+      "id": "addons/tyranids_wargear_broodlord_chameleon_skin.lua",
+      "sha256": "34b370e7c3046c499424d3ebaaba690f9e428288081c77639898981994d2f7e8"
+    },
+    {
+      "id": "addons/tyranids_wargear_broodlord_impaler.rgd",
+      "sha256": "2d022cac24fa92feb3c096b6e8e1c2fc78f7085bf8f0f192b9a3b4853acbfabf"
+    },
+    {
+      "id": "addons/tyranids_wargear_broodlord_impaler.lua",
+      "sha256": "f9552cea49b9143f4c0be92f229c4a9ebdc8f31dc6e1011b28b191cf8605211e"
+    },
+    {
+      "id": "abilities/all_apocalypse_inhibitor.rgd",
+      "sha256": "0267611cf299d36f196a800bc900a0464970cd7813a5377cf154c7e8faf0220d"
+    },
+    {
+      "id": "abilities/all_apocalypse_inhibitor.lua",
+      "sha256": "93ab3a001df099f4c7f5071a94c84fcb3d6d5e3e094e91abb9408a323b5102b3"
+    },
+    {
+      "id": "abilities/all_ceizefire.rgd",
+      "sha256": "c6838c451ecffb4f3ea45b74acff441555c2e740799cf3523ee8cfd3b63f8f41"
+    },
+    {
+      "id": "abilities/all_ceizefire.lua",
+      "sha256": "dfe47b607848884131ac3710fdf2eedaca5de9d8fdc9cd6d1e42691c19ecbce3"
+    },
+    {
+      "id": "abilities/all_commander_level1_tyranids.rgd",
+      "sha256": "841a712143b70f0013a07161395382bc732dac8e9efc5683a593a5f408ca6fef"
+    },
+    {
+      "id": "abilities/all_commander_level1_tyranids.lua",
+      "sha256": "83025f9dce552fe28cdff86326d1026109c181fadca1349d5f166a6a8a263260"
+    },
+    {
+      "id": "abilities/all_generator_bonus.rgd",
+      "sha256": "632a418d1161106d33011f395fde012feac2d9bc0384cd20d5d47295091f02bf"
+    },
+    {
+      "id": "abilities/all_generator_bonus.lua",
+      "sha256": "4416dd0d9f6f66da2b3f876c241f2edce052467a706e85277456966d68c31662"
+    },
+    {
+      "id": "abilities/all_greetings.rgd",
+      "sha256": "2c200ee307475417538ad0d1e5dbb2bff1fd3904fc0fdd84dfd36b8226492d92"
+    },
+    {
+      "id": "abilities/all_greetings.lua",
+      "sha256": "517ab440fe7f69178f9a66717bc31fdbe16459710b98cc7ed1c1c50daabbd643"
+    },
+    {
+      "id": "abilities/all_lp_rubber_band.rgd",
+      "sha256": "b57e4504146426c786dd39606d9b284eec63bf3d7d90264f7e436fb86bd0ab8b"
+    },
+    {
+      "id": "abilities/all_lp_rubber_band.lua",
+      "sha256": "ac7c4c19fab12e19177f45e9feeb09a37d2ecc8421f0eb2af7768e3b5b5a2547"
+    },
+    {
+      "id": "abilities/all_run!.rgd",
+      "sha256": "331cd6fa9a85d14d76f684ca638fa6fb26f28f854853b83002eb428c173e350f"
+    },
+    {
+      "id": "abilities/all_run!.lua",
+      "sha256": "90c49eb1fc92fe22dfd5bd206371cacbff4f34d0650764d87a638614f423afe5"
+    },
+    {
+      "id": "abilities/all_thermo_dump_power.rgd",
+      "sha256": "d57a7ee73d68ac4bd439581e5608260ff4b515a8ddc15f1c176ded3bd7916641"
+    },
+    {
+      "id": "abilities/all_thermo_dump_power.lua",
+      "sha256": "2a274af04bd133021dac9adb33588591d6d62bb508cb8b471e2c99842f5ee1cc"
+    },
+    {
+      "id": "abilities/all_thermo_dump_requisition.rgd",
+      "sha256": "d1c18a114972499c9f4ac3f71a31eda877a7b3ac69ebc358d90e46b891feac1a"
+    },
+    {
+      "id": "abilities/all_thermo_dump_requisition.lua",
+      "sha256": "aab945ac3b1d92446082a7713dd6d3a0c73abb2216cd8c4c16f372bcacdd828d"
+    },
+    {
+      "id": "abilities/all_transport_abilityrecharge.rgd",
+      "sha256": "352bfcd19da19d0f6479ed274de2ae7ecb9696807190d323c248f496418f02ba"
+    },
+    {
+      "id": "abilities/all_transport_abilityrecharge.lua",
+      "sha256": "6d8893d377d486d8d2e174aefcc25d0a42d02c5185ffa168a6a6d57a366d87ff"
+    },
+    {
+      "id": "abilities/all_transport_reinforce.rgd",
+      "sha256": "69f3fa694737a684aa0271de0fe5e9b928d513c8fd9931f2d64c4d7cc7ee7326"
+    },
+    {
+      "id": "abilities/all_transport_reinforce.lua",
+      "sha256": "d3182e95b17ff724d524cf76ec131139b42b0f2d3b274c8d293aad8ea92af286"
+    },
+    {
+      "id": "abilities/titan_turret_mode.rgd",
+      "sha256": "b6546894b10aaa0e5b84213be51b24f32548fe8a4a96246eb30d844ff8f3fc81"
+    },
+    {
+      "id": "abilities/titan_turret_mode.lua",
+      "sha256": "116ecd7e37600f3d7aa4f416fa305179bdb6de707e69f14fa65bac49a54b7099"
+    },
+    {
+      "id": "abilities/tyranids_bio_bomb.rgd",
+      "sha256": "0df79d1d8de60c5e00c27ccc3aa2ec12a3fbc3dbb9949010a6526e1813df290a"
+    },
+    {
+      "id": "abilities/tyranids_bio_bomb.lua",
+      "sha256": "675cec5720fe58600b6950584c0e34ec3419b9aa4bf4ba1a576396a07c754762"
+    },
+    {
+      "id": "abilities/tyranids_bioplasma.rgd",
+      "sha256": "2a8673a0b912a9eeb8b28660e24a76a5ff3c3125dfa5e536bb128ddfb2bf1ced"
+    },
+    {
+      "id": "abilities/tyranids_bioplasma.lua",
+      "sha256": "9319a746dfb11a2ca58036e0ae7b0f1ad7915c2ea8f5c0508765964204d9d7d3"
+    },
+    {
+      "id": "abilities/tyranids_bioplasma_trygon.rgd",
+      "sha256": "33033fb6554da828ec97b8f38e5eec60ba72240acdee924e11103bb0c94f4364"
+    },
+    {
+      "id": "abilities/tyranids_bioplasma_trygon.lua",
+      "sha256": "31df5634c322e989ba0106a423e78c2dd5d709e264ebe69aef4f1b9dc71e1348"
+    },
+    {
+      "id": "abilities/tyranids_building_adaption.rgd",
+      "sha256": "440b733d7b40d52f119641942f07e5928eb910f6cb3e46f37c8fdc4d50641e2e"
+    },
+    {
+      "id": "abilities/tyranids_building_adaption.lua",
+      "sha256": "65fdc898102b6952f6365f023564952dd46af0e5a2cb497047ff82cf95ed1f37"
+    },
+    {
+      "id": "abilities/tyranids_building_depression_aura.rgd",
+      "sha256": "6af2a4ee1690f2b0609746fd342bf8ca5ef6abc08cb3b77a3e11bcfabaea53ec"
+    },
+    {
+      "id": "abilities/tyranids_building_depression_aura.lua",
+      "sha256": "1eb6261f787dab69ceec123495d0e2d0ae9d7c50dc8167288b834b5a51b8ce55"
+    },
+    {
+      "id": "abilities/tyranids_building_miasma.rgd",
+      "sha256": "ad04415470426d4a75fc8661d78d8963d9ab83549899504ce1c8eeb073891179"
+    },
+    {
+      "id": "abilities/tyranids_building_miasma.lua",
+      "sha256": "9b5fb10a855237eca9f2e9c64f56d7bd12504d5083e4c7f9b6dda92bf8ff687a"
+    },
+    {
+      "id": "abilities/tyranids_building_miasmax2.rgd",
+      "sha256": "69350971653c9152586da1509d68227c03adb919111e1aa7cae152e669694bbc"
+    },
+    {
+      "id": "abilities/tyranids_building_miasmax2.lua",
+      "sha256": "aefffdf4160c10a2a3462c601ede045984206b9700650e5a3359d2400c9d8d2b"
+    },
+    {
+      "id": "abilities/tyranids_building_production.rgd",
+      "sha256": "9833e7c0ecf9ff4c2ff9a90f6fbf24bb8a281cbe226f1017f3cc0ef220064a43"
+    },
+    {
+      "id": "abilities/tyranids_building_production.lua",
+      "sha256": "cad8c9bd977e65945bb7ee3fe4c0d95d5774b002fc41a5fba08c383206f1cc01"
+    },
+    {
+      "id": "abilities/tyranids_building_regeneration.rgd",
+      "sha256": "02686dc7e7029ac7f980b504b650ad1cff59a95f7772929e3f3e3e4470178648"
+    },
+    {
+      "id": "abilities/tyranids_building_regeneration.lua",
+      "sha256": "852feda2aa278f97b31962be339dcead225659333d2466c221225109c9d2ebb8"
+    },
+    {
+      "id": "abilities/tyranids_building_shield.rgd",
+      "sha256": "6a30f48754589c7424c827d643faf27d9820fd3f5bb441f957544d3628330df1"
+    },
+    {
+      "id": "abilities/tyranids_building_shield.lua",
+      "sha256": "7b9c6ec45487cd9a7e026067dea2e694ef2282de8ccb8dded2e24cb9cc18c3c3"
+    },
+    {
+      "id": "abilities/tyranids_building_synapse_aura.rgd",
+      "sha256": "b462c102a9382f5d0b00c878e050b9268e120834cef3008b423f342d9fe552ef"
+    },
+    {
+      "id": "abilities/tyranids_building_synapse_aura.lua",
+      "sha256": "9e0c8fbd0f2d4d31c1f1034d50fee1abfe765400b16ab0a854be3f141f3c174c"
+    },
+    {
+      "id": "abilities/tyranids_building_synapse_aurax2.rgd",
+      "sha256": "88f0f274bbc0e3792a6b48aa0ab1978154c2143c71dd4b33bc31c4915b333a1c"
+    },
+    {
+      "id": "abilities/tyranids_building_synapse_aurax2.lua",
+      "sha256": "a4fce9f7a55c4a3d161eb7e42594f871ac984634dd532b941e8cbba76cd5b21b"
+    },
+    {
+      "id": "abilities/tyranids_building_woth_regen_aura.rgd",
+      "sha256": "28d7d192c5019985e34047cb6f7cdef697fb65e2bc366e7b2f55f225cbf8162d"
+    },
+    {
+      "id": "abilities/tyranids_building_woth_regen_aura.lua",
+      "sha256": "c26317a1c969a3949b5c0271305fe8d3a699845790925285c4195e1230b67316"
+    },
+    {
+      "id": "abilities/tyranids_carnifex_scream.rgd",
+      "sha256": "8fa51399c51f24b338b87d0794565d7fbdcb0d3c5408206581decb09d459521e"
+    },
+    {
+      "id": "abilities/tyranids_carnifex_scream.lua",
+      "sha256": "48089212fd556232d87b8554ddd223bd0dfc5c1ba858281eebdd5499658cff93"
+    },
+    {
+      "id": "abilities/tyranids_carnifex_toxic_miasma.rgd",
+      "sha256": "45471df59411c1a93ac15422dc4610014164223f16ac11b28e41fdfa2317229a"
+    },
+    {
+      "id": "abilities/tyranids_carnifex_toxic_miasma.lua",
+      "sha256": "8f4d4d65aa9f8d46861720d54b6e3a20c5a3fa979bd491cdd57dacfd0de612c8"
+    },
+    {
+      "id": "abilities/tyranids_commander_production_speed.rgd",
+      "sha256": "6a57114f2cbebce81933fbefc4e80ead25c8c179a9f778d07cb9279026e79cd2"
+    },
+    {
+      "id": "abilities/tyranids_commander_production_speed.lua",
+      "sha256": "16e45dd457ab8185a6c3394bb5bbb35e2f297bcdf5b22f3d0b5060ffb87ec427"
+    },
+    {
+      "id": "abilities/tyranids_commander_production_speed_2.rgd",
+      "sha256": "d8107550967a43a2b37d856a926d62351c844574de1ffc5780fb821b4cc8104a"
+    },
+    {
+      "id": "abilities/tyranids_commander_production_speed_2.lua",
+      "sha256": "26d9317fcb0fb9cdbe653d70a19b6479ecfe83e4000462c0804ff3a5ce82c5a5"
+    },
+    {
+      "id": "abilities/tyranids_constant_morale_aura_broodlord_commander.rgd",
+      "sha256": "15b272b5908b9bbc1d12f1ce28c0b0bc5be3ffb0e6050a41fca47d67774c0f6e"
+    },
+    {
+      "id": "abilities/tyranids_constant_morale_aura_broodlord_commander.lua",
+      "sha256": "aec374d735a04ab68a6abd8ecab1310732ed0ba3e239ebea31e20e78c8ac5947"
+    },
+    {
+      "id": "abilities/tyranids_constant_morale_aura_building_major.rgd",
+      "sha256": "4531d340549d3e19d4eab59fbaec52a0e3392bc34928379cebf7eb60155c08c6"
+    },
+    {
+      "id": "abilities/tyranids_constant_morale_aura_building_major.lua",
+      "sha256": "591f3586ccdf02e6103ff16de57bc9f12d5f7cd865712d558558e3a7d7d715a0"
+    },
+    {
+      "id": "abilities/tyranids_constant_morale_aura_building_minor.rgd",
+      "sha256": "15b272b5908b9bbc1d12f1ce28c0b0bc5be3ffb0e6050a41fca47d67774c0f6e"
+    },
+    {
+      "id": "abilities/tyranids_constant_morale_aura_building_minor.lua",
+      "sha256": "aec374d735a04ab68a6abd8ecab1310732ed0ba3e239ebea31e20e78c8ac5947"
+    },
+    {
+      "id": "abilities/tyranids_constant_morale_aura_hive_tyrant.rgd",
+      "sha256": "4531d340549d3e19d4eab59fbaec52a0e3392bc34928379cebf7eb60155c08c6"
+    },
+    {
+      "id": "abilities/tyranids_constant_morale_aura_hive_tyrant.lua",
+      "sha256": "591f3586ccdf02e6103ff16de57bc9f12d5f7cd865712d558558e3a7d7d715a0"
+    },
+    {
+      "id": "abilities/tyranids_constant_morale_aura_neuronthrope_morale_regen_thrall_aura.rgd",
+      "sha256": "2ac9d4532f7ea244a7e0679a5be19669ef5fd0ce6ec34649cb922d1a8db1c0ff"
+    },
+    {
+      "id": "abilities/tyranids_constant_morale_aura_neuronthrope_morale_regen_thrall_aura.lua",
+      "sha256": "93a83715220318e9e31427e174f1472ac3fed4d3553532b9d3a22550e7189b59"
+    },
+    {
+      "id": "abilities/tyranids_constant_morale_aura_swarmlord.rgd",
+      "sha256": "0f0a5071ee2f2df32142faac59b9e02c5b54e0805f5fa45c959e96ebc2b5a9a2"
+    },
+    {
+      "id": "abilities/tyranids_constant_morale_aura_swarmlord.lua",
+      "sha256": "abd1574d7761a5c7aec4fcb4797cbc8aa4efbd76eb103541a775d3a6d79df007"
+    },
+    {
+      "id": "abilities/tyranids_constant_morale_aura_tervigon.rgd",
+      "sha256": "15b272b5908b9bbc1d12f1ce28c0b0bc5be3ffb0e6050a41fca47d67774c0f6e"
+    },
+    {
+      "id": "abilities/tyranids_constant_morale_aura_tervigon.lua",
+      "sha256": "aec374d735a04ab68a6abd8ecab1310732ed0ba3e239ebea31e20e78c8ac5947"
+    },
+    {
+      "id": "abilities/tyranids_constant_morale_aura_warriors_morale_regen_thrall_aura.rgd",
+      "sha256": "effe2540f7b41ee7443b5d2d5a9c4d1a81c813a0e2a25d2cd5edeac97558493b"
+    },
+    {
+      "id": "abilities/tyranids_constant_morale_aura_warriors_morale_regen_thrall_aura.lua",
+      "sha256": "3c3ef0909dde497ef9a769570e0765d8d20ec718909fb170739e09fc5ea92348"
+    },
+    {
+      "id": "abilities/tyranids_constant_morale_aura_zoanthrope_morale_regen_thrall_aura.rgd",
+      "sha256": "ab01f303c0190f0d02e9780eb8586f6f064765adeec0097b276b6f6781100f73"
+    },
+    {
+      "id": "abilities/tyranids_constant_morale_aura_zoanthrope_morale_regen_thrall_aura.lua",
+      "sha256": "f98c544366a574d17bce331c011d67db2f4e9847c819fff08b558f96eefc6554"
+    },
+    {
+      "id": "abilities/tyranids_generator_boost_1.rgd",
+      "sha256": "c32bb05d3a989001dbe3f452c080b4fa2899176660e9209593897c126e1bcc90"
+    },
+    {
+      "id": "abilities/tyranids_generator_boost_1.lua",
+      "sha256": "3292203f49b4ab58e7d8ebae67fe336c374aa93fb56abf265242623a95b1b753"
+    },
+    {
+      "id": "abilities/tyranids_generator_boost_2.rgd",
+      "sha256": "46d512891e7756d6e9da04874de6bb4fb482478b1d5a54be323a7c49ccdce68b"
+    },
+    {
+      "id": "abilities/tyranids_generator_boost_2.lua",
+      "sha256": "38587c45f0ba1d42ffa9289c55a2ddcd2b31a1574c23c2e5ae58ac6576b7445e"
+    },
+    {
+      "id": "abilities/tyranids_generator_boost_3.rgd",
+      "sha256": "ef4967433201d7703e9de88459fa723351cd34c6263d82ea79a46ced615a724c"
+    },
+    {
+      "id": "abilities/tyranids_generator_boost_3.lua",
+      "sha256": "f40ddde021e7f6f1250856463d33d8e8d6f03f967883d044365f5e2b15282959"
+    },
+    {
+      "id": "abilities/tyranids_generator_boost_4.rgd",
+      "sha256": "4608a69897f840efde78666eac85efb273e02a476c9786d55b7dae4770de4fe8"
+    },
+    {
+      "id": "abilities/tyranids_generator_boost_4.lua",
+      "sha256": "e866e15aea17442c3c70b88229edadb1820d74276d9a1ee86242459f5694785b"
+    },
+    {
+      "id": "abilities/tyranids_generator_boost_5.rgd",
+      "sha256": "f7d5a9c7d2f37e1f8d3f0691541a72a4d2de8b597c88e4c9ce1ec150ec2ea6b0"
+    },
+    {
+      "id": "abilities/tyranids_generator_boost_5.lua",
+      "sha256": "a45c61c1a86534e631366e593e14ac3db4469ae422a469b9bb74564b41c93c55"
+    },
+    {
+      "id": "abilities/tyranids_groupswarm.rgd",
+      "sha256": "437797b3d170c6619fe3d16383c36b48c0d0053723b7cbab81e0ba0ba43d21b3"
+    },
+    {
+      "id": "abilities/tyranids_groupswarm.lua",
+      "sha256": "3e641635b32fa24215b4e5868ccc899bd888dc442bbf5298f120c5e2d6563122"
+    },
+    {
+      "id": "abilities/tyranids_hierophant_infest.rgd",
+      "sha256": "eb7794f821c66dbe7b5ff4d49366b3674be7cc5e6ed8c079215a280bfbc46bc4"
+    },
+    {
+      "id": "abilities/tyranids_hierophant_infest.lua",
+      "sha256": "1a8ad752689efdb58c28bf1c03cc745402bf785a2e8e54a4bf6ba58e67de66f8"
+    },
+    {
+      "id": "abilities/tyranids_hive_tyrant_damage_global_synapse_network.rgd",
+      "sha256": "329c9e243acb6361d1bc6d3b39744e8f0f7f4ecbb0756c6996b599dff91da384"
+    },
+    {
+      "id": "abilities/tyranids_hive_tyrant_damage_global_synapse_network.lua",
+      "sha256": "46b22b6f7368e0847db82f35411c03e287be59e9a2594585da3aa36a8cec1ad2"
+    },
+    {
+      "id": "abilities/tyranids_hive_tyrant_storm.rgd",
+      "sha256": "4113342154385b38c69eb17af6abaa6742611073a524be4672e5e966c72ebcd9"
+    },
+    {
+      "id": "abilities/tyranids_hive_tyrant_storm.lua",
+      "sha256": "ba3fcf439c9b029e9f3306a1d04a1ccbf5b79b74c2ae0473c307c343a8a6ba28"
+    },
+    {
+      "id": "abilities/tyranids_hivemind_eatworld.rgd",
+      "sha256": "ba4fc34903af99d70e214ad3c674a1489d574d0c34fe9ddda05220e9b2dc5c11"
+    },
+    {
+      "id": "abilities/tyranids_hivemind_eatworld.lua",
+      "sha256": "1f6d8fe50aab1ac9b78f88e5806e5d14df5639a0c099a3afdb12f833335eac12"
+    },
+    {
+      "id": "abilities/tyranids_hivemind_hivestrike.rgd",
+      "sha256": "5294308b1125ee1cfe7e4df2a97d10d1435a1cefff5c7312494001d2eb5b7a35"
+    },
+    {
+      "id": "abilities/tyranids_hivemind_hivestrike.lua",
+      "sha256": "d72ee9dbfc132c2939a352fc33f85fe2625991d4a2d02b8d9790b35e910b4f9d"
+    },
+    {
+      "id": "abilities/tyranids_hivemind_hivestrike_greater.rgd",
+      "sha256": "148997c4ef8808ad83bebd947405e2f52b9a8b36eb73ec9477b1733f37a27130"
+    },
+    {
+      "id": "abilities/tyranids_hivemind_hivestrike_greater.lua",
+      "sha256": "6135511f91ad309452f89db79d62c55e0057d37115425efc4f8b2ac38d10dd42"
+    },
+    {
+      "id": "abilities/tyranids_hivemind_infest.rgd",
+      "sha256": "b6106577c0d0640139f282167f3de9ff14eca0153521891690ac42377e08ee7b"
+    },
+    {
+      "id": "abilities/tyranids_hivemind_infest.lua",
+      "sha256": "700f3255da8890bde5f3233420f8ef4c5124c58948f4ec828fba4029b63ee3de"
+    },
+    {
+      "id": "abilities/tyranids_hivemind_reveal.rgd",
+      "sha256": "a2cfe391050908f3621d7036d9d1a83e398a448540edeaa8e2db40da459dec01"
+    },
+    {
+      "id": "abilities/tyranids_hivemind_reveal.lua",
+      "sha256": "b798a850c5535d64db2423debf32881be24e91749bc2e49aa1d15dd6ddb94ca4"
+    },
+    {
+      "id": "abilities/tyranids_hivemind_tyranoform.rgd",
+      "sha256": "cf2280d1dc4730920a859bc42c9545eec5b5564b9926f39e937acf9707696c82"
+    },
+    {
+      "id": "abilities/tyranids_hivemind_tyranoform.lua",
+      "sha256": "0e00f5e0541eecafdc04eb293a8948fcb935c47fd8cc430f216655169a6a40dd"
+    },
+    {
+      "id": "abilities/tyranids_hivetyrant_catalyst.rgd",
+      "sha256": "881808245c862a2aee1b0487d13311eefb456753ab47d4d23c977cca31bcba33"
+    },
+    {
+      "id": "abilities/tyranids_hivetyrant_catalyst.lua",
+      "sha256": "23a1fda843977ec53a414f94917567c0a46a497394dfe10719bb72f7640224c5"
+    },
+    {
+      "id": "abilities/tyranids_hivetyrant_toxic_miasma.rgd",
+      "sha256": "23a049c0088692b20b6d16459a3bf2fd9a2849755492c8c3ae2b1efc6f6ed1eb"
+    },
+    {
+      "id": "abilities/tyranids_hivetyrant_toxic_miasma.lua",
+      "sha256": "05d4433a382e1284f86fffcd09bd527774646a0fc5f5823ec20a08df67693b2f"
+    },
+    {
+      "id": "abilities/tyranids_hivetyrant_warp_field.rgd",
+      "sha256": "edf615ea82b38ea914d1c366dccd83f4988c055b9382b93cb8fdbdf4970b674e"
+    },
+    {
+      "id": "abilities/tyranids_hivetyrant_warp_field.lua",
+      "sha256": "84cda02a5aba85839ddd9c39e740e1facad8876d6b8029966eab9ed104872845"
+    },
+    {
+      "id": "abilities/tyranids_infiltration.rgd",
+      "sha256": "bba5da8ad37741a8866ef0372da714bd92906261b9972a1ae3b458c39ebcca04"
+    },
+    {
+      "id": "abilities/tyranids_infiltration.lua",
+      "sha256": "4742c307a2d550ad43e907626e1a45143f12d3e67e123aa85706cc7908c359c6"
+    },
+    {
+      "id": "abilities/tyranids_lashwhips.rgd",
+      "sha256": "ef91539d571328cf0f0fa183747b77f32811655c537719a8efd29dabbcc991c4"
+    },
+    {
+      "id": "abilities/tyranids_lashwhips.lua",
+      "sha256": "755755dcbfb3303b0bf02c2990864944cfee2a8a6dfde3ebf6ca9a8d9a8a2654"
+    },
+    {
+      "id": "abilities/tyranids_lictor_protection.rgd",
+      "sha256": "02bb4c67f8da0140e8e7a73336c8180689c2dceb7c07dc73ef8773df9432f04f"
+    },
+    {
+      "id": "abilities/tyranids_lictor_protection.lua",
+      "sha256": "8099f9ac9c5b373c6350b8319ecbda7119209fc3ab702c8e8b787c7f435ee491"
+    },
+    {
+      "id": "abilities/tyranids_lictor_stealth.rgd",
+      "sha256": "70b9e998ffa67812058ca9a2b9a6b19c75092771e835e677df5c307b2d2276a0"
+    },
+    {
+      "id": "abilities/tyranids_lictor_stealth.lua",
+      "sha256": "f065e570b76a0219b29fb62e94128dd561e6155a61ed5a67f3ea44760c901491"
+    },
+    {
+      "id": "abilities/tyranids_minelaunch.rgd",
+      "sha256": "a5e8e68b6ebcc8aeb5c1ea8158e702dc589b6f78e3304582250e3ba6370dc1df"
+    },
+    {
+      "id": "abilities/tyranids_minelaunch.lua",
+      "sha256": "93e9fca023c11133294437947029a695fc85069459b2be955de95f2a57746d03"
+    },
+    {
+      "id": "abilities/tyranids_minelaunch_greater.rgd",
+      "sha256": "51e6a53dbf9a8ad615f4f91283bcc42a235753dc8fea2dbca9f1ca13c5db7674"
+    },
+    {
+      "id": "abilities/tyranids_minelaunch_greater.lua",
+      "sha256": "a0b961005977504268efb7564f0810020bc253fbb960d530b9b3c3fe5485c09c"
+    },
+    {
+      "id": "abilities/tyranids_planetary_bombardment.rgd",
+      "sha256": "849f1ea15d5179eef1aa5dea9d2dc5360c21c2972d8588ae4e7c3635118eccd8"
+    },
+    {
+      "id": "abilities/tyranids_planetary_bombardment.lua",
+      "sha256": "ba917a493c1be6c5b424dfabf7d64b589c1620fc99a97935a0246519397110fe"
+    },
+    {
+      "id": "abilities/tyranids_summon_hive_fleet.rgd",
+      "sha256": "e9562368668c4b949c594ff4a11b6259adc8388d0aa0da421890976ff82fff1e"
+    },
+    {
+      "id": "abilities/tyranids_summon_hive_fleet.lua",
+      "sha256": "4c76efc88c714a582725d33f7450f4eae7a93083a21c3b432ea63f0dc2463cdb"
+    },
+    {
+      "id": "abilities/tyranids_summon_vein.rgd",
+      "sha256": "6e539c399294982b5ccc89f252492305023fc3911ade29eda4c8268bf369a6c0"
+    },
+    {
+      "id": "abilities/tyranids_summon_vein.lua",
+      "sha256": "9605349764b38988227e5c2993aa9e2903acf8c282e604ae3aec388094e073e7"
+    },
+    {
+      "id": "abilities/tyranids_supertoxicmiasma.rgd",
+      "sha256": "7eda604b4cb829ee19ece47b08c26a7c96cd175cb0ff78b5c1bb95d1c3b24dfc"
+    },
+    {
+      "id": "abilities/tyranids_supertoxicmiasma.lua",
+      "sha256": "189c7bd6428d0db98deec3811c4a618c880e43a912c6cd8fe736021c9c1dde46"
+    },
+    {
+      "id": "abilities/tyranids_swarmlord_inspiring_aura.rgd",
+      "sha256": "3ea9fa4cc0bb3925ef65262ffc2f80d31b3d0911d1040cf8e48dd4fdbeb8c5a2"
+    },
+    {
+      "id": "abilities/tyranids_swarmlord_inspiring_aura.lua",
+      "sha256": "4ed0d5e58c6942eb5db144d6ab2181550567cdb7fba549e2cebb5178f5d2423c"
+    },
+    {
+      "id": "abilities/tyranids_swarmlord_planet_siphon_global_synapse_network.rgd",
+      "sha256": "82b34969c23e557beeab0d68fefb8de4e65dbcefc1ffde91a7889f83832b0a61"
+    },
+    {
+      "id": "abilities/tyranids_swarmlord_planet_siphon_global_synapse_network.lua",
+      "sha256": "f4689e187114aeccb9b33a0e4557d5899acb9e44682348f5079d5c2c37a78e6b"
+    },
+    {
+      "id": "abilities/tyranids_swarmlord_scream_aura.rgd",
+      "sha256": "c179e32675ea9b15e6d320e05688398bf7ee3ed8c685f78482ec918da56e0000"
+    },
+    {
+      "id": "abilities/tyranids_swarmlord_scream_aura.lua",
+      "sha256": "fd9839050902def5d8e7202d5d9f2e7ce604af2065c97fade7706e55146d443c"
+    },
+    {
+      "id": "abilities/tyranids_synapse_aura.rgd",
+      "sha256": "56bc6bbd4e4d897b8b84c687317786fbec3e7a943aba60f996b02a5672e77cdb"
+    },
+    {
+      "id": "abilities/tyranids_synapse_aura.lua",
+      "sha256": "a50fdca0f3bb0f47b1bb196aec7d86cae692fba250954a5aaf9930618e3d28ba"
+    },
+    {
+      "id": "abilities/tyranids_synapse_aura_hivetyrant.rgd",
+      "sha256": "d2138e18dfe068e0fdc4e6439d32160dfe31380b81e34da06fc9180317dad68e"
+    },
+    {
+      "id": "abilities/tyranids_synapse_aura_hivetyrant.lua",
+      "sha256": "f7f68488975aee82d8411fbc0d6cdf3478ebb9d36c3ee4ff995c3937c1326193"
+    },
+    {
+      "id": "abilities/tyranids_transport_heal.rgd",
+      "sha256": "a49fdb268af21b9b398d04fda6f520533afb9b852ecd519d8aee9f6f495b6ba1"
+    },
+    {
+      "id": "abilities/tyranids_transport_heal.lua",
+      "sha256": "cf5a33ad8b8a8956004dec1bf9291e06fe45b6e07e95767ef81049f0d94c6885"
+    },
+    {
+      "id": "abilities/tyranids_trygon_storm.rgd",
+      "sha256": "286ca356c01b40ae81e6093cada5be4542807ab17f2bcdf01568be944fa75b7b"
+    },
+    {
+      "id": "abilities/tyranids_trygon_storm.lua",
+      "sha256": "e06a47824d1422e7380f7fd82171bd1013e3a8415ec750716e3ffe56fa2f3141"
+    },
+    {
+      "id": "abilities/tyranids_tunnel_spawn.rgd",
+      "sha256": "34b267a55c9f678b580141c90e89839034dbe7211f8f93807f9010f4ec08bbc2"
+    },
+    {
+      "id": "abilities/tyranids_tunnel_spawn.lua",
+      "sha256": "37eb5aaeb699b905f2f4e2e633cf437ac5d52231502f4bf71281ed95839526bc"
+    },
+    {
+      "id": "abilities/tyranids_tyrant_guard_hive_guard_shell.rgd",
+      "sha256": "136d82c8a84c7ccc8bfae631e234256f781c699112c134238c16438cfda6f92f"
+    },
+    {
+      "id": "abilities/tyranids_tyrant_guard_hive_guard_shell.lua",
+      "sha256": "7dfbf5faeb3cebc90edfed05e54b3e3bc13e9aa0bd9f1cff545cb2bd1d40c7e7"
+    },
+    {
+      "id": "abilities/tyranids_wargear_broodlord_aura_of_despair.rgd",
+      "sha256": "d17f96ea6bca03e01d09d81eb88eddb4325550a646d23a88121ab8027c8e07e1"
+    },
+    {
+      "id": "abilities/tyranids_wargear_broodlord_aura_of_despair.lua",
+      "sha256": "957a5494f1a6425fb21fb751c1c5ffb55e45384a3de4d8e5c00c7bc68caa2a36"
+    },
+    {
+      "id": "abilities/tyranids_wargear_broodlord_chameleon_skin.rgd",
+      "sha256": "8c05e789173f365e6cd89663579520b0e8968f4faf3f03494df83f7e07d6b014"
+    },
+    {
+      "id": "abilities/tyranids_wargear_broodlord_chameleon_skin.lua",
+      "sha256": "a47c7152b3118edc8aa34b755a5b4e71f70df85da0abfa5561142caa140121ff"
+    },
+    {
+      "id": "abilities/tyranids_wargear_broodlord_corrosive_miasma.rgd",
+      "sha256": "989cc0f34ce2a5fece61c4ee0ee315084a690975890d927167b179abe466d070"
+    },
+    {
+      "id": "abilities/tyranids_wargear_broodlord_corrosive_miasma.lua",
+      "sha256": "8b722321b67c41add6653374f34777413c4c98c5a2cf064ea606b16ddb51a43b"
+    },
+    {
+      "id": "abilities/tyranids_wargear_broodlord_hypnotic_gaze.rgd",
+      "sha256": "93031941fac49a9b9ce2aa1359bb9ef55f2608cc066942c30fe296ea06a64840"
+    },
+    {
+      "id": "abilities/tyranids_wargear_broodlord_hypnotic_gaze.lua",
+      "sha256": "2cfbcbf5e5794bd09d3316736ea93eea3eccf26b58fb4847fa258b7f07517941"
+    },
+    {
+      "id": "abilities/tyranids_woth_slowdeath.rgd",
+      "sha256": "2de2c5e2a03cd1957a8991bdc594a949073e3e652bbe85659ca75eb8043f25e6"
+    },
+    {
+      "id": "abilities/tyranids_woth_slowdeath.lua",
+      "sha256": "0cbdf6190a10b2ba6af6105b793facb64c445d200dc87e9d6828a3603e338182"
+    },
+    {
+      "id": "abilities/tyranids_zohan_catalyst.rgd",
+      "sha256": "3b85aeb19a538558fd57995e0e22c803b3dd2d9a8a34153a3f60e16a8f3b37de"
+    },
+    {
+      "id": "abilities/tyranids_zohan_catalyst.lua",
+      "sha256": "87ace4b9846d962634ac44d7c0d087be64568b2a574d013495f88c286f3e2b44"
+    },
+    {
+      "id": "abilities/tyranids_zohan_inspiring_aura.rgd",
+      "sha256": "eaa40b577d902bf45212672ed88b6e464e9bac6e8b4cd2702c9ed4dbae8978c9"
+    },
+    {
+      "id": "abilities/tyranids_zohan_inspiring_aura.lua",
+      "sha256": "0f9ca45655593bc86e878d9b3938cb7e6782e9157f9dce73a153ef0158333605"
+    },
+    {
+      "id": "abilities/tyranids_zohan_inspiring_aura_ravener.rgd",
+      "sha256": "cfa80f69fdc999cc6bda0b7569df471157aea20fee050632a3f4aa8965cd10d7"
+    },
+    {
+      "id": "abilities/tyranids_zohan_inspiring_aura_ravener.lua",
+      "sha256": "9514e12e66052bd1a1df103845cd2c3ce001f4fedbaa460e6f818e3b79589ba5"
+    },
+    {
+      "id": "abilities/tyranids_zohan_scream_aura.rgd",
+      "sha256": "0ec32d3610643d358773b3ad06da49e55136ec7c1eddc0508d9223d1edc1a4b4"
+    },
+    {
+      "id": "abilities/tyranids_zohan_scream_aura.lua",
+      "sha256": "7222861fe963b3590543df4277770d376ce19f0b0ecf2c2c2d6b344b15f042ca"
+    },
+    {
+      "id": "abilities/tyranids_zohan_toxic_miasma.rgd",
+      "sha256": "f7a5ea4a5d755cfb7800ccdfd4845ffc6e6ebcbfb7257b1b3a44064187e85d18"
+    },
+    {
+      "id": "abilities/tyranids_zohan_toxic_miasma.lua",
+      "sha256": "c724be90d65591f84f07f98082984c216ffe8451b06465b29af2e9560c6898fd"
+    },
+    {
+      "id": "abilities/tyranids_zohan_warp_field.rgd",
+      "sha256": "5366e4d018cd2370b7d1b1a8e5d8665ab2f1ece493ca82b8182f6e6918b0c244"
+    },
+    {
+      "id": "abilities/tyranids_zohan_warp_field.lua",
+      "sha256": "3dafbc4f78c4526f96cd67619cad8d879e5e963feed1c8f32f524e92290589d0"
+    }
+  ],
+  "actors": [
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_adv_magma_vent.lua",
+      "animator": "races/tyranids/structures/magmavent",
+      "ua_priority_order": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/Structures/magmavent.whm",
+            "size": 32583,
+            "crc32": "D02B37BE"
+          }
+        ],
+        "whe": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/Structures/magmavent.whe",
+            "size": 5302,
+            "crc32": "536A09F8"
+          }
+        ]
+      },
+      "standalone_art": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/Structures/magmavent.whm",
+            "size": 32583,
+            "crc32": "D02B37BE"
+          }
+        ],
+        "whe": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/Structures/magmavent.whe",
+            "size": 5302,
+            "crc32": "536A09F8"
+          }
+        ]
+      },
+      "standalone_gameplay": {
+        "path": "Tyranids/Data/attrib/ebps/races/tyranids/structures/tyranids_adv_magma_vent.rgd",
+        "size": 153424,
+        "crc32": "8D813654"
+      },
+      "ua_gameplay": {
+        "path": "UltimateApocalypse_18955a_hotfix2/data/attrib/ebps/races/tyranids/structures/tyranids_adv_magma_vent.rgd",
+        "size": 315886,
+        "crc32": "CDEB3E13"
+      },
+      "protected": null
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_biomorph_hive.lua",
+      "animator": "races/tyranids/structures/stealerhive",
+      "ua_priority_order": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/Structures/stealerhive.whm",
+            "size": 191989,
+            "crc32": "380A54A3"
+          }
+        ],
+        "whe": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/Structures/stealerhive.whe",
+            "size": 258,
+            "crc32": "D0D670B6"
+          }
+        ]
+      },
+      "standalone_art": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/Structures/stealerhive.whm",
+            "size": 191989,
+            "crc32": "380A54A3"
+          }
+        ],
+        "whe": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/Structures/stealerhive.whe",
+            "size": 258,
+            "crc32": "D0D670B6"
+          }
+        ]
+      },
+      "standalone_gameplay": null,
+      "ua_gameplay": {
+        "path": "UltimateApocalypse_18955a_hotfix2/data/attrib/ebps/races/tyranids/structures/tyranids_biomorph_hive.rgd",
+        "size": 76976,
+        "crc32": "6C59A631"
+      },
+      "protected": null
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_biotitan_hive.lua",
+      "animator": "races/race_tyranid/structures/tyranid_base",
+      "ua_priority_order": {
+        "whm": [
+          {
+            "path": "UltimateApocalypse_18955a_hotfix2/data/art/ebps/races/race_tyranid/structures/tyranid_base.whm",
+            "size": 1055028,
+            "crc32": "31F3AC02"
+          }
+        ],
+        "whe": [
+          {
+            "path": "UltimateApocalypse_18955a_hotfix2/data/art/ebps/races/race_tyranid/structures/tyranid_base.whe",
+            "size": 17648,
+            "crc32": "5DB6FB19"
+          }
+        ]
+      },
+      "standalone_art": {
+        "whm": [],
+        "whe": []
+      },
+      "standalone_gameplay": null,
+      "ua_gameplay": {
+        "path": "UltimateApocalypse_18955a_hotfix2/data/attrib/ebps/races/tyranids/structures/tyranids_biotitan_hive.rgd",
+        "size": 76388,
+        "crc32": "300024E3"
+      },
+      "protected": null
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_capillary_tower.lua",
+      "animator": "races/tyranids/structures/capillarytower",
+      "ua_priority_order": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/Structures/capillarytower.whm",
+            "size": 55006,
+            "crc32": "A03FF117"
+          }
+        ],
+        "whe": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/Structures/capillarytower.whe",
+            "size": 3179,
+            "crc32": "3884512F"
+          }
+        ]
+      },
+      "standalone_art": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/Structures/capillarytower.whm",
+            "size": 55006,
+            "crc32": "A03FF117"
+          }
+        ],
+        "whe": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/Structures/capillarytower.whe",
+            "size": 3179,
+            "crc32": "3884512F"
+          }
+        ]
+      },
+      "standalone_gameplay": {
+        "path": "Tyranids/Data/attrib/ebps/races/tyranids/structures/tyranids_capillary_tower.rgd",
+        "size": 75712,
+        "crc32": "7F23C13A"
+      },
+      "ua_gameplay": {
+        "path": "UltimateApocalypse_18955a_hotfix2/data/attrib/ebps/races/tyranids/structures/tyranids_capillary_tower.rgd",
+        "size": 154476,
+        "crc32": "F6F04BD4"
+      },
+      "protected": null
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_capillary_vein.lua",
+      "animator": "races/race_tyranid/structures/capillary_tower",
+      "ua_priority_order": {
+        "whm": [
+          {
+            "path": "UltimateApocalypse_18955a_hotfix2/data/art/ebps/races/race_tyranid/structures/capillary_tower.whm",
+            "size": 214765,
+            "crc32": "E453EBC3"
+          }
+        ],
+        "whe": [
+          {
+            "path": "UltimateApocalypse_18955a_hotfix2/data/art/ebps/races/race_tyranid/structures/capillary_tower.whe",
+            "size": 2732,
+            "crc32": "721CA1AF"
+          }
+        ]
+      },
+      "standalone_art": {
+        "whm": [],
+        "whe": []
+      },
+      "standalone_gameplay": null,
+      "ua_gameplay": {
+        "path": "UltimateApocalypse_18955a_hotfix2/data/attrib/ebps/races/tyranids/structures/tyranids_capillary_vein.rgd",
+        "size": 237814,
+        "crc32": "4C335EF3"
+      },
+      "protected": null
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_carnifex_hive.lua",
+      "animator": "races/tyranids/structures/heavyhive",
+      "ua_priority_order": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/Structures/heavyhive.whm",
+            "size": 257553,
+            "crc32": "6097E55F"
+          }
+        ],
+        "whe": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/Structures/heavyhive.whe",
+            "size": 7784,
+            "crc32": "1750EACB"
+          }
+        ]
+      },
+      "standalone_art": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/Structures/heavyhive.whm",
+            "size": 257553,
+            "crc32": "6097E55F"
+          }
+        ],
+        "whe": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/Structures/heavyhive.whe",
+            "size": 7784,
+            "crc32": "1750EACB"
+          }
+        ]
+      },
+      "standalone_gameplay": {
+        "path": "Tyranids/Data/attrib/ebps/races/tyranids/structures/tyranids_carnifex_hive.rgd",
+        "size": 76776,
+        "crc32": "E1239534"
+      },
+      "ua_gameplay": {
+        "path": "UltimateApocalypse_18955a_hotfix2/data/attrib/ebps/races/tyranids/structures/tyranids_carnifex_hive.rgd",
+        "size": 76444,
+        "crc32": "DE648C6D"
+      },
+      "protected": null
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_digest_pool.lua",
+      "animator": "races/tyranids/structures/reclamationpool",
+      "ua_priority_order": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/Structures/reclamationpool.whm",
+            "size": 161705,
+            "crc32": "9C89DBFD"
+          }
+        ],
+        "whe": [
+          {
+            "path": "UltimateApocalypse_18955a_hotfix2/data/art/ebps/races/tyranids/structures/reclamationpool.whe",
+            "size": 3700,
+            "crc32": "92A56529"
+          },
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/Structures/reclamationpool.whe",
+            "size": 4149,
+            "crc32": "712D530B"
+          }
+        ]
+      },
+      "standalone_art": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/Structures/reclamationpool.whm",
+            "size": 161705,
+            "crc32": "9C89DBFD"
+          }
+        ],
+        "whe": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/Structures/reclamationpool.whe",
+            "size": 4149,
+            "crc32": "712D530B"
+          }
+        ]
+      },
+      "standalone_gameplay": {
+        "path": "Tyranids/Data/attrib/ebps/races/tyranids/structures/tyranids_digest_pool.rgd",
+        "size": 157196,
+        "crc32": "A9FCCACC"
+      },
+      "ua_gameplay": {
+        "path": "UltimateApocalypse_18955a_hotfix2/data/attrib/ebps/races/tyranids/structures/tyranids_digest_pool.rgd",
+        "size": 329442,
+        "crc32": "4C9A556C"
+      },
+      "protected": null
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_gaunt_hive.lua",
+      "animator": "races/tyranids/structures/troophive",
+      "ua_priority_order": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/Structures/troophive.whm",
+            "size": 302746,
+            "crc32": "26AFF6CA"
+          }
+        ],
+        "whe": [
+          {
+            "path": "UltimateApocalypse_18955a_hotfix2/data/art/ebps/races/tyranids/structures/troophive.whe",
+            "size": 6965,
+            "crc32": "70392771"
+          },
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/Structures/troophive.whe",
+            "size": 7298,
+            "crc32": "793F79EA"
+          }
+        ]
+      },
+      "standalone_art": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/Structures/troophive.whm",
+            "size": 302746,
+            "crc32": "26AFF6CA"
+          }
+        ],
+        "whe": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/Structures/troophive.whe",
+            "size": 7298,
+            "crc32": "793F79EA"
+          }
+        ]
+      },
+      "standalone_gameplay": {
+        "path": "Tyranids/Data/attrib/ebps/races/tyranids/structures/tyranids_gaunt_hive.rgd",
+        "size": 87588,
+        "crc32": "31CCDD75"
+      },
+      "ua_gameplay": {
+        "path": "UltimateApocalypse_18955a_hotfix2/data/attrib/ebps/races/tyranids/structures/tyranids_gaunt_hive.rgd",
+        "size": 85616,
+        "crc32": "73BB73B7"
+      },
+      "protected": [
+        "ground contact",
+        "hatch rim and brood exit"
+      ]
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_hq.lua",
+      "animator": "races/tyranids/structures/hq",
+      "ua_priority_order": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/Structures/hq.whm",
+            "size": 257562,
+            "crc32": "38595081"
+          }
+        ],
+        "whe": [
+          {
+            "path": "UltimateApocalypse_18955a_hotfix2/data/art/ebps/races/tyranids/structures/hq.whe",
+            "size": 7770,
+            "crc32": "B50586BE"
+          },
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/Structures/hq.whe",
+            "size": 9073,
+            "crc32": "50BB9533"
+          }
+        ]
+      },
+      "standalone_art": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/Structures/hq.whm",
+            "size": 257562,
+            "crc32": "38595081"
+          }
+        ],
+        "whe": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/Structures/hq.whe",
+            "size": 9073,
+            "crc32": "50BB9533"
+          }
+        ]
+      },
+      "standalone_gameplay": {
+        "path": "Tyranids/Data/attrib/ebps/races/tyranids/structures/tyranids_hq.rgd",
+        "size": 65812,
+        "crc32": "565195DE"
+      },
+      "ua_gameplay": {
+        "path": "UltimateApocalypse_18955a_hotfix2/data/attrib/ebps/races/tyranids/structures/tyranids_hq.rgd",
+        "size": 65864,
+        "crc32": "D0D7C282"
+      },
+      "protected": [
+        "root and base plane",
+        "spine tips and openings",
+        "production exit clearance"
+      ]
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_mines.lua",
+      "animator": "Races/tyranids/troops/sporemines",
+      "ua_priority_order": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/sporemines.whm",
+            "size": 223168,
+            "crc32": "3D6A99BA"
+          }
+        ],
+        "whe": [
+          {
+            "path": "UltimateApocalypse_18955a_hotfix2/data/art/ebps/races/tyranids/troops/sporemines.whe",
+            "size": 2041,
+            "crc32": "C6C2F318"
+          },
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/sporemines.whe",
+            "size": 3213,
+            "crc32": "6C27C068"
+          }
+        ]
+      },
+      "standalone_art": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/sporemines.whm",
+            "size": 223168,
+            "crc32": "3D6A99BA"
+          }
+        ],
+        "whe": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/sporemines.whe",
+            "size": 3213,
+            "crc32": "6C27C068"
+          }
+        ]
+      },
+      "standalone_gameplay": null,
+      "ua_gameplay": {
+        "path": "UltimateApocalypse_18955a_hotfix2/data/attrib/ebps/races/tyranids/structures/tyranids_mines.rgd",
+        "size": 85528,
+        "crc32": "1C7A541F"
+      },
+      "protected": null
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_relic_hive.lua",
+      "animator": "races/tyranids/structures/relichive",
+      "ua_priority_order": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/Structures/relichive.whm",
+            "size": 125078,
+            "crc32": "183E060F"
+          }
+        ],
+        "whe": [
+          {
+            "path": "UltimateApocalypse_18955a_hotfix2/data/art/ebps/races/tyranids/structures/relichive.whe",
+            "size": 8210,
+            "crc32": "122D0A5D"
+          },
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/Structures/relichive.whe",
+            "size": 8774,
+            "crc32": "DC90E81B"
+          }
+        ]
+      },
+      "standalone_art": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/Structures/relichive.whm",
+            "size": 125078,
+            "crc32": "183E060F"
+          }
+        ],
+        "whe": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/Structures/relichive.whe",
+            "size": 8774,
+            "crc32": "DC90E81B"
+          }
+        ]
+      },
+      "standalone_gameplay": {
+        "path": "Tyranids/Data/attrib/ebps/races/tyranids/structures/tyranids_relic_hive.rgd",
+        "size": 144948,
+        "crc32": "3CA60B84"
+      },
+      "ua_gameplay": {
+        "path": "UltimateApocalypse_18955a_hotfix2/data/attrib/ebps/races/tyranids/structures/tyranids_relic_hive.rgd",
+        "size": 156760,
+        "crc32": "8D6F8C6F"
+      },
+      "protected": null
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_spore_chimney.lua",
+      "animator": "races/tyranids/structures/sporechimney",
+      "ua_priority_order": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/Structures/sporechimney.whm",
+            "size": 111679,
+            "crc32": "D4E2F7D0"
+          }
+        ],
+        "whe": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/Structures/sporechimney.whe",
+            "size": 5065,
+            "crc32": "FB78B456"
+          }
+        ]
+      },
+      "standalone_art": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/Structures/sporechimney.whm",
+            "size": 111679,
+            "crc32": "D4E2F7D0"
+          }
+        ],
+        "whe": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/Structures/sporechimney.whe",
+            "size": 5065,
+            "crc32": "FB78B456"
+          }
+        ]
+      },
+      "standalone_gameplay": {
+        "path": "Tyranids/Data/attrib/ebps/races/tyranids/structures/tyranids_spore_chimney.rgd",
+        "size": 161068,
+        "crc32": "B560165D"
+      },
+      "ua_gameplay": {
+        "path": "UltimateApocalypse_18955a_hotfix2/data/attrib/ebps/races/tyranids/structures/tyranids_spore_chimney.rgd",
+        "size": 245488,
+        "crc32": "375BD527"
+      },
+      "protected": null
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_turret.lua",
+      "animator": "races/tyranids/structures/Hive_nest",
+      "ua_priority_order": {
+        "whm": [
+          {
+            "path": "UltimateApocalypse_18955a_hotfix2/data/art/ebps/races/tyranids/structures/Hive_nest.whm",
+            "size": 140940,
+            "crc32": "840C61B2"
+          }
+        ],
+        "whe": [
+          {
+            "path": "UltimateApocalypse_18955a_hotfix2/data/art/ebps/races/tyranids/structures/hive_nest.whe",
+            "size": 1682,
+            "crc32": "64A75996"
+          }
+        ]
+      },
+      "standalone_art": {
+        "whm": [],
+        "whe": []
+      },
+      "standalone_gameplay": null,
+      "ua_gameplay": {
+        "path": "UltimateApocalypse_18955a_hotfix2/data/attrib/ebps/races/tyranids/structures/tyranids_turret.rgd",
+        "size": 230894,
+        "crc32": "D9407235"
+      },
+      "protected": null
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_turret_bioacid.lua",
+      "animator": "races/tyranids/structures/Improved_Nest",
+      "ua_priority_order": {
+        "whm": [
+          {
+            "path": "UltimateApocalypse_18955a_hotfix2/data/art/ebps/races/tyranids/structures/Improved_Nest.whm",
+            "size": 147155,
+            "crc32": "AA92C9DB"
+          }
+        ],
+        "whe": [
+          {
+            "path": "UltimateApocalypse_18955a_hotfix2/data/art/ebps/races/tyranids/structures/Improved_Nest.whe",
+            "size": 2059,
+            "crc32": "F9782578"
+          }
+        ]
+      },
+      "standalone_art": {
+        "whm": [],
+        "whe": []
+      },
+      "standalone_gameplay": null,
+      "ua_gameplay": {
+        "path": "UltimateApocalypse_18955a_hotfix2/data/attrib/ebps/races/tyranids/structures/tyranids_turret_bioacid.rgd",
+        "size": 231074,
+        "crc32": "327D952B"
+      },
+      "protected": null
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_turret_bioacid_cap.lua",
+      "animator": "races/tyranids/structures/Improved_Nest",
+      "ua_priority_order": {
+        "whm": [
+          {
+            "path": "UltimateApocalypse_18955a_hotfix2/data/art/ebps/races/tyranids/structures/Improved_Nest.whm",
+            "size": 147155,
+            "crc32": "AA92C9DB"
+          }
+        ],
+        "whe": [
+          {
+            "path": "UltimateApocalypse_18955a_hotfix2/data/art/ebps/races/tyranids/structures/Improved_Nest.whe",
+            "size": 2059,
+            "crc32": "F9782578"
+          }
+        ]
+      },
+      "standalone_art": {
+        "whm": [],
+        "whe": []
+      },
+      "standalone_gameplay": null,
+      "ua_gameplay": {
+        "path": "UltimateApocalypse_18955a_hotfix2/data/attrib/ebps/races/tyranids/structures/tyranids_turret_bioacid_cap.rgd",
+        "size": 231122,
+        "crc32": "81CF7C01"
+      },
+      "protected": null
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_turret_cap.lua",
+      "animator": "races/tyranids/structures/Hive_nest",
+      "ua_priority_order": {
+        "whm": [
+          {
+            "path": "UltimateApocalypse_18955a_hotfix2/data/art/ebps/races/tyranids/structures/Hive_nest.whm",
+            "size": 140940,
+            "crc32": "840C61B2"
+          }
+        ],
+        "whe": [
+          {
+            "path": "UltimateApocalypse_18955a_hotfix2/data/art/ebps/races/tyranids/structures/hive_nest.whe",
+            "size": 1682,
+            "crc32": "64A75996"
+          }
+        ]
+      },
+      "standalone_art": {
+        "whm": [],
+        "whe": []
+      },
+      "standalone_gameplay": null,
+      "ua_gameplay": {
+        "path": "UltimateApocalypse_18955a_hotfix2/data/attrib/ebps/races/tyranids/structures/tyranids_turret_cap.rgd",
+        "size": 230998,
+        "crc32": "D79F648A"
+      },
+      "protected": null
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_warrior_hive.lua",
+      "animator": "races/tyranids/structures/warriorhive",
+      "ua_priority_order": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/Structures/warriorhive.whm",
+            "size": 244424,
+            "crc32": "F23F1626"
+          }
+        ],
+        "whe": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/Structures/warriorhive.whe",
+            "size": 7852,
+            "crc32": "2C0E049F"
+          }
+        ]
+      },
+      "standalone_art": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/Structures/warriorhive.whm",
+            "size": 244424,
+            "crc32": "F23F1626"
+          }
+        ],
+        "whe": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/Structures/warriorhive.whe",
+            "size": 7852,
+            "crc32": "2C0E049F"
+          }
+        ]
+      },
+      "standalone_gameplay": {
+        "path": "Tyranids/Data/attrib/ebps/races/tyranids/structures/tyranids_warrior_hive.rgd",
+        "size": 168252,
+        "crc32": "82F84120"
+      },
+      "ua_gameplay": {
+        "path": "UltimateApocalypse_18955a_hotfix2/data/attrib/ebps/races/tyranids/structures/tyranids_warrior_hive.rgd",
+        "size": 76288,
+        "crc32": "FC612169"
+      },
+      "protected": null
+    },
+    {
+      "id": "ebps/races/tyranids/structures/tyranids_xeno_hive.lua",
+      "animator": "races/tyranids/structures/elitehive",
+      "ua_priority_order": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/Structures/elitehive.whm",
+            "size": 200101,
+            "crc32": "1DA4F9B1"
+          }
+        ],
+        "whe": [
+          {
+            "path": "UltimateApocalypse_18955a_hotfix2/data/art/ebps/races/tyranids/structures/elitehive.whe",
+            "size": 3167,
+            "crc32": "6E0F7D56"
+          },
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/Structures/elitehive.whe",
+            "size": 4498,
+            "crc32": "7F4FA715"
+          }
+        ]
+      },
+      "standalone_art": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/Structures/elitehive.whm",
+            "size": 200101,
+            "crc32": "1DA4F9B1"
+          }
+        ],
+        "whe": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/Structures/elitehive.whe",
+            "size": 4498,
+            "crc32": "7F4FA715"
+          }
+        ]
+      },
+      "standalone_gameplay": {
+        "path": "Tyranids/Data/attrib/ebps/races/tyranids/structures/tyranids_xeno_hive.rgd",
+        "size": 76512,
+        "crc32": "1A480D95"
+      },
+      "ua_gameplay": {
+        "path": "UltimateApocalypse_18955a_hotfix2/data/attrib/ebps/races/tyranids/structures/tyranids_xeno_hive.rgd",
+        "size": 76176,
+        "crc32": "94633CB7"
+      },
+      "protected": null
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_biovores.lua",
+      "animator": "Races/Tyranids/Troops/Biovore",
+      "ua_priority_order": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/biovore.whm",
+            "size": 824000,
+            "crc32": "A7A06843"
+          }
+        ],
+        "whe": [
+          {
+            "path": "UltimateApocalypse_18955a_hotfix2/data/art/ebps/races/tyranids/troops/biovore.whe",
+            "size": 11343,
+            "crc32": "D315A724"
+          },
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/biovore.whe",
+            "size": 12797,
+            "crc32": "1E5E1080"
+          }
+        ]
+      },
+      "standalone_art": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/biovore.whm",
+            "size": 824000,
+            "crc32": "A7A06843"
+          }
+        ],
+        "whe": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/biovore.whe",
+            "size": 12797,
+            "crc32": "1E5E1080"
+          }
+        ]
+      },
+      "standalone_gameplay": {
+        "path": "Tyranids/Data/attrib/ebps/races/tyranids/troops/tyranids_biovores.rgd",
+        "size": 188662,
+        "crc32": "51F9D2EF"
+      },
+      "ua_gameplay": {
+        "path": "UltimateApocalypse_18955a_hotfix2/data/attrib/ebps/races/tyranids/troops/tyranids_biovores.rgd",
+        "size": 188910,
+        "crc32": "E030465E"
+      },
+      "protected": null
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_broodlord.lua",
+      "animator": "races/ua_tyranids/troops/broodlord",
+      "ua_priority_order": {
+        "whm": [
+          {
+            "path": "UltimateApocalypse_18955a_hotfix2/data/art/ebps/races/ua_tyranids/troops/broodlord.whm",
+            "size": 957977,
+            "crc32": "F886CDCE"
+          }
+        ],
+        "whe": [
+          {
+            "path": "UltimateApocalypse_18955a_hotfix2/data/art/ebps/races/ua_tyranids/troops/broodlord.whe",
+            "size": 8514,
+            "crc32": "172B42B9"
+          }
+        ]
+      },
+      "standalone_art": {
+        "whm": [],
+        "whe": []
+      },
+      "standalone_gameplay": {
+        "path": "Tyranids/Data/attrib/ebps/races/tyranids/troops/tyranids_broodlord.rgd",
+        "size": 269150,
+        "crc32": "15D7B52A"
+      },
+      "ua_gameplay": {
+        "path": "UltimateApocalypse_18955a_hotfix2/data/attrib/ebps/races/tyranids/troops/tyranids_broodlord.rgd",
+        "size": 267670,
+        "crc32": "2B26D8ED"
+      },
+      "protected": null
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_broodlord_commander.lua",
+      "animator": "races/ua_tyranids/troops/broodlord_strain",
+      "ua_priority_order": {
+        "whm": [
+          {
+            "path": "UltimateApocalypse_18955a_hotfix2/data/art/ebps/races/ua_tyranids/troops/broodlord_strain.whm",
+            "size": 957977,
+            "crc32": "F886CDCE"
+          }
+        ],
+        "whe": [
+          {
+            "path": "UltimateApocalypse_18955a_hotfix2/data/art/ebps/races/ua_tyranids/troops/broodlord_strain.whe",
+            "size": 8514,
+            "crc32": "72323A3A"
+          }
+        ]
+      },
+      "standalone_art": {
+        "whm": [],
+        "whe": []
+      },
+      "standalone_gameplay": null,
+      "ua_gameplay": {
+        "path": "UltimateApocalypse_18955a_hotfix2/data/attrib/ebps/races/tyranids/troops/tyranids_broodlord_commander.rgd",
+        "size": 347974,
+        "crc32": "AC9499EA"
+      },
+      "protected": null
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_carnifex.lua",
+      "animator": "Races/tyranids/Troops/carnifex",
+      "ua_priority_order": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/carnifex.whm",
+            "size": 975409,
+            "crc32": "FF91FA2B"
+          }
+        ],
+        "whe": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/carnifex.whe",
+            "size": 21647,
+            "crc32": "661D8215"
+          }
+        ]
+      },
+      "standalone_art": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/carnifex.whm",
+            "size": 975409,
+            "crc32": "FF91FA2B"
+          }
+        ],
+        "whe": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/carnifex.whe",
+            "size": 21647,
+            "crc32": "661D8215"
+          }
+        ]
+      },
+      "standalone_gameplay": {
+        "path": "Tyranids/Data/attrib/ebps/races/tyranids/troops/tyranids_carnifex.rgd",
+        "size": 265366,
+        "crc32": "75E79EB2"
+      },
+      "ua_gameplay": {
+        "path": "UltimateApocalypse_18955a_hotfix2/data/attrib/ebps/races/tyranids/troops/tyranids_carnifex.rgd",
+        "size": 265322,
+        "crc32": "00A03E78"
+      },
+      "protected": null
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_carnifex_khazi.lua",
+      "animator": "Races/tyranids/Troops/carnifex_khazi",
+      "ua_priority_order": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/carnifex_khazi.whm",
+            "size": 975409,
+            "crc32": "FF91FA2B"
+          }
+        ],
+        "whe": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/carnifex_khazi.whe",
+            "size": 21647,
+            "crc32": "661D8215"
+          }
+        ]
+      },
+      "standalone_art": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/carnifex_khazi.whm",
+            "size": 975409,
+            "crc32": "FF91FA2B"
+          }
+        ],
+        "whe": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/carnifex_khazi.whe",
+            "size": 21647,
+            "crc32": "661D8215"
+          }
+        ]
+      },
+      "standalone_gameplay": {
+        "path": "Tyranids/Data/attrib/ebps/races/tyranids/troops/tyranids_carnifex_khazi.rgd",
+        "size": 183298,
+        "crc32": "6E7FCC1C"
+      },
+      "ua_gameplay": {
+        "path": "UltimateApocalypse_18955a_hotfix2/data/attrib/ebps/races/tyranids/troops/tyranids_carnifex_khazi.rgd",
+        "size": 183478,
+        "crc32": "3F9E1E2D"
+      },
+      "protected": null
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_carnifex_skiller.lua",
+      "animator": "Races/tyranids/Troops/carnifex_skiller",
+      "ua_priority_order": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/carnifex_skiller.whm",
+            "size": 975409,
+            "crc32": "FF91FA2B"
+          }
+        ],
+        "whe": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/carnifex_skiller.whe",
+            "size": 21647,
+            "crc32": "661D8215"
+          }
+        ]
+      },
+      "standalone_art": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/carnifex_skiller.whm",
+            "size": 975409,
+            "crc32": "FF91FA2B"
+          }
+        ],
+        "whe": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/carnifex_skiller.whe",
+            "size": 21647,
+            "crc32": "661D8215"
+          }
+        ]
+      },
+      "standalone_gameplay": {
+        "path": "Tyranids/Data/attrib/ebps/races/tyranids/troops/tyranids_carnifex_skiller.rgd",
+        "size": 264966,
+        "crc32": "C34B228E"
+      },
+      "ua_gameplay": {
+        "path": "UltimateApocalypse_18955a_hotfix2/data/attrib/ebps/races/tyranids/troops/tyranids_carnifex_skiller.rgd",
+        "size": 261930,
+        "crc32": "8FAB808E"
+      },
+      "protected": null
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_carnifex_tervigon.lua",
+      "animator": "Races/tyranids/Troops/carnifex_uber",
+      "ua_priority_order": {
+        "whm": [
+          {
+            "path": "UltimateApocalypse_18955a_hotfix2/data/art/ebps/races/tyranids/troops/carnifex_uber.whm",
+            "size": 3586975,
+            "crc32": "52FBD126"
+          },
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/carnifex_uber.whm",
+            "size": 975409,
+            "crc32": "FF91FA2B"
+          }
+        ],
+        "whe": [
+          {
+            "path": "UltimateApocalypse_18955a_hotfix2/data/art/ebps/races/tyranids/troops/carnifex_uber.whe",
+            "size": 20385,
+            "crc32": "F8F17CB7"
+          },
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/carnifex_uber.whe",
+            "size": 21643,
+            "crc32": "0A23E0DA"
+          }
+        ]
+      },
+      "standalone_art": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/carnifex_uber.whm",
+            "size": 975409,
+            "crc32": "FF91FA2B"
+          }
+        ],
+        "whe": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/carnifex_uber.whe",
+            "size": 21643,
+            "crc32": "0A23E0DA"
+          }
+        ]
+      },
+      "standalone_gameplay": null,
+      "ua_gameplay": {
+        "path": "UltimateApocalypse_18955a_hotfix2/data/attrib/ebps/races/tyranids/troops/tyranids_carnifex_tervigon.rgd",
+        "size": 393602,
+        "crc32": "091EF05A"
+      },
+      "protected": null
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_carnifex_uber.lua",
+      "animator": "Races/tyranids/Troops/carnifex_uber",
+      "ua_priority_order": {
+        "whm": [
+          {
+            "path": "UltimateApocalypse_18955a_hotfix2/data/art/ebps/races/tyranids/troops/carnifex_uber.whm",
+            "size": 3586975,
+            "crc32": "52FBD126"
+          },
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/carnifex_uber.whm",
+            "size": 975409,
+            "crc32": "FF91FA2B"
+          }
+        ],
+        "whe": [
+          {
+            "path": "UltimateApocalypse_18955a_hotfix2/data/art/ebps/races/tyranids/troops/carnifex_uber.whe",
+            "size": 20385,
+            "crc32": "F8F17CB7"
+          },
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/carnifex_uber.whe",
+            "size": 21643,
+            "crc32": "0A23E0DA"
+          }
+        ]
+      },
+      "standalone_art": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/carnifex_uber.whm",
+            "size": 975409,
+            "crc32": "FF91FA2B"
+          }
+        ],
+        "whe": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/carnifex_uber.whe",
+            "size": 21643,
+            "crc32": "0A23E0DA"
+          }
+        ]
+      },
+      "standalone_gameplay": {
+        "path": "Tyranids/Data/attrib/ebps/races/tyranids/troops/tyranids_carnifex_uber.rgd",
+        "size": 265314,
+        "crc32": "1E9BD05C"
+      },
+      "ua_gameplay": {
+        "path": "UltimateApocalypse_18955a_hotfix2/data/attrib/ebps/races/tyranids/troops/tyranids_carnifex_uber.rgd",
+        "size": 266126,
+        "crc32": "5F6C516D"
+      },
+      "protected": null
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_gargoyle.lua",
+      "animator": "races/tyranids/troops/gargoyle",
+      "ua_priority_order": {
+        "whm": [
+          {
+            "path": "UltimateApocalypse_18955a_hotfix2/data/art/ebps/races/tyranids/troops/gargoyle.whm",
+            "size": 283780,
+            "crc32": "759900B9"
+          },
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/gargoyle.whm",
+            "size": 220670,
+            "crc32": "0411C189"
+          }
+        ],
+        "whe": [
+          {
+            "path": "UltimateApocalypse_18955a_hotfix2/data/art/ebps/races/tyranids/troops/gargoyle.whe",
+            "size": 3637,
+            "crc32": "086A92DC"
+          },
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/gargoyle.whe",
+            "size": 3635,
+            "crc32": "F2D417EB"
+          }
+        ]
+      },
+      "standalone_art": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/gargoyle.whm",
+            "size": 220670,
+            "crc32": "0411C189"
+          }
+        ],
+        "whe": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/gargoyle.whe",
+            "size": 3635,
+            "crc32": "F2D417EB"
+          }
+        ]
+      },
+      "standalone_gameplay": {
+        "path": "Tyranids/Data/attrib/ebps/races/tyranids/troops/tyranids_gargoyle.rgd",
+        "size": 136166,
+        "crc32": "0951DEA3"
+      },
+      "ua_gameplay": {
+        "path": "UltimateApocalypse_18955a_hotfix2/data/attrib/ebps/races/tyranids/troops/tyranids_gargoyle.rgd",
+        "size": 149142,
+        "crc32": "2EA5C546"
+      },
+      "protected": null
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_genestealer.lua",
+      "animator": "races/ua_tyranids/troops/genestealer",
+      "ua_priority_order": {
+        "whm": [
+          {
+            "path": "UltimateApocalypse_18955a_hotfix2/data/art/ebps/races/ua_tyranids/troops/genestealer.whm",
+            "size": 928069,
+            "crc32": "A9FCC76A"
+          }
+        ],
+        "whe": [
+          {
+            "path": "UltimateApocalypse_18955a_hotfix2/data/art/ebps/races/ua_tyranids/troops/genestealer.whe",
+            "size": 8408,
+            "crc32": "691A36A1"
+          }
+        ]
+      },
+      "standalone_art": {
+        "whm": [],
+        "whe": []
+      },
+      "standalone_gameplay": {
+        "path": "Tyranids/Data/attrib/ebps/races/tyranids/troops/tyranids_genestealer.rgd",
+        "size": 189046,
+        "crc32": "FB56EBF2"
+      },
+      "ua_gameplay": {
+        "path": "UltimateApocalypse_18955a_hotfix2/data/attrib/ebps/races/tyranids/troops/tyranids_genestealer.rgd",
+        "size": 267666,
+        "crc32": "3587F49E"
+      },
+      "protected": null
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_hierophant.lua",
+      "animator": "races/tyranids/troops/tyranids_hierophant",
+      "ua_priority_order": {
+        "whm": [
+          {
+            "path": "UltimateApocalypse_18955a_hotfix2/data/art/ebps/races/tyranids/troops/tyranids_hierophant.whm",
+            "size": 1062102,
+            "crc32": "6F5F0992"
+          }
+        ],
+        "whe": [
+          {
+            "path": "UltimateApocalypse_18955a_hotfix2/data/art/ebps/races/tyranids/troops/tyranids_hierophant.whe",
+            "size": 21324,
+            "crc32": "F96BAC4D"
+          }
+        ]
+      },
+      "standalone_art": {
+        "whm": [],
+        "whe": []
+      },
+      "standalone_gameplay": null,
+      "ua_gameplay": {
+        "path": "UltimateApocalypse_18955a_hotfix2/data/attrib/ebps/races/tyranids/troops/tyranids_hierophant.rgd",
+        "size": 265986,
+        "crc32": "5AF0AAA9"
+      },
+      "protected": null
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_hive_tyrant.lua",
+      "animator": "races/tyranids/troops/hivetyrant",
+      "ua_priority_order": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/hivetyrant.whm",
+            "size": 1565429,
+            "crc32": "0105CF1D"
+          }
+        ],
+        "whe": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/hivetyrant.whe",
+            "size": 31670,
+            "crc32": "2FD51BD7"
+          }
+        ]
+      },
+      "standalone_art": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/hivetyrant.whm",
+            "size": 1565429,
+            "crc32": "0105CF1D"
+          }
+        ],
+        "whe": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/hivetyrant.whe",
+            "size": 31670,
+            "crc32": "2FD51BD7"
+          }
+        ]
+      },
+      "standalone_gameplay": {
+        "path": "Tyranids/Data/attrib/ebps/races/tyranids/troops/tyranids_hive_tyrant.rgd",
+        "size": 314910,
+        "crc32": "5B0735EE"
+      },
+      "ua_gameplay": {
+        "path": "UltimateApocalypse_18955a_hotfix2/data/attrib/ebps/races/tyranids/troops/tyranids_hive_tyrant.rgd",
+        "size": 375334,
+        "crc32": "E2C384AA"
+      },
+      "protected": null
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_hormagaunt.lua",
+      "animator": "races/tyranids/troops/hormagaunt",
+      "ua_priority_order": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/hormagaunt.whm",
+            "size": 1339049,
+            "crc32": "232BAFB5"
+          }
+        ],
+        "whe": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/hormagaunt.whe",
+            "size": 19389,
+            "crc32": "05997974"
+          }
+        ]
+      },
+      "standalone_art": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/hormagaunt.whm",
+            "size": 1339049,
+            "crc32": "232BAFB5"
+          }
+        ],
+        "whe": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/hormagaunt.whe",
+            "size": 19389,
+            "crc32": "05997974"
+          }
+        ]
+      },
+      "standalone_gameplay": {
+        "path": "Tyranids/Data/attrib/ebps/races/tyranids/troops/tyranids_hormagaunt.rgd",
+        "size": 236942,
+        "crc32": "29B3CC56"
+      },
+      "ua_gameplay": {
+        "path": "UltimateApocalypse_18955a_hotfix2/data/attrib/ebps/races/tyranids/troops/tyranids_hormagaunt.rgd",
+        "size": 237102,
+        "crc32": "EFDAD175"
+      },
+      "protected": [
+        "both scything tips at charge and melee",
+        "forelimb and thorax clearance",
+        "tail counterbalance",
+        "foot contact during stride"
+      ]
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_lictor.lua",
+      "animator": "races/tyranids/troops/lictor",
+      "ua_priority_order": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/lictor.whm",
+            "size": 1781820,
+            "crc32": "13C7B292"
+          }
+        ],
+        "whe": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/lictor.whe",
+            "size": 12337,
+            "crc32": "808F757B"
+          }
+        ]
+      },
+      "standalone_art": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/lictor.whm",
+            "size": 1781820,
+            "crc32": "13C7B292"
+          }
+        ],
+        "whe": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/lictor.whe",
+            "size": 12337,
+            "crc32": "808F757B"
+          }
+        ]
+      },
+      "standalone_gameplay": {
+        "path": "Tyranids/Data/attrib/ebps/races/tyranids/troops/tyranids_lictor.rgd",
+        "size": 235638,
+        "crc32": "9F060808"
+      },
+      "ua_gameplay": {
+        "path": "UltimateApocalypse_18955a_hotfix2/data/attrib/ebps/races/tyranids/troops/tyranids_lictor.rgd",
+        "size": 235670,
+        "crc32": "D3C3A7EF"
+      },
+      "protected": null
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_lictor_alpha.lua",
+      "animator": "races/tyranids/troops/lictor_alpha",
+      "ua_priority_order": {
+        "whm": [
+          {
+            "path": "UltimateApocalypse_18955a_hotfix2/data/art/ebps/races/tyranids/troops/lictor_alpha.whm",
+            "size": 1538020,
+            "crc32": "30FE77BA"
+          }
+        ],
+        "whe": [
+          {
+            "path": "UltimateApocalypse_18955a_hotfix2/data/art/ebps/races/tyranids/troops/lictor_alpha.whe",
+            "size": 6417,
+            "crc32": "D8AB3959"
+          }
+        ]
+      },
+      "standalone_art": {
+        "whm": [],
+        "whe": []
+      },
+      "standalone_gameplay": null,
+      "ua_gameplay": {
+        "path": "UltimateApocalypse_18955a_hotfix2/data/attrib/ebps/races/tyranids/troops/tyranids_lictor_alpha.rgd",
+        "size": 237470,
+        "crc32": "C0667CB4"
+      },
+      "protected": null
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_neuranthrope.lua",
+      "animator": "races/tyranids/troops/zoanthrope",
+      "ua_priority_order": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/zoanthrope.whm",
+            "size": 1205416,
+            "crc32": "06A92B4A"
+          }
+        ],
+        "whe": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/zoanthrope.whe",
+            "size": 7106,
+            "crc32": "707463CA"
+          }
+        ]
+      },
+      "standalone_art": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/zoanthrope.whm",
+            "size": 1205416,
+            "crc32": "06A92B4A"
+          }
+        ],
+        "whe": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/zoanthrope.whe",
+            "size": 7106,
+            "crc32": "707463CA"
+          }
+        ]
+      },
+      "standalone_gameplay": null,
+      "ua_gameplay": {
+        "path": "UltimateApocalypse_18955a_hotfix2/data/attrib/ebps/races/tyranids/troops/tyranids_neuranthrope.rgd",
+        "size": 216314,
+        "crc32": "DA813280"
+      },
+      "protected": null
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_ravener.lua",
+      "animator": "races/tyranids/troops/ravener",
+      "ua_priority_order": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/ravener.whm",
+            "size": 1455326,
+            "crc32": "A94EF7B1"
+          }
+        ],
+        "whe": [
+          {
+            "path": "UltimateApocalypse_18955a_hotfix2/data/art/ebps/races/tyranids/troops/ravener.whe",
+            "size": 16535,
+            "crc32": "716E6046"
+          },
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/ravener.whe",
+            "size": 23356,
+            "crc32": "67F96D9E"
+          }
+        ]
+      },
+      "standalone_art": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/ravener.whm",
+            "size": 1455326,
+            "crc32": "A94EF7B1"
+          }
+        ],
+        "whe": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/ravener.whe",
+            "size": 23356,
+            "crc32": "67F96D9E"
+          }
+        ]
+      },
+      "standalone_gameplay": {
+        "path": "Tyranids/Data/attrib/ebps/races/tyranids/troops/tyranids_ravener.rgd",
+        "size": 189982,
+        "crc32": "0D5700BA"
+      },
+      "ua_gameplay": {
+        "path": "UltimateApocalypse_18955a_hotfix2/data/attrib/ebps/races/tyranids/troops/tyranids_ravener.rgd",
+        "size": 190170,
+        "crc32": "E6292698"
+      },
+      "protected": null
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_ripperswarm.lua",
+      "animator": "races/tyranids/troops/ripper",
+      "ua_priority_order": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/ripper.whm",
+            "size": 1591322,
+            "crc32": "71377A60"
+          }
+        ],
+        "whe": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/ripper.whe",
+            "size": 8963,
+            "crc32": "AD1B92E6"
+          }
+        ]
+      },
+      "standalone_art": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/ripper.whm",
+            "size": 1591322,
+            "crc32": "71377A60"
+          }
+        ],
+        "whe": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/ripper.whe",
+            "size": 8963,
+            "crc32": "AD1B92E6"
+          }
+        ]
+      },
+      "standalone_gameplay": {
+        "path": "Tyranids/Data/attrib/ebps/races/tyranids/troops/tyranids_ripperswarm.rgd",
+        "size": 215770,
+        "crc32": "5180CCD7"
+      },
+      "ua_gameplay": {
+        "path": "UltimateApocalypse_18955a_hotfix2/data/attrib/ebps/races/tyranids/troops/tyranids_ripperswarm.rgd",
+        "size": 238210,
+        "crc32": "364CC71E"
+      },
+      "protected": [
+        "individual bodies and separation",
+        "mandible contact",
+        "burrow and build contact"
+      ]
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_spinegaunt.lua",
+      "animator": "races/tyranids/troops/spinegaunt",
+      "ua_priority_order": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/spinegaunt.whm",
+            "size": 1718900,
+            "crc32": "F9C99433"
+          }
+        ],
+        "whe": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/spinegaunt.whe",
+            "size": 15252,
+            "crc32": "FBD0AD11"
+          }
+        ]
+      },
+      "standalone_art": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/spinegaunt.whm",
+            "size": 1718900,
+            "crc32": "F9C99433"
+          }
+        ],
+        "whe": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/spinegaunt.whe",
+            "size": 15252,
+            "crc32": "FBD0AD11"
+          }
+        ]
+      },
+      "standalone_gameplay": {
+        "path": "Tyranids/Data/attrib/ebps/races/tyranids/troops/tyranids_spinegaunt.rgd",
+        "size": 188674,
+        "crc32": "B2DAE10E"
+      },
+      "ua_gameplay": {
+        "path": "UltimateApocalypse_18955a_hotfix2/data/attrib/ebps/races/tyranids/troops/tyranids_spinegaunt.rgd",
+        "size": 188878,
+        "crc32": "FDAD10F1"
+      },
+      "protected": [
+        "paired Spinefist exit points",
+        "forelimb span",
+        "gait and tail contact"
+      ]
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_spore_cluster.lua",
+      "animator": "Races/tyranids/troops/sporemines",
+      "ua_priority_order": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/sporemines.whm",
+            "size": 223168,
+            "crc32": "3D6A99BA"
+          }
+        ],
+        "whe": [
+          {
+            "path": "UltimateApocalypse_18955a_hotfix2/data/art/ebps/races/tyranids/troops/sporemines.whe",
+            "size": 2041,
+            "crc32": "C6C2F318"
+          },
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/sporemines.whe",
+            "size": 3213,
+            "crc32": "6C27C068"
+          }
+        ]
+      },
+      "standalone_art": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/sporemines.whm",
+            "size": 223168,
+            "crc32": "3D6A99BA"
+          }
+        ],
+        "whe": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/sporemines.whe",
+            "size": 3213,
+            "crc32": "6C27C068"
+          }
+        ]
+      },
+      "standalone_gameplay": {
+        "path": "Tyranids/Data/attrib/ebps/races/tyranids/troops/tyranids_spore_cluster.rgd",
+        "size": 251382,
+        "crc32": "1E75FC01"
+      },
+      "ua_gameplay": {
+        "path": "UltimateApocalypse_18955a_hotfix2/data/attrib/ebps/races/tyranids/troops/tyranids_spore_cluster.rgd",
+        "size": 340698,
+        "crc32": "E31198FA"
+      },
+      "protected": null
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_spore_cluster_spam.lua",
+      "animator": "Races/tyranids/troops/sporemines",
+      "ua_priority_order": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/sporemines.whm",
+            "size": 223168,
+            "crc32": "3D6A99BA"
+          }
+        ],
+        "whe": [
+          {
+            "path": "UltimateApocalypse_18955a_hotfix2/data/art/ebps/races/tyranids/troops/sporemines.whe",
+            "size": 2041,
+            "crc32": "C6C2F318"
+          },
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/sporemines.whe",
+            "size": 3213,
+            "crc32": "6C27C068"
+          }
+        ]
+      },
+      "standalone_art": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/sporemines.whm",
+            "size": 223168,
+            "crc32": "3D6A99BA"
+          }
+        ],
+        "whe": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/sporemines.whe",
+            "size": 3213,
+            "crc32": "6C27C068"
+          }
+        ]
+      },
+      "standalone_gameplay": null,
+      "ua_gameplay": {
+        "path": "UltimateApocalypse_18955a_hotfix2/data/attrib/ebps/races/tyranids/troops/tyranids_spore_cluster_spam.rgd",
+        "size": 340698,
+        "crc32": "0312E955"
+      },
+      "protected": null
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_swarmlord.lua",
+      "animator": "races/tyranids/troops/swarmlord",
+      "ua_priority_order": {
+        "whm": [
+          {
+            "path": "UltimateApocalypse_18955a_hotfix2/data/art/ebps/races/tyranids/troops/swarmlord.whm",
+            "size": 877945,
+            "crc32": "B5CCE5CF"
+          }
+        ],
+        "whe": [
+          {
+            "path": "UltimateApocalypse_18955a_hotfix2/data/art/ebps/races/tyranids/troops/swarmlord.whe",
+            "size": 4529,
+            "crc32": "5D4E9245"
+          }
+        ]
+      },
+      "standalone_art": {
+        "whm": [],
+        "whe": []
+      },
+      "standalone_gameplay": null,
+      "ua_gameplay": {
+        "path": "UltimateApocalypse_18955a_hotfix2/data/attrib/ebps/races/tyranids/troops/tyranids_swarmlord.rgd",
+        "size": 373698,
+        "crc32": "67EABEA9"
+      },
+      "protected": null
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_termagant.lua",
+      "animator": "races/tyranids/troops/termagaunt",
+      "ua_priority_order": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/termagaunt.whm",
+            "size": 1388901,
+            "crc32": "F395ED65"
+          }
+        ],
+        "whe": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/termagaunt.whe",
+            "size": 15715,
+            "crc32": "51F460FE"
+          }
+        ]
+      },
+      "standalone_art": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/termagaunt.whm",
+            "size": 1388901,
+            "crc32": "F395ED65"
+          }
+        ],
+        "whe": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/termagaunt.whe",
+            "size": 15715,
+            "crc32": "51F460FE"
+          }
+        ]
+      },
+      "standalone_gameplay": {
+        "path": "Tyranids/Data/attrib/ebps/races/tyranids/troops/tyranids_termagant.rgd",
+        "size": 188830,
+        "crc32": "C5E0C9A9"
+      },
+      "ua_gameplay": {
+        "path": "UltimateApocalypse_18955a_hotfix2/data/attrib/ebps/races/tyranids/troops/tyranids_termagant.rgd",
+        "size": 188934,
+        "crc32": "44AF49EC"
+      },
+      "protected": [
+        "gun skin and .Muzzle transform",
+        "forelimb grip at attack and walk",
+        "ribbed carapace and tail silhouette",
+        "distinct Devourer replacement required"
+      ]
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_trygon.lua",
+      "animator": "races/tyranids/troops/trygon",
+      "ua_priority_order": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/trygon.whm",
+            "size": 1211681,
+            "crc32": "F96BB93D"
+          }
+        ],
+        "whe": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/trygon.whe",
+            "size": 18262,
+            "crc32": "DFCCED88"
+          }
+        ]
+      },
+      "standalone_art": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/trygon.whm",
+            "size": 1211681,
+            "crc32": "F96BB93D"
+          }
+        ],
+        "whe": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/trygon.whe",
+            "size": 18262,
+            "crc32": "DFCCED88"
+          }
+        ]
+      },
+      "standalone_gameplay": {
+        "path": "Tyranids/Data/attrib/ebps/races/tyranids/troops/tyranids_trygon.rgd",
+        "size": 266554,
+        "crc32": "7B9A769E"
+      },
+      "ua_gameplay": {
+        "path": "UltimateApocalypse_18955a_hotfix2/data/attrib/ebps/races/tyranids/troops/tyranids_trygon.rgd",
+        "size": 266918,
+        "crc32": "B0CCC94B"
+      },
+      "protected": null
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_tyrant_guard.lua",
+      "animator": "races\\tyranids\\troops\\tyrant_guard",
+      "ua_priority_order": {
+        "whm": [
+          {
+            "path": "UltimateApocalypse_18955a_hotfix2/data/art/ebps/races/tyranids/troops/tyrant_guard.whm",
+            "size": 892725,
+            "crc32": "B201BC17"
+          },
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/tyrant_guard.whm",
+            "size": 892725,
+            "crc32": "B201BC17"
+          }
+        ],
+        "whe": [
+          {
+            "path": "UltimateApocalypse_18955a_hotfix2/data/art/ebps/races/tyranids/troops/tyrant_guard.whe",
+            "size": 4953,
+            "crc32": "8F689A45"
+          },
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/tyrant_guard.whe",
+            "size": 4953,
+            "crc32": "8F689A45"
+          }
+        ]
+      },
+      "standalone_art": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/tyrant_guard.whm",
+            "size": 892725,
+            "crc32": "B201BC17"
+          }
+        ],
+        "whe": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/tyrant_guard.whe",
+            "size": 4953,
+            "crc32": "8F689A45"
+          }
+        ]
+      },
+      "standalone_gameplay": null,
+      "ua_gameplay": {
+        "path": "UltimateApocalypse_18955a_hotfix2/data/attrib/ebps/races/tyranids/troops/tyranids_tyrant_guard.rgd",
+        "size": 235234,
+        "crc32": "EB6AB5E6"
+      },
+      "protected": null
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_warrior.lua",
+      "animator": "races/tyranids/troops/warrior",
+      "ua_priority_order": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/warrior.whm",
+            "size": 10087231,
+            "crc32": "054A5635"
+          }
+        ],
+        "whe": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/warrior.whe",
+            "size": 39726,
+            "crc32": "2A0EA2CD"
+          }
+        ]
+      },
+      "standalone_art": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/warrior.whm",
+            "size": 10087231,
+            "crc32": "054A5635"
+          }
+        ],
+        "whe": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/warrior.whe",
+            "size": 39726,
+            "crc32": "2A0EA2CD"
+          }
+        ]
+      },
+      "standalone_gameplay": {
+        "path": "Tyranids/Data/attrib/ebps/races/tyranids/troops/tyranids_warrior.rgd",
+        "size": 189286,
+        "crc32": "241D5FC4"
+      },
+      "ua_gameplay": {
+        "path": "UltimateApocalypse_18955a_hotfix2/data/attrib/ebps/races/tyranids/troops/tyranids_warrior.rgd",
+        "size": 238210,
+        "crc32": "D2FD7E3B"
+      },
+      "protected": null
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_warrior_hvy.lua",
+      "animator": "races/tyranids/troops/warriorlead",
+      "ua_priority_order": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/warriorlead.whm",
+            "size": 2292960,
+            "crc32": "809A676D"
+          }
+        ],
+        "whe": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/warriorlead.whe",
+            "size": 31891,
+            "crc32": "D29C67A6"
+          }
+        ]
+      },
+      "standalone_art": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/warriorlead.whm",
+            "size": 2292960,
+            "crc32": "809A676D"
+          }
+        ],
+        "whe": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/warriorlead.whe",
+            "size": 31891,
+            "crc32": "D29C67A6"
+          }
+        ]
+      },
+      "standalone_gameplay": {
+        "path": "Tyranids/Data/attrib/ebps/races/tyranids/troops/tyranids_warrior_hvy.rgd",
+        "size": 238310,
+        "crc32": "D0FE6796"
+      },
+      "ua_gameplay": {
+        "path": "UltimateApocalypse_18955a_hotfix2/data/attrib/ebps/races/tyranids/troops/tyranids_warrior_hvy.rgd",
+        "size": 238154,
+        "crc32": "BCA698E4"
+      },
+      "protected": null
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_warrior_hvy_bs.lua",
+      "animator": "races/tyranids/troops/warriorlead",
+      "ua_priority_order": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/warriorlead.whm",
+            "size": 2292960,
+            "crc32": "809A676D"
+          }
+        ],
+        "whe": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/warriorlead.whe",
+            "size": 31891,
+            "crc32": "D29C67A6"
+          }
+        ]
+      },
+      "standalone_art": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/warriorlead.whm",
+            "size": 2292960,
+            "crc32": "809A676D"
+          }
+        ],
+        "whe": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/warriorlead.whe",
+            "size": 31891,
+            "crc32": "D29C67A6"
+          }
+        ]
+      },
+      "standalone_gameplay": {
+        "path": "Tyranids/Data/attrib/ebps/races/tyranids/troops/tyranids_warrior_hvy_bs.rgd",
+        "size": 238290,
+        "crc32": "7FB04F40"
+      },
+      "ua_gameplay": {
+        "path": "UltimateApocalypse_18955a_hotfix2/data/attrib/ebps/races/tyranids/troops/tyranids_warrior_hvy_bs.rgd",
+        "size": 238142,
+        "crc32": "669E55F1"
+      },
+      "protected": null
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_woth.lua",
+      "animator": "races/tyranids/structures/drop_building",
+      "ua_priority_order": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/Structures/drop_building.whm",
+            "size": 31099,
+            "crc32": "7CFC27F0"
+          }
+        ],
+        "whe": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/Structures/drop_building.whe",
+            "size": 422,
+            "crc32": "EF136822"
+          }
+        ]
+      },
+      "standalone_art": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/Structures/drop_building.whm",
+            "size": 31099,
+            "crc32": "7CFC27F0"
+          }
+        ],
+        "whe": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/Structures/drop_building.whe",
+            "size": 422,
+            "crc32": "EF136822"
+          }
+        ]
+      },
+      "standalone_gameplay": {
+        "path": "Tyranids/Data/attrib/ebps/races/tyranids/troops/tyranids_woth.rgd",
+        "size": 5628,
+        "crc32": "35168212"
+      },
+      "ua_gameplay": {
+        "path": "UltimateApocalypse_18955a_hotfix2/data/attrib/ebps/races/tyranids/troops/tyranids_woth.rgd",
+        "size": 227708,
+        "crc32": "02CA550D"
+      },
+      "protected": null
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_zoanthropes.lua",
+      "animator": "races/tyranids/troops/zoanthrope",
+      "ua_priority_order": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/zoanthrope.whm",
+            "size": 1205416,
+            "crc32": "06A92B4A"
+          }
+        ],
+        "whe": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/zoanthrope.whe",
+            "size": 7106,
+            "crc32": "707463CA"
+          }
+        ]
+      },
+      "standalone_art": {
+        "whm": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/zoanthrope.whm",
+            "size": 1205416,
+            "crc32": "06A92B4A"
+          }
+        ],
+        "whe": [
+          {
+            "path": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/zoanthrope.whe",
+            "size": 7106,
+            "crc32": "707463CA"
+          }
+        ]
+      },
+      "standalone_gameplay": {
+        "path": "Tyranids/Data/attrib/ebps/races/tyranids/troops/tyranids_zoanthropes.rgd",
+        "size": 189210,
+        "crc32": "D7407ECB"
+      },
+      "ua_gameplay": {
+        "path": "UltimateApocalypse_18955a_hotfix2/data/attrib/ebps/races/tyranids/troops/tyranids_zoanthropes.rgd",
+        "size": 216270,
+        "crc32": "18F0BABA"
+      },
+      "protected": null
+    }
+  ]
+}

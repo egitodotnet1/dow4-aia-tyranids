@@ -1,0 +1,2699 @@
+{
+  "version": "0.1.0-council.6",
+  "totals": {
+    "Tyranids": {
+      "sourceSquads": 28,
+      "sourceBuildings": 18,
+      "models": 16,
+      "definitions": 14,
+      "recruits": 4,
+      "buildings": 7,
+      "stagedBuildings": 2,
+      "takes": 505,
+      "poses": 190179,
+      "portraits": 16
+    }
+  },
+  "records": [
+    {
+      "ref": "Biovore",
+      "faction": "Tyranids",
+      "kind": "squad",
+      "name": "Biovores",
+      "alias": false,
+      "price": {
+        "requisition": 400.0,
+        "power": 100.0
+      },
+      "time": 40.0,
+      "hp": 1400.0,
+      "armour": "type_armour/tp_monster_med.lua",
+      "stage": "model",
+      "id": "sbps/races/tyranids/tyranids_squad_biovores.lua",
+      "entity": "ebps/races/tyranids/troops/tyranids_biovores.lua",
+      "source": "sbps/races/tyranids/tyranids_squad_biovores.rgd",
+      "sha": "383f6c3ae03fa7847397df931190d8617d53de337a06cb081e48710fcc2a4e9f",
+      "entitySha": "70b0a030aa5a5307cefbfadd29d13163a201d91e858dfcc29327b3e3ac3d01b7",
+      "requirements": [
+        {
+          "slot": "required_10",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        },
+        {
+          "slot": "required_3",
+          "kind": "requirements/global_required_addon.lua",
+          "global_addon_name": "addons/tyranids_hq_addon_2.lua",
+          "is_display_requirement": false
+        }
+      ],
+      "evidence": "pack/sources.json",
+      "start": 2,
+      "limit": 3,
+      "squad": 0.0,
+      "support": 3.0,
+      "speed": 16.0,
+      "producers": [
+        {
+          "label": "Brood Hive",
+          "ref": "warrior_hive",
+          "slot": "squad_04"
+        }
+      ],
+      "group": "Support",
+      "positions": 1828,
+      "triangles": 2395,
+      "samples": 27251,
+      "clips": 33,
+      "note": "The rear ankles set the rest position. Toxin and bio-acid target the ground. Frag targets aircraft.",
+      "modelHash": "5b124602252aadd5f77190ce524563ed83a95284ac620f1c45b7377c2bea3246",
+      "image": "docs/units/Biovore.png",
+      "imageHash": "1e78572fda7d5aca2ebda8e4c27fac09d5f270e2ca4974bfba890bc63a77c6f0",
+      "open": "docs/units/Biovore.png"
+    },
+    {
+      "ref": "tyranids_squad_broodlord",
+      "faction": "Tyranids",
+      "kind": "squad",
+      "name": "Broodlord",
+      "alias": false,
+      "price": {
+        "requisition": 660.0,
+        "power": 0.0
+      },
+      "time": 72.0,
+      "hp": 2550.0,
+      "armour": "type_armour/tp_infantry_heavy_high.lua",
+      "stage": "source",
+      "id": "sbps/races/tyranids/tyranids_squad_broodlord.lua",
+      "entity": "ebps/races/tyranids/troops/tyranids_broodlord.lua",
+      "source": "sbps/races/tyranids/tyranids_squad_broodlord.rgd",
+      "sha": "7d557209a161b4cec97fa7c07346aa6ac4e292074528bbf18c9935dc28a9fa7e",
+      "entitySha": "77c9f301a3c26801e66342af40b49e8fa53cfa8562eb8c6c6323ac523365a06c",
+      "requirements": [
+        {
+          "slot": "required_10",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        },
+        {
+          "slot": "required_2",
+          "kind": "requirements/required_research.lua",
+          "research_must_not_be_complete": false,
+          "hide_the_button_when_failed": false,
+          "research_name": "research/tyranids_assimilation_research.lua",
+          "is_display_requirement": false
+        },
+        {
+          "slot": "required_3",
+          "kind": "requirements/global_required_addon.lua",
+          "global_addon_name": "addons/tyranids_hq_addon_2.lua",
+          "is_display_requirement": false
+        }
+      ],
+      "evidence": "pack/sources.json",
+      "start": 3,
+      "limit": 8,
+      "squad": 6.0,
+      "support": 0.0,
+      "speed": 22.5,
+      "producers": [
+        {
+          "label": "Brood Hive",
+          "ref": "warrior_hive",
+          "slot": "squad_07"
+        }
+      ]
+    },
+    {
+      "ref": "BroodlordCommander",
+      "faction": "Tyranids",
+      "kind": "squad",
+      "name": "Vectori Broodlord",
+      "alias": false,
+      "price": {
+        "requisition": 300.0,
+        "power": 0.0
+      },
+      "time": 62.0,
+      "hp": 2150.0,
+      "armour": "type_armour/tp_commander.lua",
+      "stage": "definition",
+      "id": "sbps/races/tyranids/tyranids_squad_broodlord_commander.lua",
+      "entity": "ebps/races/tyranids/troops/tyranids_broodlord_commander.lua",
+      "source": "sbps/races/tyranids/tyranids_squad_broodlord_commander.rgd",
+      "sha": "e877727c1ae985f170dc85b4ff7d68dc9b631c028a3da821c43840d9cea0174e",
+      "entitySha": "384e1220966680fa12e479c4bf32dec34d72151561067a8e1bfbf11ba44e114d",
+      "requirements": [
+        {
+          "slot": "required_1",
+          "kind": "requirements/required_squad_cap.lua",
+          "max_squad_cap": 1.0,
+          "is_display_requirement": false
+        },
+        {
+          "slot": "required_10",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        }
+      ],
+      "evidence": "pack/mapping.json",
+      "start": 1,
+      "limit": 1,
+      "squad": 0.0,
+      "support": 0.0,
+      "speed": 16.0,
+      "producers": [
+        {
+          "label": "Hive Spire",
+          "ref": "hq",
+          "slot": "squad_03"
+        }
+      ],
+      "group": "Promotion",
+      "positions": 3680,
+      "triangles": 4881,
+      "samples": 1636,
+      "clips": 24,
+      "note": "One living or pending squad per player. Stock population rules cannot express its zero charge.",
+      "modelHash": "3aed733e27aceb2eecd05ff922c96dcc5da67af52205b88eeaab0fd9d7714d42",
+      "image": "docs/units/BroodlordCommander.png",
+      "imageHash": "071fea5a0e47e6b39ed41de4e6e0f509c304c3e91ebc1f4589c113801e8cb5e0",
+      "host": "unit_tyr_vectori_broodlord",
+      "menus": [],
+      "template": "unit_adm_sicarian_blades_default",
+      "declaredCap": null,
+      "multiplier": 10.75,
+      "avatars": 2,
+      "card": "docs/cards/BroodlordCommander.png",
+      "cardHash": "53d39d1ca35ab214f3a2c3968f4f90d411b3bff9953abb7e89783df41a84c4d6",
+      "donorCap": 5,
+      "entityRules": [],
+      "changedCap": false,
+      "open": "docs/units/BroodlordCommander.png"
+    },
+    {
+      "ref": "Carnifex",
+      "faction": "Tyranids",
+      "kind": "squad",
+      "name": "Carnifex",
+      "alias": false,
+      "price": {
+        "requisition": 700.0,
+        "power": 150.0
+      },
+      "time": 45.0,
+      "hp": 9000.0,
+      "armour": "type_armour/tp_monster_med.lua",
+      "stage": "definition",
+      "id": "sbps/races/tyranids/tyranids_squad_carnifex.lua",
+      "entity": "ebps/races/tyranids/troops/tyranids_carnifex.lua",
+      "source": "sbps/races/tyranids/tyranids_squad_carnifex.rgd",
+      "sha": "71aa2a3321f29ee3bd9f2f7c71d1b279bc41632ddb7737ebf517ffe42550eb04",
+      "entitySha": "8be66ffa4d39335f9ac0d7a7819632fbed92327d1a4e304b8a80020ea3fcae40",
+      "requirements": [
+        {
+          "slot": "required_1",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_carnifex_hive.lua",
+          "is_display_requirement": false
+        },
+        {
+          "slot": "required_10",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        },
+        {
+          "slot": "required_2",
+          "kind": "requirements/required_research.lua",
+          "research_must_not_be_complete": false,
+          "hide_the_button_when_failed": false,
+          "research_name": "research/tyranids_arrival3_research.lua",
+          "is_display_requirement": false
+        }
+      ],
+      "evidence": "pack/mapping.json",
+      "start": 1,
+      "limit": 1,
+      "squad": 0.0,
+      "support": 4.0,
+      "speed": 16.0,
+      "producers": [
+        {
+          "label": "Carnifex Chamber",
+          "ref": "carnifex_hive",
+          "slot": "squad_03"
+        }
+      ],
+      "group": "Heavy",
+      "positions": 3689,
+      "triangles": 6002,
+      "samples": 2332,
+      "clips": 16,
+      "note": "Select different build routes to compare arrival times.",
+      "modelHash": "91bd0ee8803f088e9f06b50b4f137476ec050766b0a61f3e0e9ade3148846e90",
+      "image": "docs/units/Carnifex.png",
+      "imageHash": "d15cd2490cb2e804a859b1976c844113f855491ddba42c30bcaaf8fe3e740b17",
+      "host": "unit_tyr_carnifex",
+      "template": "unit_adm_sicarian_blades_default",
+      "menus": [],
+      "declaredCap": null,
+      "multiplier": 45.0,
+      "avatars": 2,
+      "card": "docs/cards/Carnifex.png",
+      "cardHash": "60de0ee6cc6ee22dc7685e5277ce35d2cb3f2c5bc85e454df3cd14ea3c4fd202",
+      "donorCap": 5,
+      "entityRules": [],
+      "changedCap": false,
+      "open": "docs/units/Carnifex.png"
+    },
+    {
+      "ref": "tyranids_squad_carnifex_khazi",
+      "faction": "Tyranids",
+      "kind": "squad",
+      "name": "Hellfex (Carnifex)",
+      "alias": false,
+      "price": {
+        "requisition": 325.0,
+        "power": 0.0
+      },
+      "time": 25.0,
+      "hp": 4500.0,
+      "armour": "type_armour/tp_monster_med.lua",
+      "stage": "source",
+      "id": "sbps/races/tyranids/tyranids_squad_carnifex_khazi.lua",
+      "entity": "ebps/races/tyranids/troops/tyranids_carnifex_khazi.lua",
+      "source": "sbps/races/tyranids/tyranids_squad_carnifex_khazi.rgd",
+      "sha": "241218bdf1226175fff9cce584d5ba1fbc4b167c209201aadfe20bb4798dda0e",
+      "entitySha": "7ef89222dd4405cd12ad25176d27e3babd80f2c3739d8b155548b495c84a2b78",
+      "requirements": [
+        {
+          "slot": "required_10",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        },
+        {
+          "slot": "required_2",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_carnifex_hive.lua",
+          "is_display_requirement": false
+        }
+      ],
+      "evidence": "pack/sources.json",
+      "start": 1,
+      "limit": 1,
+      "squad": 0.0,
+      "support": 2.0,
+      "speed": 16.0,
+      "producers": [
+        {
+          "label": "Carnifex Chamber",
+          "ref": "carnifex_hive",
+          "slot": "squad_01"
+        }
+      ]
+    },
+    {
+      "ref": "tyranids_squad_carnifex_skiller",
+      "faction": "Tyranids",
+      "kind": "squad",
+      "name": "Screamer Killer (Carnifex)",
+      "alias": false,
+      "price": {
+        "requisition": 325.0,
+        "power": 0.0
+      },
+      "time": 25.0,
+      "hp": 5000.0,
+      "armour": "type_armour/tp_monster_med.lua",
+      "stage": "source",
+      "id": "sbps/races/tyranids/tyranids_squad_carnifex_skiller.lua",
+      "entity": "ebps/races/tyranids/troops/tyranids_carnifex_skiller.lua",
+      "source": "sbps/races/tyranids/tyranids_squad_carnifex_skiller.rgd",
+      "sha": "32bdb7e3dcd66074812ae7125a7e03ccaabb28bc48c95bf9268f882fe8c4879e",
+      "entitySha": "26dd7428f779dd6070440a1d8234756baf4d425572fbd3ceee3ae6938cd9d391",
+      "requirements": [
+        {
+          "slot": "required_10",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        },
+        {
+          "slot": "required_2",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_carnifex_hive.lua",
+          "is_display_requirement": false
+        }
+      ],
+      "evidence": "pack/sources.json",
+      "start": 1,
+      "limit": 1,
+      "squad": 0.0,
+      "support": 2.0,
+      "speed": 16.0,
+      "producers": [
+        {
+          "label": "Carnifex Chamber",
+          "ref": "carnifex_hive",
+          "slot": "squad_02"
+        }
+      ]
+    },
+    {
+      "ref": "tyranids_squad_carnifex_tervigon",
+      "faction": "Tyranids",
+      "kind": "squad",
+      "name": "Tervigon (Carnifex)",
+      "alias": false,
+      "price": {
+        "requisition": 1100.0,
+        "power": 0.0
+      },
+      "time": 60.0,
+      "hp": 18000.0,
+      "armour": "type_armour/tp_monster_high.lua",
+      "stage": "source",
+      "id": "sbps/races/tyranids/tyranids_squad_carnifex_tervigon.lua",
+      "entity": "ebps/races/tyranids/troops/tyranids_carnifex_tervigon.lua",
+      "source": "sbps/races/tyranids/tyranids_squad_carnifex_tervigon.rgd",
+      "sha": "def090d993ceb08dd76c419000042606f39c3950d28787a647281593e8bd7b12",
+      "entitySha": "2a96b1511ba3483a6a1282f211a1c855ebec73305c058134206ba9614370337a",
+      "requirements": [
+        {
+          "slot": "required_2",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_relic_hive.lua",
+          "is_display_requirement": true
+        },
+        {
+          "slot": "required_3",
+          "kind": "requirements/required_research.lua",
+          "research_must_not_be_complete": false,
+          "hide_the_button_when_failed": false,
+          "research_name": "research/tyranids_arrival3_research.lua",
+          "is_display_requirement": false
+        }
+      ],
+      "evidence": "pack/sources.json",
+      "start": 1,
+      "limit": 1,
+      "squad": 0.0,
+      "support": 0.0,
+      "speed": 22.0,
+      "producers": [
+        {
+          "label": "Tunnel Warrens",
+          "ref": "tyranids_relic_hive",
+          "slot": "squad_03"
+        }
+      ]
+    },
+    {
+      "ref": "tyranids_squad_carnifex_uber",
+      "faction": "Tyranids",
+      "kind": "squad",
+      "name": "Uberfex (Carnifex)",
+      "alias": false,
+      "price": {
+        "requisition": 1250.0,
+        "power": 0.0
+      },
+      "time": 60.0,
+      "hp": 16500.0,
+      "armour": "type_armour/tp_monster_high.lua",
+      "stage": "source",
+      "id": "sbps/races/tyranids/tyranids_squad_carnifex_uber.lua",
+      "entity": "ebps/races/tyranids/troops/tyranids_carnifex_uber.lua",
+      "source": "sbps/races/tyranids/tyranids_squad_carnifex_uber.rgd",
+      "sha": "a8544938d058ae147ec464d4432924206c506f09e0087d746f72306a2d9c649b",
+      "entitySha": "05c6930d78f4bcaa6b289bf87725c634e589a95f6689a3221d5ca7c1e21bbe25",
+      "requirements": [
+        {
+          "slot": "required_2",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_relic_hive.lua",
+          "is_display_requirement": true
+        },
+        {
+          "slot": "required_3",
+          "kind": "requirements/required_research.lua",
+          "research_must_not_be_complete": false,
+          "hide_the_button_when_failed": false,
+          "research_name": "research/tyranids_arrival3_research.lua",
+          "is_display_requirement": false
+        }
+      ],
+      "evidence": "pack/sources.json",
+      "start": 1,
+      "limit": 1,
+      "squad": 0.0,
+      "support": 0.0,
+      "speed": 22.0,
+      "producers": [
+        {
+          "label": "Tunnel Warrens",
+          "ref": "tyranids_relic_hive",
+          "slot": "squad_02"
+        }
+      ]
+    },
+    {
+      "ref": "Gargoyle",
+      "faction": "Tyranids",
+      "kind": "squad",
+      "name": "Gargoyles",
+      "alias": false,
+      "price": {
+        "requisition": 225.0,
+        "power": 0.0
+      },
+      "time": 20.0,
+      "hp": 407.0,
+      "armour": "type_armour/tp_infantry_med.lua",
+      "stage": "model",
+      "id": "sbps/races/tyranids/tyranids_squad_gargoyle.lua",
+      "entity": "ebps/races/tyranids/troops/tyranids_gargoyle.lua",
+      "source": "sbps/races/tyranids/tyranids_squad_gargoyle.rgd",
+      "sha": "b0642b742e415e04dbf7b9b1284f9ad5bf860b98c32e5f0fb46960b6b40f4980",
+      "entitySha": "872b9ad297704d9de4f61eb220a5981a7dc585361077382e71e9670801c2ee85",
+      "requirements": [
+        {
+          "slot": "required_1",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_gaunt_hive.lua",
+          "is_display_requirement": false
+        },
+        {
+          "slot": "required_10",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        },
+        {
+          "slot": "required_2",
+          "kind": "requirements/global_required_addon.lua",
+          "global_addon_name": "addons/tyranids_hq_addon_1.lua",
+          "is_display_requirement": false
+        }
+      ],
+      "evidence": "pack/sources.json",
+      "start": 5,
+      "limit": 12,
+      "squad": 2.0,
+      "support": 0.0,
+      "speed": 34.0,
+      "producers": [
+        {
+          "label": "Gaunt Hive",
+          "ref": "gaunt_hive",
+          "slot": "squad_05"
+        }
+      ],
+      "group": "Support",
+      "positions": 1756,
+      "triangles": 1314,
+      "samples": 10526,
+      "clips": 12,
+      "note": "The wing surfaces are visible from both sides. The gun and mouth have separate firing paths. Normal flight emits neither.",
+      "modelHash": "c6acc9c5b68bc315c2f4dad7000460ae733cdc332987be0b8249e0d6ef24e04c",
+      "image": "docs/units/Gargoyle.png",
+      "imageHash": "f6c1ddfc00aae9be67b3e1b69bb77413afd57ca93b52355d1e7dc0a6570edf4f",
+      "open": "docs/units/Gargoyle.png"
+    },
+    {
+      "ref": "Genestealer",
+      "faction": "Tyranids",
+      "kind": "squad",
+      "name": "Genestealers",
+      "alias": false,
+      "price": {
+        "requisition": 300.0,
+        "power": 80.0
+      },
+      "time": 44.0,
+      "hp": 1200.0,
+      "armour": "type_armour/tp_infantry_heavy_med.lua",
+      "stage": "definition",
+      "id": "sbps/races/tyranids/tyranids_squad_genestealer.lua",
+      "entity": "ebps/races/tyranids/troops/tyranids_genestealer.lua",
+      "source": "sbps/races/tyranids/tyranids_squad_genestealer.rgd",
+      "sha": "fc110cb5f5f9c80d5f07e209a124050154e53d0fbdf79a5655194ef9a4ba691e",
+      "entitySha": "a1968ca724c3db6587d3a538996613e8eecb2356dc814923ba1eb04636bb492e",
+      "requirements": [
+        {
+          "slot": "required_10",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        },
+        {
+          "slot": "required_3",
+          "kind": "requirements/global_required_addon.lua",
+          "global_addon_name": "addons/tyranids_hq_addon_2.lua",
+          "is_display_requirement": false
+        }
+      ],
+      "evidence": "pack/mapping.json",
+      "start": 4,
+      "limit": 6,
+      "squad": 3.0,
+      "support": 0.0,
+      "speed": 22.5,
+      "producers": [
+        {
+          "label": "Brood Hive",
+          "ref": "warrior_hive",
+          "slot": "squad_05"
+        }
+      ],
+      "group": "Elites",
+      "positions": 3001,
+      "triangles": 3112,
+      "samples": 16548,
+      "clips": 28,
+      "note": "The squad review retains the original claw geometry.",
+      "modelHash": "38c9df5cd26f653feaa3884ac4ba85bfecc20c378a81b6eaa6b6b2a56f0103b5",
+      "image": "docs/units/Genestealer.png",
+      "imageHash": "283269c21b2960a88f2dd91e14f2570acf9fdcd468596d8738dbf65e537e80b1",
+      "host": "unit_tyr_genestealers",
+      "template": "unit_adm_sicarian_blades_default",
+      "menus": [],
+      "declaredCap": 3,
+      "multiplier": 6.0,
+      "avatars": 2,
+      "card": "docs/cards/Genestealer.png",
+      "cardHash": "3865a71aa6fd1113d08802e72aa36a56a3d93c0b6cb7008fc15f499e38905463",
+      "donorCap": 5,
+      "entityRules": [],
+      "changedCap": false,
+      "open": "docs/units/Genestealer.png"
+    },
+    {
+      "ref": "tyranids_squad_hierophant",
+      "faction": "Tyranids",
+      "kind": "squad",
+      "name": "Hierophant Bio Titan",
+      "alias": false,
+      "price": {
+        "requisition": 1800.0,
+        "power": 5800.0
+      },
+      "time": 200.0,
+      "hp": 36000.0,
+      "armour": "type_armour/tp_titan.lua",
+      "stage": "source",
+      "id": "sbps/races/tyranids/tyranids_squad_hierophant.lua",
+      "entity": "ebps/races/tyranids/troops/tyranids_hierophant.lua",
+      "source": "sbps/races/tyranids/tyranids_squad_hierophant.rgd",
+      "sha": "c2442a776cac75dfd5c072d542da3182aed4807db0981dbd088354626f7af24e",
+      "entitySha": "1038d544f0d4e3b55565326eb140e0c3251b927ca9b5025095b130f40ea4ea37",
+      "requirements": [
+        {
+          "slot": "required_10",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        },
+        {
+          "slot": "required_7",
+          "kind": "requirements/global_required_addon.lua",
+          "global_addon_name": "addons/tyranids_hq_addon_2.lua",
+          "is_display_requirement": false
+        },
+        {
+          "slot": "required_8",
+          "kind": "requirements/required_research.lua",
+          "research_must_not_be_complete": false,
+          "hide_the_button_when_failed": false,
+          "research_name": "research/tyranids_assimilation_research.lua",
+          "is_display_requirement": false
+        },
+        {
+          "slot": "required_9",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_biotitan_hive.lua",
+          "is_display_requirement": false
+        }
+      ],
+      "evidence": "pack/sources.json",
+      "start": 1,
+      "limit": 1,
+      "squad": 0.0,
+      "support": 0.0,
+      "speed": 16.0,
+      "producers": [
+        {
+          "label": "Assimilation Chamber",
+          "ref": "tyranids_biotitan_hive",
+          "slot": "squad_03"
+        }
+      ]
+    },
+    {
+      "ref": "HiveTyrant",
+      "faction": "Tyranids",
+      "kind": "squad",
+      "name": "Hive Tyrant",
+      "alias": false,
+      "price": {
+        "requisition": 380.0,
+        "power": 0.0
+      },
+      "time": 75.0,
+      "hp": 3400.0,
+      "armour": "type_armour/tp_commander.lua",
+      "stage": "definition",
+      "id": "sbps/races/tyranids/tyranids_squad_hive_tyrant.lua",
+      "entity": "ebps/races/tyranids/troops/tyranids_hive_tyrant.lua",
+      "source": "sbps/races/tyranids/tyranids_squad_hive_tyrant.rgd",
+      "sha": "7f768ea3192d730245f49a5a11b3568cbf95d80f69b13c2b870b62a307bde0b3",
+      "entitySha": "8405c59e351fe4f094f1a23a97000f0a01fa22f33483c15a62b262faf9f9bedb",
+      "requirements": [
+        {
+          "slot": "required_1",
+          "kind": "requirements/required_squad_cap.lua",
+          "max_squad_cap": 1.0,
+          "is_display_requirement": false
+        },
+        {
+          "slot": "required_10",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        },
+        {
+          "slot": "required_2",
+          "kind": "requirements/local_required_addon.lua",
+          "is_display_requirement": false,
+          "replace_when_done": false,
+          "addon_name": "addons/tyranids_hq_addon_1.lua"
+        }
+      ],
+      "evidence": "pack/mapping.json",
+      "start": 1,
+      "limit": 1,
+      "squad": 0.0,
+      "support": 0.0,
+      "speed": 12.5,
+      "producers": [
+        {
+          "label": "Hive Spire",
+          "ref": "hq",
+          "slot": "squad_05"
+        }
+      ],
+      "group": "Command",
+      "positions": 3447,
+      "triangles": 3830,
+      "samples": 22980,
+      "clips": 34,
+      "note": "120 equipment choices. The private rig retains the weapon markers and wing motion.",
+      "modelHash": "ed613769375c0ad88aa8366ae6122778690d1d6f6d2aaa43c6be39a35cd3015b",
+      "image": "docs/units/HiveTyrant.png",
+      "imageHash": "0f823b4a63b50466ff517126b90af515194146e57ca6ca86e5d49d61f0dc8fb8",
+      "host": "unit_tyr_hive_tyrant",
+      "template": "unit_adm_sicarian_blades_default",
+      "menus": [],
+      "declaredCap": null,
+      "multiplier": 17.0,
+      "avatars": 2,
+      "card": "docs/cards/HiveTyrant.png",
+      "cardHash": "69dc2262eb65f6ee70334db0911e5b5953ac502e95dd1588d092072d5e193938",
+      "donorCap": 5,
+      "entityRules": [
+        {
+          "slot": "required_1",
+          "kind": "requirements/required_cap.lua",
+          "is_display_requirement": false,
+          "max_cap": 1.0
+        },
+        {
+          "slot": "required_2",
+          "kind": "requirements/local_required_addon.lua",
+          "addon_name": "addons/tyranids_hq_addon_1.lua",
+          "replace_when_done": false,
+          "is_display_requirement": false
+        },
+        {
+          "slot": "required_3",
+          "kind": "requirements/required_structure.lua",
+          "is_display_requirement": true,
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua"
+        }
+      ],
+      "changedCap": false,
+      "open": "docs/units/HiveTyrant.png"
+    },
+    {
+      "ref": "HormagauntUA",
+      "faction": "Tyranids",
+      "kind": "squad",
+      "name": "Hormagaunt",
+      "alias": false,
+      "price": {
+        "requisition": 180.0,
+        "power": 0.0
+      },
+      "time": 12.0,
+      "hp": 335.0,
+      "armour": "type_armour/tp_infantry_med.lua",
+      "stage": "recruit",
+      "id": "sbps/races/tyranids/tyranids_squad_hormagaunt.lua",
+      "entity": "ebps/races/tyranids/troops/tyranids_hormagaunt.lua",
+      "source": "sbps/races/tyranids/tyranids_squad_hormagaunt.rgd",
+      "sha": "136fa83e797011116f44f04791b746572cdd2aa9bbc20c7697b91620c77343c3",
+      "entitySha": "9b959e23425c9de78380ccaf1248e78306d39cb3c51dbf6815da4e1013c179bc",
+      "requirements": [
+        {
+          "slot": "required_1",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_gaunt_hive.lua",
+          "is_display_requirement": false
+        },
+        {
+          "slot": "required_10",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        }
+      ],
+      "evidence": "pack/mapping.json",
+      "start": 6,
+      "limit": 10,
+      "squad": 2.0,
+      "support": 0.0,
+      "speed": 18.0,
+      "producers": [
+        {
+          "label": "Gaunt Hive",
+          "ref": "gaunt_hive",
+          "slot": "squad_03"
+        }
+      ],
+      "group": "Compatibility",
+      "positions": 1263,
+      "triangles": 1842,
+      "samples": 6534,
+      "clips": 50,
+      "note": "",
+      "modelHash": "96876adf76c155b4aa284dffa1e0b76c0efad1006130d3abbb1d9b5833be22d0",
+      "image": "docs/units/HormagauntUA.png",
+      "imageHash": "ce49dd41aef0a72afa80a11577a5dbbe0fdf79f186081749e0288d5c573aacdd",
+      "host": "unit_tyr_hormagaunt",
+      "menus": [
+        "bdg_tyr_gaunt_hive_s1"
+      ],
+      "template": "unit_adm_sicarian_blades_default",
+      "declaredCap": 2,
+      "multiplier": 1.675,
+      "avatars": 2,
+      "card": "docs/cards/HormagauntUA.png",
+      "cardHash": "839afe137ef7e90629bb6461f29008c57e3f896981525d20609737e2a68b2d81",
+      "donorCap": 5,
+      "entityRules": [],
+      "changedCap": true,
+      "open": "docs/units/HormagauntUA.png"
+    },
+    {
+      "ref": "Lictor",
+      "faction": "Tyranids",
+      "kind": "squad",
+      "name": "Lictor",
+      "alias": false,
+      "price": {
+        "requisition": 150.0,
+        "power": 0.0
+      },
+      "time": 25.0,
+      "hp": 500.0,
+      "armour": "type_armour/tp_infantry_high.lua",
+      "stage": "definition",
+      "id": "sbps/races/tyranids/tyranids_squad_lictor.lua",
+      "entity": "ebps/races/tyranids/troops/tyranids_lictor.lua",
+      "source": "sbps/races/tyranids/tyranids_squad_lictor.rgd",
+      "sha": "a8315277f0d5f14e8bc97a90cfa12d4c541c715194ff174cff657de8634636af",
+      "entitySha": "87609ecedf8c6900270c36ccd6f43520b125ef935c901f2f020604b9c7125fbf",
+      "requirements": [],
+      "evidence": "pack/mapping.json",
+      "start": 1,
+      "limit": 1,
+      "squad": 1.0,
+      "support": 0.0,
+      "speed": 28.0,
+      "producers": [
+        {
+          "label": "Brood Hive",
+          "ref": "warrior_hive",
+          "slot": "squad_01"
+        }
+      ],
+      "group": "Elites",
+      "positions": 2823,
+      "triangles": 5270,
+      "samples": 13418,
+      "clips": 32,
+      "note": "The alternative build order can deliver a Lictor earlier at the expense of the other squad.",
+      "modelHash": "6128bae9620bc6039d4cf7157ea2187e2afe1a585ac32bd2f1158a69ad2d439a",
+      "image": "docs/units/Lictor.png",
+      "imageHash": "6ec5d41d3dbfbff83dae9eedcb0d5bc28cbf37b896e309e734cf24f04d6617e2",
+      "host": "unit_tyr_lictor",
+      "template": "unit_adm_sicarian_blades_default",
+      "menus": [],
+      "declaredCap": 1,
+      "multiplier": 2.5,
+      "avatars": 2,
+      "card": "docs/cards/Lictor.png",
+      "cardHash": "de55251ce9ebf60229af67b4d49b23d4c0101cd63f50cbe47ae8c99fb8640267",
+      "donorCap": 5,
+      "entityRules": [
+        {
+          "slot": "required_1",
+          "kind": "requirements/required_cap.lua",
+          "is_display_requirement": false,
+          "max_cap": 3.0
+        }
+      ],
+      "changedCap": false,
+      "open": "docs/units/Lictor.png"
+    },
+    {
+      "ref": "tyranids_squad_lictor_alpha",
+      "faction": "Tyranids",
+      "kind": "squad",
+      "name": "Lictor Alpha",
+      "alias": false,
+      "price": {
+        "requisition": 240.0,
+        "power": 0.0
+      },
+      "time": 55.0,
+      "hp": 1200.0,
+      "armour": "type_armour/tp_commander.lua",
+      "stage": "source",
+      "id": "sbps/races/tyranids/tyranids_squad_lictor_alpha.lua",
+      "entity": "ebps/races/tyranids/troops/tyranids_lictor_alpha.lua",
+      "source": "sbps/races/tyranids/tyranids_squad_lictor_alpha.rgd",
+      "sha": "4cff1361e5e7710b7c8479cf3235586921938fd10d0f4270926862bc050e3ac4",
+      "entitySha": "433de88d9d8100053468f679f2fa408861a30b4effe1d0b3d3dc3680e56fba2c",
+      "requirements": [
+        {
+          "slot": "required_1",
+          "kind": "requirements/required_squad_cap.lua",
+          "max_squad_cap": 1.0,
+          "is_display_requirement": false
+        },
+        {
+          "slot": "required_10",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        },
+        {
+          "slot": "required_11",
+          "kind": "requirements/global_required_addon.lua",
+          "global_addon_name": "addons/tyranids_hq_addon_1.lua",
+          "is_display_requirement": false
+        }
+      ],
+      "evidence": "pack/sources.json",
+      "start": 1,
+      "limit": 1,
+      "squad": 0.0,
+      "support": 0.0,
+      "speed": 24.0,
+      "producers": [
+        {
+          "label": "Brood Hive",
+          "ref": "warrior_hive",
+          "slot": "squad_08"
+        }
+      ]
+    },
+    {
+      "ref": "tyranids_squad_neuranthropes",
+      "faction": "Tyranids",
+      "kind": "squad",
+      "name": "Neuranthrope",
+      "alias": false,
+      "price": {
+        "requisition": 260.0,
+        "power": 80.0
+      },
+      "time": 65.0,
+      "hp": 4500.0,
+      "armour": "type_armour/tp_infantry_heavy_high.lua",
+      "stage": "source",
+      "id": "sbps/races/tyranids/tyranids_squad_neuranthropes.lua",
+      "entity": "ebps/races/tyranids/troops/tyranids_neuranthrope.lua",
+      "source": "sbps/races/tyranids/tyranids_squad_neuranthropes.rgd",
+      "sha": "4a051743f9453ba916a8796178f2179b8ae467eb2c1f3427d2d46b8fc45424b9",
+      "entitySha": "a66bbea8339065c08da3b54d9a70b67fa1832708113dce76b054a76c6f5b3467",
+      "requirements": [
+        {
+          "slot": "required_10",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        },
+        {
+          "slot": "required_11",
+          "kind": "requirements/required_cumulative_squad_cap.lua",
+          "max_cumulative_squad_cap": 3.0,
+          "is_display_requirement": false,
+          "squad_table": [
+            "sbps/races/tyranids/troops/tyranids_squad_neuranthropes.lua"
+          ]
+        },
+        {
+          "slot": "required_2",
+          "kind": "requirements/required_research.lua",
+          "research_must_not_be_complete": false,
+          "hide_the_button_when_failed": false,
+          "research_name": "research/tyranids_arrival3_research.lua",
+          "is_display_requirement": false
+        },
+        {
+          "slot": "required_3",
+          "kind": "requirements/global_required_addon.lua",
+          "global_addon_name": "addons/tyranids_hq_addon_2.lua",
+          "is_display_requirement": false
+        }
+      ],
+      "evidence": "pack/sources.json",
+      "start": 1,
+      "limit": 1,
+      "squad": 0.0,
+      "support": 0.0,
+      "speed": 16.0,
+      "producers": [
+        {
+          "label": "Hive Spire",
+          "ref": "hq",
+          "slot": "squad_06"
+        }
+      ]
+    },
+    {
+      "ref": "Ravener",
+      "faction": "Tyranids",
+      "kind": "squad",
+      "name": "Ravener",
+      "alias": false,
+      "price": {
+        "requisition": 180.0,
+        "power": 0.0
+      },
+      "time": 28.0,
+      "hp": 500.0,
+      "armour": "type_armour/tp_infantry_high.lua",
+      "stage": "definition",
+      "id": "sbps/races/tyranids/tyranids_squad_ravener.lua",
+      "entity": "ebps/races/tyranids/troops/tyranids_ravener.lua",
+      "source": "sbps/races/tyranids/tyranids_squad_ravener.rgd",
+      "sha": "9420ebaf6a6d4b3ee299d34d616f7ba543c7a5ad443438d66aeb9599f7473f69",
+      "entitySha": "38a3a1e0fe365f953dcf0175a03643ce2a02cb2267772631c6ec068f43a55ebe",
+      "requirements": [
+        {
+          "slot": "required_1",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_warrior_hive.lua",
+          "is_display_requirement": false
+        },
+        {
+          "slot": "required_10",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        }
+      ],
+      "evidence": "pack/mapping.json",
+      "start": 4,
+      "limit": 7,
+      "squad": 2.0,
+      "support": 0.0,
+      "speed": 24.0,
+      "producers": [
+        {
+          "label": "Brood Hive",
+          "ref": "warrior_hive",
+          "slot": "squad_02"
+        }
+      ],
+      "group": "Vanguard",
+      "positions": 2754,
+      "triangles": 3630,
+      "samples": 41351,
+      "clips": 47,
+      "note": "The actor disappears during underground travel. Paid ranged profiles have no active firing action.",
+      "modelHash": "ced9a478829f39a65afa7eb5f8c4e2c94eea986b91102f3b96331269783ef126",
+      "image": "docs/units/Ravener.png",
+      "imageHash": "78d559e066f174f6045bc67775982a82232a482852ef5bebe46585d94589d780",
+      "host": "unit_tyr_ravener",
+      "template": "unit_adm_sicarian_blades_default",
+      "menus": [],
+      "declaredCap": 2,
+      "multiplier": 2.5,
+      "avatars": 2,
+      "card": "docs/cards/Ravener.png",
+      "cardHash": "c3a07e631dc53776acef52f7b474595a7e909f8c3cab655c374e00284bdd1ef9",
+      "donorCap": 5,
+      "entityRules": [
+        {
+          "slot": "required_1",
+          "kind": "requirements/required_cap.lua",
+          "is_display_requirement": false,
+          "max_cap": 3.0
+        }
+      ],
+      "changedCap": false,
+      "open": "docs/units/Ravener.png"
+    },
+    {
+      "ref": "RipperSwarm",
+      "faction": "Tyranids",
+      "kind": "squad",
+      "name": "Ripper Swarm",
+      "alias": false,
+      "price": {
+        "requisition": 50.0,
+        "power": 0.0
+      },
+      "time": 10.0,
+      "hp": 100.0,
+      "armour": "type_armour/tp_infantry_low.lua",
+      "stage": "recruit",
+      "id": "sbps/races/tyranids/tyranids_squad_ripperswarm.lua",
+      "entity": "ebps/races/tyranids/troops/tyranids_ripperswarm.lua",
+      "source": "sbps/races/tyranids/tyranids_squad_ripperswarm.rgd",
+      "sha": "93988c1d6b659623202c93a2493c5f18ac2b571e1269758f3c67686a559c3269",
+      "entitySha": "56433cf2840c299bd7fbaffdf8020a86e8d4db10d9476cc66be573a8b8573c64",
+      "requirements": [
+        {
+          "slot": "required_1",
+          "kind": "requirements/required_cumulative_squad_cap.lua",
+          "max_cumulative_squad_cap": 8.0,
+          "is_display_requirement": false,
+          "squad_table": [
+            "sbps/races/tyranids/tyranids_squad_ripperswarm_global.lua"
+          ]
+        },
+        {
+          "slot": "required_10",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        }
+      ],
+      "evidence": "pack/mapping.json",
+      "start": 1,
+      "limit": 5,
+      "squad": 0.0,
+      "support": 0.0,
+      "speed": 16.0,
+      "producers": [
+        {
+          "label": "Hive Spire",
+          "ref": "hq",
+          "slot": "squad_04"
+        }
+      ],
+      "group": "Compatibility",
+      "positions": 4344,
+      "triangles": 4740,
+      "samples": 3828,
+      "clips": 26,
+      "note": "Three visible creatures form one member.",
+      "modelHash": "c3df488110bb478eb10ce69fd8fa222fa19f426e8597fe7eb166502db2898c5f",
+      "image": "docs/units/RipperSwarm.png",
+      "imageHash": "d518d33671b38ebb07268d0cbb4ba42afcbbb63454f94c8307d27c05e5990ca6",
+      "host": "unit_tyr_ripperswarm",
+      "menus": [
+        "bdg_tyr_hq_s1"
+      ],
+      "template": "unit_nec_scarabs_standard_default",
+      "declaredCap": null,
+      "multiplier": 0.2857143,
+      "avatars": 1,
+      "card": "docs/cards/RipperSwarm.png",
+      "cardHash": "3c585676f2231c5cabb080de6b461623cff4f3116fadeb784ebc605080a52038",
+      "donorCap": 5,
+      "entityRules": [],
+      "changedCap": false,
+      "open": "docs/units/RipperSwarm.png"
+    },
+    {
+      "ref": "Spinegaunt",
+      "faction": "Tyranids",
+      "kind": "squad",
+      "name": "Spinegaunt",
+      "alias": false,
+      "price": {
+        "requisition": 45.0,
+        "power": 0.0
+      },
+      "time": 18.0,
+      "hp": 150.0,
+      "armour": "type_armour/tp_infantry_med.lua",
+      "stage": "recruit",
+      "id": "sbps/races/tyranids/tyranids_squad_spinegaunt.lua",
+      "entity": "ebps/races/tyranids/troops/tyranids_spinegaunt.lua",
+      "source": "sbps/races/tyranids/tyranids_squad_spinegaunt.rgd",
+      "sha": "70aeb84898fd7b885d3341eabcca3727705d5ad3c680a5e0bdb2270fc9c1f7e4",
+      "entitySha": "5d57d2d7447e404f2f9a334f60aa907743af92ec88f610f7de5accc32c74f7ea",
+      "requirements": [
+        {
+          "slot": "required_10",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        },
+        {
+          "slot": "required_2",
+          "kind": "requirements/required_cumulative_squad_cap.lua",
+          "max_cumulative_squad_cap": 8.0,
+          "is_display_requirement": false,
+          "squad_table": [
+            "sbps/races/tyranids/tyranids_squad_gaunt_won.lua",
+            "sbps/races/tyranids/tyranids_squad_spinegaunt_max.lua"
+          ]
+        }
+      ],
+      "evidence": "pack/mapping.json",
+      "start": 6,
+      "limit": 16,
+      "squad": 2.0,
+      "support": 0.0,
+      "speed": 16.0,
+      "producers": [
+        {
+          "label": "Gaunt Hive",
+          "ref": "gaunt_hive",
+          "slot": "squad_01"
+        },
+        {
+          "label": "Hive Spire",
+          "ref": "hq",
+          "slot": "squad_01"
+        }
+      ],
+      "group": "Compatibility",
+      "positions": 1913,
+      "triangles": 1912,
+      "samples": 6726,
+      "clips": 50,
+      "note": "Two starting producers provide this squad.",
+      "modelHash": "1fde799c7830f8521cc3834fed995bf3451a64d214ea1b3fee23a345d8041aba",
+      "image": "docs/units/Spinegaunt.png",
+      "imageHash": "d674644f19284f3822c12abbd97c8e70ae0831dd2880e47e6587782dcf2cb8cb",
+      "host": "unit_tyr_spinegaunt",
+      "menus": [
+        "bdg_tyr_hq_s1",
+        "bdg_tyr_gaunt_hive_s1"
+      ],
+      "template": "unit_imp_guardsman_lasgun_default",
+      "declaredCap": 2,
+      "multiplier": 3.3333333,
+      "avatars": 4,
+      "card": "docs/cards/Spinegaunt.png",
+      "cardHash": "bfe12f4299a5ef24a86117feee595e0b5e6388d088fd1727daa07735a24a24f7",
+      "donorCap": 2,
+      "entityRules": [],
+      "changedCap": true,
+      "open": "docs/units/Spinegaunt.png"
+    },
+    {
+      "ref": "SporeCluster",
+      "faction": "Tyranids",
+      "kind": "squad",
+      "name": "Spore Cluster",
+      "alias": false,
+      "price": {
+        "requisition": 150.0,
+        "power": 0.0
+      },
+      "time": 18.0,
+      "hp": 113.0,
+      "armour": "type_armour/tp_infantry_low.lua",
+      "stage": "definition",
+      "id": "sbps/races/tyranids/tyranids_squad_spore_cluster.lua",
+      "entity": "ebps/races/tyranids/troops/tyranids_spore_cluster.lua",
+      "source": "sbps/races/tyranids/tyranids_squad_spore_cluster.rgd",
+      "sha": "e5942e68c8430689bb34015d945e13b99c310bcec46ee270bea26b390e56f4df",
+      "entitySha": "227446b494f3a22aeaff8fa6c38607af9530a7e73a920c6612f177e9d81f6520",
+      "requirements": [
+        {
+          "slot": "required_1",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_gaunt_hive.lua",
+          "is_display_requirement": false
+        },
+        {
+          "slot": "required_10",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        },
+        {
+          "slot": "required_2",
+          "kind": "requirements/global_required_addon.lua",
+          "global_addon_name": "addons/tyranids_hq_addon_1.lua",
+          "is_display_requirement": false
+        }
+      ],
+      "evidence": "pack/mapping.json",
+      "start": 6,
+      "limit": 12,
+      "squad": 2.0,
+      "support": 0.0,
+      "speed": 22.0,
+      "producers": [
+        {
+          "label": "Gaunt Hive",
+          "ref": "gaunt_hive",
+          "slot": "squad_04"
+        }
+      ],
+      "group": "Promotion",
+      "positions": 3736,
+      "triangles": 1246,
+      "samples": 724,
+      "clips": 4,
+      "note": "Requires a finished Gaunt Hive and the global first Spire upgrade. Detonation is unverified.",
+      "modelHash": "b0c3b0b8b0b41493db4dfa9d64fa947df08c277d571b1bcec8b0850701f1c58c",
+      "image": "docs/units/SporeCluster.png",
+      "imageHash": "8821fd7511831df8e54094f7c4473d29ce24adcaea0a9285084baa718bf42b21",
+      "host": "unit_tyr_spore_cluster",
+      "menus": [],
+      "template": "unit_nec_scarabs_standard_default",
+      "declaredCap": 2,
+      "multiplier": 0.3228571,
+      "avatars": 1,
+      "card": "docs/cards/SporeCluster.png",
+      "cardHash": "5ee36a8941b30e6486a2f7f220f4b3c671fe5262a8e84ab1e90a06320bc6036d",
+      "donorCap": 5,
+      "entityRules": [],
+      "changedCap": false,
+      "open": "docs/units/SporeCluster.png"
+    },
+    {
+      "ref": "tyranids_squad_spore_cluster_spam",
+      "faction": "Tyranids",
+      "kind": "squad",
+      "name": "Spore Cluster alternate",
+      "alias": true,
+      "price": {
+        "requisition": 0.0,
+        "power": 0.0
+      },
+      "time": 50.0,
+      "hp": 113.0,
+      "armour": "type_armour/tp_infantry_low.lua",
+      "stage": "source",
+      "id": "sbps/races/tyranids/tyranids_squad_spore_cluster_spam.lua",
+      "entity": "ebps/races/tyranids/troops/tyranids_spore_cluster_spam.lua",
+      "source": "sbps/races/tyranids/tyranids_squad_spore_cluster_spam.rgd",
+      "sha": "7ff865519004927ed19e9037f4a28ec21f1f94f43bf2e6dd72926cf196f6d40c",
+      "entitySha": "963cd3ea80878404f1e623bfb9437cb9747b12dd6b2df01629da76d6814f38ca",
+      "requirements": [
+        {
+          "slot": "required_1",
+          "kind": "requirements/required_squad_cap.lua",
+          "max_squad_cap": 40.0,
+          "is_display_requirement": false
+        },
+        {
+          "slot": "required_2",
+          "kind": "requirements/local_required_addon.lua",
+          "is_display_requirement": false,
+          "replace_when_done": false,
+          "addon_name": "addons/tyranids_turret_production_addon.lua"
+        }
+      ],
+      "evidence": "pack/sources.json",
+      "start": 1,
+      "limit": 1,
+      "squad": 0.0,
+      "support": 0.0,
+      "speed": 22.0,
+      "producers": [
+        {
+          "label": "Turret",
+          "ref": "tyranids_turret",
+          "slot": "squad_01"
+        },
+        {
+          "label": "Bio Acid Hive Node",
+          "ref": "tyranids_turret_bioacid",
+          "slot": "squad_01"
+        },
+        {
+          "label": "Bio Acid Hive Node",
+          "ref": "tyranids_turret_bioacid_cap",
+          "slot": "squad_01"
+        },
+        {
+          "label": "Turret cap variant",
+          "ref": "tyranids_turret_cap",
+          "slot": "squad_01"
+        }
+      ]
+    },
+    {
+      "ref": "tyranids_squad_swarmlord",
+      "faction": "Tyranids",
+      "kind": "squad",
+      "name": "Swarmlord",
+      "alias": false,
+      "price": {
+        "requisition": 8000.0,
+        "power": 4000.0
+      },
+      "time": 300.0,
+      "hp": 40000.0,
+      "armour": "type_armour/tp_commander.lua",
+      "stage": "source",
+      "id": "sbps/races/tyranids/tyranids_squad_swarmlord.lua",
+      "entity": "ebps/races/tyranids/troops/tyranids_swarmlord.lua",
+      "source": "sbps/races/tyranids/tyranids_squad_swarmlord.rgd",
+      "sha": "ca8afe03fcbc0355d31c1282b170c3f261bc79ec66878b6cd0dfa6b6e4ec8499",
+      "entitySha": "355bb8e486fc59f8dff28d4551375c45b609dd856248e39b7009ea03d1b9c90c",
+      "requirements": [
+        {
+          "slot": "required_1",
+          "kind": "requirements/required_squad_cap.lua",
+          "max_squad_cap": 1.0,
+          "is_display_requirement": false
+        },
+        {
+          "slot": "required_10",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        },
+        {
+          "slot": "required_2",
+          "kind": "requirements/required_research.lua",
+          "research_must_not_be_complete": false,
+          "hide_the_button_when_failed": false,
+          "research_name": "research/tyranids_apocalypse_research.lua",
+          "is_display_requirement": false
+        },
+        {
+          "slot": "required_3",
+          "kind": "requirements/required_ownership.lua",
+          "owned_count": 1.0,
+          "own_name": "relic_struct",
+          "is_display_requirement": false
+        }
+      ],
+      "evidence": "pack/sources.json",
+      "start": 1,
+      "limit": 1,
+      "squad": 0.0,
+      "support": 0.0,
+      "speed": 20.0,
+      "producers": [
+        {
+          "label": "Hive Spire",
+          "ref": "hq",
+          "slot": "squad_07"
+        }
+      ]
+    },
+    {
+      "ref": "TermagantUA",
+      "faction": "Tyranids",
+      "kind": "squad",
+      "name": "Termagant",
+      "alias": false,
+      "price": {
+        "requisition": 180.0,
+        "power": 0.0
+      },
+      "time": 12.0,
+      "hp": 300.0,
+      "armour": "type_armour/tp_infantry_med.lua",
+      "stage": "recruit",
+      "id": "sbps/races/tyranids/tyranids_squad_termagant.lua",
+      "entity": "ebps/races/tyranids/troops/tyranids_termagant.lua",
+      "source": "sbps/races/tyranids/tyranids_squad_termagant.rgd",
+      "sha": "ffb981f1e52a474a3cbff6d4b643a8ac104bb24af0da43d2a2daf76136db21ad",
+      "entitySha": "f1e1c351992bc99a833cbcd126f13e2e84f8ff1fff2e6c473a404fa82282b0a7",
+      "requirements": [
+        {
+          "slot": "required_1",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_gaunt_hive.lua",
+          "is_display_requirement": false
+        },
+        {
+          "slot": "required_10",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        }
+      ],
+      "evidence": "pack/mapping.json",
+      "start": 6,
+      "limit": 10,
+      "squad": 2.0,
+      "support": 0.0,
+      "speed": 17.0,
+      "producers": [
+        {
+          "label": "Gaunt Hive",
+          "ref": "gaunt_hive",
+          "slot": "squad_02"
+        }
+      ],
+      "group": "Compatibility",
+      "positions": 1355,
+      "triangles": 1593,
+      "samples": 4904,
+      "clips": 40,
+      "note": "",
+      "modelHash": "17d8cfe69d275a9a4f3c4c181934405c3d7c4c45ac0e350511acf4b18c73af1d",
+      "image": "docs/units/TermagantUA.png",
+      "imageHash": "62d6a0578e6e544545b9332c6032da412b107bef869a2d49ce350588bc3f0d0d",
+      "host": "unit_tyr_termagant",
+      "menus": [
+        "bdg_tyr_gaunt_hive_s1"
+      ],
+      "template": "unit_imp_guardsman_lasgun_default",
+      "declaredCap": 2,
+      "multiplier": 6.6666667,
+      "avatars": 4,
+      "card": "docs/cards/TermagantUA.png",
+      "cardHash": "64fd882af58774cff3ace07296f25055e59119bb52bfae94ac005d9ab92cba2e",
+      "donorCap": 2,
+      "entityRules": [],
+      "changedCap": true,
+      "open": "docs/units/TermagantUA.png"
+    },
+    {
+      "ref": "tyranids_squad_trygon",
+      "faction": "Tyranids",
+      "kind": "squad",
+      "name": "Trygon",
+      "alias": false,
+      "price": {
+        "requisition": 1000.0,
+        "power": 0.0
+      },
+      "time": 90.0,
+      "hp": 14700.0,
+      "armour": "type_armour/tp_monster_high.lua",
+      "stage": "source",
+      "id": "sbps/races/tyranids/tyranids_squad_trygon.lua",
+      "entity": "ebps/races/tyranids/troops/tyranids_trygon.lua",
+      "source": "sbps/races/tyranids/tyranids_squad_trygon.rgd",
+      "sha": "b729fd0d7afaa4f1354b01d211a60d7a85a3ec4d8e068e295846eaa0ef5aa413",
+      "entitySha": "08cd94b71e478dc32688566f7833eda1b52597fad8b868451b35251c771cfb72",
+      "requirements": [
+        {
+          "slot": "required_1",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_relic_hive.lua",
+          "is_display_requirement": false
+        },
+        {
+          "slot": "required_10",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        },
+        {
+          "slot": "required_2",
+          "kind": "requirements/required_research.lua",
+          "research_must_not_be_complete": false,
+          "hide_the_button_when_failed": false,
+          "research_name": "research/tyranids_arrival3_research.lua",
+          "is_display_requirement": false
+        }
+      ],
+      "evidence": "pack/sources.json",
+      "start": 1,
+      "limit": 1,
+      "squad": 0.0,
+      "support": 0.0,
+      "speed": 36.0,
+      "producers": [
+        {
+          "label": "Tunnel Warrens",
+          "ref": "tyranids_relic_hive",
+          "slot": "squad_01"
+        }
+      ]
+    },
+    {
+      "ref": "TyrantGuard",
+      "faction": "Tyranids",
+      "kind": "squad",
+      "name": "Tyrant Guard",
+      "alias": false,
+      "price": {
+        "requisition": 500.0,
+        "power": 0.0
+      },
+      "time": 45.0,
+      "hp": 8500.0,
+      "armour": "type_armour/tp_monster_med.lua",
+      "stage": "definition",
+      "id": "sbps/races/tyranids/tyranids_squad_tyrant_guard.lua",
+      "entity": "ebps/races/tyranids/troops/tyranids_tyrant_guard.lua",
+      "source": "sbps/races/tyranids/tyranids_squad_tyrant_guard.rgd",
+      "sha": "eec3839634bb8c7d311303ff704b701d796164a0b53053c384968ca14a5384c9",
+      "entitySha": "1fbd32c8c33c78d15a1c1b6b49d12704a13b0df5b000b178c9edb09155a2c103",
+      "requirements": [
+        {
+          "slot": "required_1",
+          "kind": "requirements/global_required_addon.lua",
+          "global_addon_name": "addons/tyranids_hq_addon_2.lua",
+          "is_display_requirement": false
+        },
+        {
+          "slot": "required_10",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        },
+        {
+          "slot": "required_2",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_carnifex_hive.lua",
+          "is_display_requirement": false
+        }
+      ],
+      "evidence": "pack/mapping.json",
+      "start": 1,
+      "limit": 1,
+      "squad": 0.0,
+      "support": 4.0,
+      "speed": 13.0,
+      "producers": [
+        {
+          "label": "Carnifex Chamber",
+          "ref": "carnifex_hive",
+          "slot": "squad_06"
+        }
+      ],
+      "group": "Command",
+      "positions": 5551,
+      "triangles": 4036,
+      "samples": 14645,
+      "clips": 21,
+      "note": "The first Guard in the fresh Tyrant route arrives at 12:05.",
+      "modelHash": "8bf69b96b5ba0b30a44be132dbf573c331d8ad967004443ccbf8bcf18aa7fe94",
+      "image": "docs/units/TyrantGuard.png",
+      "imageHash": "04256362d222b9c7a9c34520e3d26a4bae0f82ae4e89d29973b6a252b35b8ae7",
+      "host": "unit_tyr_tyrant_guard",
+      "template": "unit_adm_sicarian_blades_default",
+      "menus": [],
+      "declaredCap": null,
+      "multiplier": 42.5,
+      "avatars": 2,
+      "card": "docs/cards/TyrantGuard.png",
+      "cardHash": "88271b7240a910d44ebdd2c663b75b0372063e9fb94f1bb94f73547a646292d2",
+      "donorCap": 5,
+      "entityRules": [
+        {
+          "slot": "required_1",
+          "kind": "requirements/global_required_addon.lua",
+          "is_display_requirement": false,
+          "global_addon_name": "addons/tyranids_hq_addon_2.lua"
+        }
+      ],
+      "changedCap": false,
+      "open": "docs/units/TyrantGuard.png"
+    },
+    {
+      "ref": "Warrior",
+      "faction": "Tyranids",
+      "kind": "squad",
+      "name": "Warrior",
+      "alias": false,
+      "price": {
+        "requisition": 280.0,
+        "power": 0.0
+      },
+      "time": 32.0,
+      "hp": 1100.0,
+      "armour": "type_armour/tp_infantry_heavy_med.lua",
+      "stage": "definition",
+      "id": "sbps/races/tyranids/tyranids_squad_warrior.lua",
+      "entity": "ebps/races/tyranids/troops/tyranids_warrior.lua",
+      "source": "sbps/races/tyranids/tyranids_squad_warrior.rgd",
+      "sha": "0ae36e425c66bd5bd897e63437a165b17ca4d34298310878ad5b2a7a5c399bf8",
+      "entitySha": "a1e0d55cdb374ff7b1c1713edbbb262d399aa4bbc26fae28d539e0bf311c71b8",
+      "requirements": [
+        {
+          "slot": "required_1",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_warrior_hive.lua",
+          "is_display_requirement": false
+        },
+        {
+          "slot": "required_10",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        },
+        {
+          "slot": "required_2",
+          "kind": "requirements/global_required_addon.lua",
+          "global_addon_name": "addons/tyranids_hq_addon_1.lua",
+          "is_display_requirement": false
+        }
+      ],
+      "evidence": "pack/mapping.json",
+      "start": 4,
+      "limit": 8,
+      "squad": 3.0,
+      "support": 0.0,
+      "speed": 16.0,
+      "producers": [
+        {
+          "label": "Brood Hive",
+          "ref": "warrior_hive",
+          "slot": "squad_03"
+        }
+      ],
+      "group": "Heavy",
+      "positions": 2239,
+      "triangles": 3211,
+      "samples": 9435,
+      "clips": 71,
+      "note": "The facilities review includes the Brood Hive exit and successive Warrior formations.",
+      "modelHash": "aed896ed057e7cca93c5883699f4b9325725fe72a9872cb1cb779f776d481bdf",
+      "image": "docs/units/Warrior.png",
+      "imageHash": "72497e8a6a6ca8b6daa93dce2f750ef5f7cda79108823e8fb8699c35e45e7a53",
+      "host": "unit_tyr_warrior",
+      "template": "unit_adm_sicarian_blades_default",
+      "menus": [],
+      "declaredCap": 3,
+      "multiplier": 5.5,
+      "avatars": 2,
+      "card": "docs/cards/Warrior.png",
+      "cardHash": "a45f00b5d6b13dcfb5a058e1810600a6d072d1181ccf7dee7e9cc4a1ca58dd06",
+      "donorCap": 5,
+      "entityRules": [],
+      "changedCap": false,
+      "open": "docs/units/Warrior.png"
+    },
+    {
+      "ref": "tyranids_squad_woth",
+      "faction": "Tyranids",
+      "kind": "squad",
+      "name": "Hivemind",
+      "alias": false,
+      "price": {
+        "requisition": 0.0,
+        "power": 0.0
+      },
+      "time": 1.0,
+      "hp": 5.0,
+      "armour": "type_armour/tp_hivefleet.lua",
+      "stage": "source",
+      "id": "sbps/races/tyranids/tyranids_squad_woth.lua",
+      "entity": "ebps/races/tyranids/troops/tyranids_woth.lua",
+      "source": "sbps/races/tyranids/tyranids_squad_woth.rgd",
+      "sha": "df200c06a41efa5fa2c9552400e275d4d51399828218b9d7cf285ad29b5b902d",
+      "entitySha": "a361c97668bc645b2e03bacbc3084ad399f572076679a7f4fff6d6ac7f6bf0f9",
+      "requirements": [
+        {
+          "slot": "required_1",
+          "kind": "requirements/required_squad_cap.lua",
+          "max_squad_cap": 1.0,
+          "is_display_requirement": false
+        },
+        {
+          "slot": "required_10",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        }
+      ],
+      "evidence": "pack/sources.json",
+      "start": 1,
+      "limit": 1,
+      "squad": 0.0,
+      "support": 0.0,
+      "speed": 0.0,
+      "producers": [
+        {
+          "label": "Gestation Pod",
+          "ref": "biomorph_hive",
+          "slot": "squad_02"
+        },
+        {
+          "label": "Manipulator Hive",
+          "ref": "xeno_hive",
+          "slot": "squad_02"
+        }
+      ]
+    },
+    {
+      "ref": "Zoanthrope",
+      "faction": "Tyranids",
+      "kind": "squad",
+      "name": "Zoanthrope",
+      "alias": false,
+      "price": {
+        "requisition": 360.0,
+        "power": 120.0
+      },
+      "time": 64.0,
+      "hp": 3000.0,
+      "armour": "type_armour/tp_infantry_heavy_med.lua",
+      "stage": "definition",
+      "id": "sbps/races/tyranids/tyranids_squad_zoanthropes.lua",
+      "entity": "ebps/races/tyranids/troops/tyranids_zoanthropes.lua",
+      "source": "sbps/races/tyranids/tyranids_squad_zoanthropes.rgd",
+      "sha": "6dda68c7f227085eb0d8d15c391475fba5faedf83b00699af7c0cb82ea55ba7a",
+      "entitySha": "6af379f90a53d15ab2384c1b1b3b8f6c6d768759eee70c4813084505758254c0",
+      "requirements": [
+        {
+          "slot": "required_10",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        },
+        {
+          "slot": "required_2",
+          "kind": "requirements/required_research.lua",
+          "research_must_not_be_complete": false,
+          "hide_the_button_when_failed": false,
+          "research_name": "research/tyranids_arrival3_research.lua",
+          "is_display_requirement": false
+        },
+        {
+          "slot": "required_3",
+          "kind": "requirements/global_required_addon.lua",
+          "global_addon_name": "addons/tyranids_hq_addon_2.lua",
+          "is_display_requirement": false
+        }
+      ],
+      "evidence": "pack/mapping.json",
+      "start": 2,
+      "limit": 4,
+      "squad": 5.0,
+      "support": 0.0,
+      "speed": 16.0,
+      "producers": [
+        {
+          "label": "Brood Hive",
+          "ref": "warrior_hive",
+          "slot": "squad_06"
+        }
+      ],
+      "group": "Vanguard",
+      "positions": 3163,
+      "triangles": 4036,
+      "samples": 7341,
+      "clips": 17,
+      "note": "A raised tail is part of the pose. Only the firing action triggers the blast.",
+      "modelHash": "cecabf7d3f31596332735f96662584ecc2e8dfde0215fb88ec2cece07f87d4fb",
+      "image": "docs/units/Zoanthrope.png",
+      "imageHash": "e41eee75e26a9522770e5f84246e0cd2d8fe3bb474480f81797086bd1cd663b3",
+      "host": "unit_tyr_zoanthropes",
+      "template": "unit_imp_guardsman_lasgun_default",
+      "menus": [],
+      "declaredCap": 5,
+      "multiplier": 66.66666412353516,
+      "avatars": 4,
+      "card": "docs/cards/Zoanthrope.png",
+      "cardHash": "5cd53c292dcb8d6f56983d4f32adc7301b192bef9f58f3d45df9a67fbdcb4ac8",
+      "donorCap": 2,
+      "entityRules": [],
+      "changedCap": false,
+      "open": "docs/units/Zoanthrope.png"
+    },
+    {
+      "ref": "tyranids_adv_magma_vent",
+      "faction": "Tyranids",
+      "kind": "structure",
+      "name": "Magma Vent",
+      "alias": false,
+      "price": {
+        "requisition": 275.0,
+        "power": 0.0
+      },
+      "time": 60.0,
+      "hp": 2500.0,
+      "armour": "type_armour/tp_building_med.lua",
+      "stage": "source",
+      "id": "ebps/races/tyranids/structures/tyranids_adv_magma_vent.lua",
+      "entity": "ebps/races/tyranids/structures/tyranids_adv_magma_vent.lua",
+      "source": "ebps/races/tyranids/structures/tyranids_adv_magma_vent.rgd",
+      "sha": "64d7e07de8e388c73f1102997de6472f8d7d82ba296d8825fa5ccc69238e6349",
+      "entitySha": "64d7e07de8e388c73f1102997de6472f8d7d82ba296d8825fa5ccc69238e6349",
+      "requirements": [
+        {
+          "slot": "required_1",
+          "kind": "requirements/global_required_addon.lua",
+          "global_addon_name": "addons/tyranids_hq_addon_1.lua",
+          "is_display_requirement": false
+        },
+        {
+          "slot": "required_10",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        }
+      ],
+      "evidence": "pack/sources.json",
+      "trains": [],
+      "otherSlots": []
+    },
+    {
+      "ref": "biomorph_hive",
+      "faction": "Tyranids",
+      "kind": "structure",
+      "name": "Gestation Pod",
+      "alias": false,
+      "price": {
+        "requisition": 150.0,
+        "power": 0.0
+      },
+      "time": 60.0,
+      "hp": 2500.0,
+      "armour": "type_armour/tp_building_med.lua",
+      "stage": "model",
+      "id": "ebps/races/tyranids/structures/tyranids_biomorph_hive.lua",
+      "entity": "ebps/races/tyranids/structures/tyranids_biomorph_hive.lua",
+      "source": "ebps/races/tyranids/structures/tyranids_biomorph_hive.rgd",
+      "sha": "ff6a325dab5a684dbe0690c502a32269f5f7861961afd5b91db2f7820996f468",
+      "entitySha": "ff6a325dab5a684dbe0690c502a32269f5f7861961afd5b91db2f7820996f468",
+      "requirements": [
+        {
+          "slot": "required_10",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        }
+      ],
+      "evidence": "pack/sources.json",
+      "group": "Utility",
+      "host": null,
+      "modelHash": "5b298448a282372b8876984a9cfb43656f7add2cbacfcc5a0b9148d2e03f5de3",
+      "image": "docs/buildings/biomorph_hive.png",
+      "imageHash": "40488fa72dd4d43efc48d2e356c3097abf04f665c1e64f6d907cbe7e5fbbfc98",
+      "trains": [
+        {
+          "slot": "squad_02",
+          "ref": "tyranids_squad_woth"
+        }
+      ],
+      "otherSlots": [],
+      "open": "docs/buildings/biomorph_hive.png"
+    },
+    {
+      "ref": "tyranids_biotitan_hive",
+      "faction": "Tyranids",
+      "kind": "structure",
+      "name": "Assimilation Chamber",
+      "alias": false,
+      "price": {
+        "requisition": 1200.0,
+        "power": 0.0
+      },
+      "time": 200.0,
+      "hp": 10000.0,
+      "armour": "type_armour/tp_building_high.lua",
+      "stage": "source",
+      "id": "ebps/races/tyranids/structures/tyranids_biotitan_hive.lua",
+      "entity": "ebps/races/tyranids/structures/tyranids_biotitan_hive.lua",
+      "source": "ebps/races/tyranids/structures/tyranids_biotitan_hive.rgd",
+      "sha": "bef9eb978cc1e0ac07181b2dd82bd5a9c2ed19615f728bf50836b50b34572f9d",
+      "entitySha": "bef9eb978cc1e0ac07181b2dd82bd5a9c2ed19615f728bf50836b50b34572f9d",
+      "requirements": [
+        {
+          "slot": "required_1",
+          "kind": "requirements/required_research.lua",
+          "research_must_not_be_complete": false,
+          "hide_the_button_when_failed": false,
+          "research_name": "research/tyranids_assimilation_research.lua",
+          "is_display_requirement": false
+        },
+        {
+          "slot": "required_10",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        },
+        {
+          "slot": "required_2",
+          "kind": "requirements/global_required_addon.lua",
+          "global_addon_name": "addons/tyranids_hq_addon_2.lua",
+          "is_display_requirement": false
+        }
+      ],
+      "evidence": "pack/sources.json",
+      "trains": [
+        {
+          "slot": "squad_03",
+          "ref": "tyranids_squad_hierophant"
+        }
+      ],
+      "otherSlots": []
+    },
+    {
+      "ref": "tyranids_capillary_tower",
+      "faction": "Tyranids",
+      "kind": "structure",
+      "name": "Capillary Tower",
+      "alias": false,
+      "price": {
+        "requisition": 3000.0,
+        "power": 0.0
+      },
+      "time": 180.0,
+      "hp": 4000.0,
+      "armour": "type_armour/tp_building_super.lua",
+      "stage": "source",
+      "id": "ebps/races/tyranids/structures/tyranids_capillary_tower.lua",
+      "entity": "ebps/races/tyranids/structures/tyranids_capillary_tower.lua",
+      "source": "ebps/races/tyranids/structures/tyranids_capillary_tower.rgd",
+      "sha": "9f1829b3a948d8f04ddbe1d8f5e50976ff2dafb91bcd4eb57270cdbf7a219f24",
+      "entitySha": "9f1829b3a948d8f04ddbe1d8f5e50976ff2dafb91bcd4eb57270cdbf7a219f24",
+      "requirements": [
+        {
+          "slot": "required_1",
+          "kind": "requirements/required_research.lua",
+          "research_must_not_be_complete": false,
+          "hide_the_button_when_failed": false,
+          "research_name": "research/tyranids_assimilation_research.lua",
+          "is_display_requirement": false
+        },
+        {
+          "slot": "required_2",
+          "kind": "requirements/global_required_addon.lua",
+          "global_addon_name": "addons/tyranids_hq_addon_2.lua",
+          "is_display_requirement": false
+        },
+        {
+          "slot": "required_3",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        }
+      ],
+      "evidence": "pack/sources.json",
+      "trains": [],
+      "otherSlots": []
+    },
+    {
+      "ref": "tyranids_capillary_vein",
+      "faction": "Tyranids",
+      "kind": "structure",
+      "name": "Capillary Vein",
+      "alias": false,
+      "price": {
+        "requisition": 100.0,
+        "power": 300.0
+      },
+      "time": 190.0,
+      "hp": 3000.0,
+      "armour": "type_armour/tp_building_med.lua",
+      "stage": "source",
+      "id": "ebps/races/tyranids/structures/tyranids_capillary_vein.lua",
+      "entity": "ebps/races/tyranids/structures/tyranids_capillary_vein.lua",
+      "source": "ebps/races/tyranids/structures/tyranids_capillary_vein.rgd",
+      "sha": "0c26de9ef460a56d32712dbd9d2c0a5b54103d099f9de97d671df3f8fb51d867",
+      "entitySha": "0c26de9ef460a56d32712dbd9d2c0a5b54103d099f9de97d671df3f8fb51d867",
+      "requirements": [
+        {
+          "slot": "required_4",
+          "kind": "requirements/global_required_addon.lua",
+          "global_addon_name": "addons/tyranids_hq_addon_2.lua",
+          "is_display_requirement": false
+        },
+        {
+          "slot": "required_5",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        }
+      ],
+      "evidence": "pack/sources.json",
+      "trains": [],
+      "otherSlots": []
+    },
+    {
+      "ref": "carnifex_hive",
+      "faction": "Tyranids",
+      "kind": "structure",
+      "name": "Carnifex Chamber",
+      "alias": false,
+      "price": {
+        "requisition": 400.0,
+        "power": 0.0
+      },
+      "time": 40.0,
+      "hp": 4000.0,
+      "armour": "type_armour/tp_building_med.lua",
+      "stage": "model",
+      "id": "ebps/races/tyranids/structures/tyranids_carnifex_hive.lua",
+      "entity": "ebps/races/tyranids/structures/tyranids_carnifex_hive.lua",
+      "source": "ebps/races/tyranids/structures/tyranids_carnifex_hive.rgd",
+      "sha": "bb5639cb7a81c5b5830b4b318ac6aea5f37b41e4bbbc21db3ee726d5d54757d7",
+      "entitySha": "bb5639cb7a81c5b5830b4b318ac6aea5f37b41e4bbbc21db3ee726d5d54757d7",
+      "requirements": [
+        {
+          "slot": "required_1",
+          "kind": "requirements/global_required_addon.lua",
+          "global_addon_name": "addons/tyranids_hq_addon_1.lua",
+          "is_display_requirement": false
+        },
+        {
+          "slot": "required_10",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        }
+      ],
+      "evidence": "pack/sources.json",
+      "group": "Facilities",
+      "host": null,
+      "modelHash": "69c51488dfbad1c766ab3f0a60f76f011bbb81654f66d113823cee0d34660202",
+      "image": "docs/buildings/carnifex_hive.png",
+      "imageHash": "ecd3a51c40a76f3031437f79a2813246f5ad052a0b12edaa3e8b633a8d87a2ee",
+      "trains": [
+        {
+          "slot": "squad_01",
+          "ref": "tyranids_squad_carnifex_khazi"
+        },
+        {
+          "slot": "squad_02",
+          "ref": "tyranids_squad_carnifex_skiller"
+        },
+        {
+          "slot": "squad_03",
+          "ref": "Carnifex"
+        },
+        {
+          "slot": "squad_06",
+          "ref": "TyrantGuard"
+        }
+      ],
+      "otherSlots": [],
+      "open": "docs/buildings/carnifex_hive.png"
+    },
+    {
+      "ref": "digest_pool",
+      "faction": "Tyranids",
+      "kind": "structure",
+      "name": "Reclamation Pool",
+      "alias": false,
+      "price": {
+        "requisition": 150.0,
+        "power": 0.0
+      },
+      "time": 50.0,
+      "hp": 1000.0,
+      "armour": "type_armour/tp_building_low.lua",
+      "stage": "model",
+      "id": "ebps/races/tyranids/structures/tyranids_digest_pool.lua",
+      "entity": "ebps/races/tyranids/structures/tyranids_digest_pool.lua",
+      "source": "ebps/races/tyranids/structures/tyranids_digest_pool.rgd",
+      "sha": "9f36987d5810d3d17d0017c82c7222b131373d3ad80cbaf3cd23829fe9c91c1b",
+      "entitySha": "9f36987d5810d3d17d0017c82c7222b131373d3ad80cbaf3cd23829fe9c91c1b",
+      "requirements": [
+        {
+          "slot": "required_2",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        },
+        {
+          "slot": "required_9",
+          "kind": "requirements/required_structure_ratio.lua",
+          "required_structure_count": 1.0,
+          "required_structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": false,
+          "this_structure_count": 6.0
+        }
+      ],
+      "evidence": "pack/sources.json",
+      "group": "Utility",
+      "host": null,
+      "modelHash": "c5800bcc583eaea27b7ef921850d42cc1434c0a464544f908f2360ec90a89e5c",
+      "image": "docs/buildings/digest_pool.png",
+      "imageHash": "9f8941a65e26a5ca3d6b0643542c550259a64360a7349432b9c898fcc10e8578",
+      "trains": [],
+      "otherSlots": [],
+      "open": "docs/buildings/digest_pool.png"
+    },
+    {
+      "ref": "gaunt_hive",
+      "faction": "Tyranids",
+      "kind": "structure",
+      "name": "Gaunt Hive",
+      "alias": false,
+      "price": {
+        "requisition": 170.0,
+        "power": 0.0
+      },
+      "time": 70.0,
+      "hp": 2500.0,
+      "armour": "type_armour/tp_building_med.lua",
+      "stage": "building",
+      "id": "ebps/races/tyranids/structures/tyranids_gaunt_hive.lua",
+      "entity": "ebps/races/tyranids/structures/tyranids_gaunt_hive.lua",
+      "source": "ebps/races/tyranids/structures/tyranids_gaunt_hive.rgd",
+      "sha": "bb028c831c79009b2366de3b637af232569659bca965f9353f141bc8ae46d01d",
+      "entitySha": "bb028c831c79009b2366de3b637af232569659bca965f9353f141bc8ae46d01d",
+      "requirements": [],
+      "evidence": "pack/mapping.json",
+      "group": "Structure",
+      "host": "bdg_tyr_gaunt_hive_s1",
+      "modelHash": "d955d9b47386159677eed901c1b24ada668e21ec6b034cd31ac2b197b4a82395",
+      "image": "docs/buildings/gaunt_hive.png",
+      "imageHash": "01de3a374fe9e12ac0e7ea7a8bc0ba5a53189e65569459f02b26a862c042b805",
+      "trains": [
+        {
+          "slot": "squad_01",
+          "ref": "Spinegaunt"
+        },
+        {
+          "slot": "squad_02",
+          "ref": "TermagantUA"
+        },
+        {
+          "slot": "squad_03",
+          "ref": "HormagauntUA"
+        },
+        {
+          "slot": "squad_04",
+          "ref": "SporeCluster"
+        },
+        {
+          "slot": "squad_05",
+          "ref": "Gargoyle"
+        }
+      ],
+      "otherSlots": [],
+      "card": "docs/cards/gaunt_hive.png",
+      "cardHash": "c067132678048f213cf6979307b30df3ad43a7a4dabcbee1ad63e7e3c06bf364",
+      "open": "docs/buildings/gaunt_hive.png"
+    },
+    {
+      "ref": "hq",
+      "faction": "Tyranids",
+      "kind": "structure",
+      "name": "Hive Spire",
+      "alias": false,
+      "price": {
+        "requisition": 450.0,
+        "power": 0.0
+      },
+      "time": 150.0,
+      "hp": 5000.0,
+      "armour": "type_armour/tp_building_high.lua",
+      "stage": "building",
+      "id": "ebps/races/tyranids/structures/tyranids_hq.lua",
+      "entity": "ebps/races/tyranids/structures/tyranids_hq.lua",
+      "source": "ebps/races/tyranids/structures/tyranids_hq.rgd",
+      "sha": "bed24a539736c80addf84e15251fa8d600c74979c214f3f1edbab8c2ff57b3dd",
+      "entitySha": "bed24a539736c80addf84e15251fa8d600c74979c214f3f1edbab8c2ff57b3dd",
+      "requirements": [
+        {
+          "slot": "required_10",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        }
+      ],
+      "evidence": "pack/mapping.json",
+      "group": "Structure",
+      "host": "bdg_tyr_hq_s1",
+      "modelHash": "04339d41a8c4820d8a1e8796130203d7c5f88c532566afcecd40697c001939d9",
+      "image": "docs/buildings/hq.png",
+      "imageHash": "3fa2e484d1a7fb8a7a024dae7ab5acb69d148509e8ee3fa21ef45133ea075603",
+      "trains": [
+        {
+          "slot": "squad_01",
+          "ref": "Spinegaunt"
+        },
+        {
+          "slot": "squad_03",
+          "ref": "BroodlordCommander"
+        },
+        {
+          "slot": "squad_04",
+          "ref": "RipperSwarm"
+        },
+        {
+          "slot": "squad_05",
+          "ref": "HiveTyrant"
+        },
+        {
+          "slot": "squad_06",
+          "ref": "tyranids_squad_neuranthropes"
+        },
+        {
+          "slot": "squad_07",
+          "ref": "tyranids_squad_swarmlord"
+        }
+      ],
+      "otherSlots": [],
+      "card": "docs/cards/hq.png",
+      "cardHash": "64b7e5176fdf062aed7981b6b44bb76d3a7196e94171fe9ea1de055a15cfdee5",
+      "open": "docs/buildings/hq.png"
+    },
+    {
+      "ref": "tyranids_mines",
+      "faction": "Tyranids",
+      "kind": "structure",
+      "name": "Frag Spore Mines",
+      "alias": false,
+      "price": {
+        "requisition": 25.0,
+        "power": 0.0
+      },
+      "time": 1.0,
+      "hp": 113.0,
+      "armour": "type_armour/tp_building_low.lua",
+      "stage": "source",
+      "id": "ebps/races/tyranids/structures/tyranids_mines.lua",
+      "entity": "ebps/races/tyranids/structures/tyranids_mines.lua",
+      "source": "ebps/races/tyranids/structures/tyranids_mines.rgd",
+      "sha": "1c27c64438348e381a47fe4a179cfd482671a21e0cb64e94505acd99754aba5c",
+      "entitySha": "1c27c64438348e381a47fe4a179cfd482671a21e0cb64e94505acd99754aba5c",
+      "requirements": [],
+      "evidence": "pack/sources.json",
+      "trains": [],
+      "otherSlots": []
+    },
+    {
+      "ref": "tyranids_relic_hive",
+      "faction": "Tyranids",
+      "kind": "structure",
+      "name": "Tunnel Warrens",
+      "alias": false,
+      "price": {
+        "requisition": 635.0,
+        "power": 0.0
+      },
+      "time": 120.0,
+      "hp": 5000.0,
+      "armour": "type_armour/tp_building_med.lua",
+      "stage": "source",
+      "id": "ebps/races/tyranids/structures/tyranids_relic_hive.lua",
+      "entity": "ebps/races/tyranids/structures/tyranids_relic_hive.lua",
+      "source": "ebps/races/tyranids/structures/tyranids_relic_hive.rgd",
+      "sha": "c9047ab0ba72bf5be7e50104354e03c08d6e22ecf07ca0663e6786194fb3926a",
+      "entitySha": "c9047ab0ba72bf5be7e50104354e03c08d6e22ecf07ca0663e6786194fb3926a",
+      "requirements": [
+        {
+          "slot": "required_1",
+          "kind": "requirements/required_research.lua",
+          "research_must_not_be_complete": false,
+          "hide_the_button_when_failed": false,
+          "research_name": "research/tyranids_arrival3_research.lua",
+          "is_display_requirement": false
+        },
+        {
+          "slot": "required_10",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        },
+        {
+          "slot": "required_2",
+          "kind": "requirements/global_required_addon.lua",
+          "global_addon_name": "addons/tyranids_hq_addon_2.lua",
+          "is_display_requirement": false
+        }
+      ],
+      "evidence": "pack/sources.json",
+      "trains": [
+        {
+          "slot": "squad_01",
+          "ref": "tyranids_squad_trygon"
+        },
+        {
+          "slot": "squad_02",
+          "ref": "tyranids_squad_carnifex_uber"
+        },
+        {
+          "slot": "squad_03",
+          "ref": "tyranids_squad_carnifex_tervigon"
+        }
+      ],
+      "otherSlots": []
+    },
+    {
+      "ref": "tyranids_spore_chimney",
+      "faction": "Tyranids",
+      "kind": "structure",
+      "name": "Spore Chimney",
+      "alias": false,
+      "price": {
+        "requisition": 90.0,
+        "power": 0.0
+      },
+      "time": 30.0,
+      "hp": 3200.0,
+      "armour": "type_armour/tp_building_low.lua",
+      "stage": "source",
+      "id": "ebps/races/tyranids/structures/tyranids_spore_chimney.lua",
+      "entity": "ebps/races/tyranids/structures/tyranids_spore_chimney.lua",
+      "source": "ebps/races/tyranids/structures/tyranids_spore_chimney.rgd",
+      "sha": "2ce8c758ef05d8ee9fb9cc6eab9e1422d22fca14df1e9f491f4ccad583d03540",
+      "entitySha": "2ce8c758ef05d8ee9fb9cc6eab9e1422d22fca14df1e9f491f4ccad583d03540",
+      "requirements": [],
+      "evidence": "pack/sources.json",
+      "trains": [],
+      "otherSlots": []
+    },
+    {
+      "ref": "tyranids_turret",
+      "faction": "Tyranids",
+      "kind": "structure",
+      "name": "Turret",
+      "alias": true,
+      "price": {
+        "requisition": 60.0,
+        "power": 90.0
+      },
+      "time": 38.0,
+      "hp": 1500.0,
+      "armour": "type_armour/tp_building_low.lua",
+      "stage": "source",
+      "id": "ebps/races/tyranids/structures/tyranids_turret.lua",
+      "entity": "ebps/races/tyranids/structures/tyranids_turret.lua",
+      "source": "ebps/races/tyranids/structures/tyranids_turret.rgd",
+      "sha": "5f9a9312d78b0670881052c462338f8e3c160d1f012a7b51c8350384161fc082",
+      "entitySha": "5f9a9312d78b0670881052c462338f8e3c160d1f012a7b51c8350384161fc082",
+      "requirements": [
+        {
+          "slot": "required_1",
+          "kind": "requirements/required_structure_either.lua",
+          "structure_name_either": "ebps/races/tyranids/structures/tyranids_warrior_hive.lua",
+          "is_display_requirement": false,
+          "structure_name_or": "ebps/races/tyranids/structures/tyranids_biomorph_hive.lua"
+        },
+        {
+          "slot": "required_4",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        }
+      ],
+      "evidence": "pack/sources.json",
+      "trains": [
+        {
+          "slot": "squad_01",
+          "ref": "tyranids_squad_spore_cluster_spam"
+        }
+      ],
+      "otherSlots": []
+    },
+    {
+      "ref": "tyranids_turret_bioacid",
+      "faction": "Tyranids",
+      "kind": "structure",
+      "name": "Bio Acid Hive Node",
+      "alias": false,
+      "price": {
+        "requisition": 140.0,
+        "power": 660.0
+      },
+      "time": 190.0,
+      "hp": 7400.0,
+      "armour": "type_armour/tp_building_low.lua",
+      "stage": "source",
+      "id": "ebps/races/tyranids/structures/tyranids_turret_bioacid.lua",
+      "entity": "ebps/races/tyranids/structures/tyranids_turret_bioacid.lua",
+      "source": "ebps/races/tyranids/structures/tyranids_turret_bioacid.rgd",
+      "sha": "d6554a400a11eb2bb6dde87820ba153c014d1775759a33b9d41fc32b466cabbf",
+      "entitySha": "d6554a400a11eb2bb6dde87820ba153c014d1775759a33b9d41fc32b466cabbf",
+      "requirements": [
+        {
+          "slot": "required_1",
+          "kind": "requirements/required_research.lua",
+          "research_must_not_be_complete": false,
+          "hide_the_button_when_failed": false,
+          "research_name": "research/tyranids_arrival3_research.lua",
+          "is_display_requirement": false
+        },
+        {
+          "slot": "required_10",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        },
+        {
+          "slot": "required_2",
+          "kind": "requirements/required_structure_either.lua",
+          "structure_name_either": "ebps/races/tyranids/structures/tyranids_gaunt_hive.lua",
+          "is_display_requirement": false,
+          "structure_name_or": "ebps/races/tyranids/structures/tyranids_biomorph_hive.lua"
+        }
+      ],
+      "evidence": "pack/sources.json",
+      "trains": [
+        {
+          "slot": "squad_01",
+          "ref": "tyranids_squad_spore_cluster_spam"
+        }
+      ],
+      "otherSlots": []
+    },
+    {
+      "ref": "tyranids_turret_bioacid_cap",
+      "faction": "Tyranids",
+      "kind": "structure",
+      "name": "Bio Acid Hive Node",
+      "alias": false,
+      "price": {
+        "requisition": 140.0,
+        "power": 660.0
+      },
+      "time": 190.0,
+      "hp": 7400.0,
+      "armour": "type_armour/tp_building_low.lua",
+      "stage": "source",
+      "id": "ebps/races/tyranids/structures/tyranids_turret_bioacid_cap.lua",
+      "entity": "ebps/races/tyranids/structures/tyranids_turret_bioacid_cap.lua",
+      "source": "ebps/races/tyranids/structures/tyranids_turret_bioacid_cap.rgd",
+      "sha": "7aaaca4929e0475136cfd26b33d0121d71c72643850b5a8e59456f9a25d0716d",
+      "entitySha": "7aaaca4929e0475136cfd26b33d0121d71c72643850b5a8e59456f9a25d0716d",
+      "requirements": [
+        {
+          "slot": "required_1",
+          "kind": "requirements/required_research.lua",
+          "research_must_not_be_complete": false,
+          "hide_the_button_when_failed": false,
+          "research_name": "research/tyranids_arrival3_research.lua",
+          "is_display_requirement": false
+        },
+        {
+          "slot": "required_10",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        },
+        {
+          "slot": "required_2",
+          "kind": "requirements/required_structure_either.lua",
+          "structure_name_either": "ebps/races/tyranids/structures/tyranids_gaunt_hive.lua",
+          "is_display_requirement": false,
+          "structure_name_or": "ebps/races/tyranids/structures/tyranids_biomorph_hive.lua"
+        },
+        {
+          "slot": "required_3",
+          "kind": "requirements/required_structure_ratio.lua",
+          "required_structure_count": 1.0,
+          "required_structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": false,
+          "this_structure_count": 3.0
+        }
+      ],
+      "evidence": "pack/sources.json",
+      "trains": [
+        {
+          "slot": "squad_01",
+          "ref": "tyranids_squad_spore_cluster_spam"
+        }
+      ],
+      "otherSlots": []
+    },
+    {
+      "ref": "tyranids_turret_cap",
+      "faction": "Tyranids",
+      "kind": "structure",
+      "name": "Turret cap variant",
+      "alias": true,
+      "price": {
+        "requisition": 60.0,
+        "power": 90.0
+      },
+      "time": 38.0,
+      "hp": 1500.0,
+      "armour": "type_armour/tp_building_low.lua",
+      "stage": "source",
+      "id": "ebps/races/tyranids/structures/tyranids_turret_cap.lua",
+      "entity": "ebps/races/tyranids/structures/tyranids_turret_cap.lua",
+      "source": "ebps/races/tyranids/structures/tyranids_turret_cap.rgd",
+      "sha": "d0d032abffb390eb6f7daf92cb8aec7e62e66ee2d5fa28a18fe051166aee96e3",
+      "entitySha": "d0d032abffb390eb6f7daf92cb8aec7e62e66ee2d5fa28a18fe051166aee96e3",
+      "requirements": [
+        {
+          "slot": "required_1",
+          "kind": "requirements/required_structure_either.lua",
+          "structure_name_either": "ebps/races/tyranids/structures/tyranids_warrior_hive.lua",
+          "is_display_requirement": false,
+          "structure_name_or": "ebps/races/tyranids/structures/tyranids_biomorph_hive.lua"
+        },
+        {
+          "slot": "required_2",
+          "kind": "requirements/required_structure_ratio.lua",
+          "required_structure_count": 1.0,
+          "required_structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": false,
+          "this_structure_count": 6.0
+        },
+        {
+          "slot": "required_4",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        }
+      ],
+      "evidence": "pack/sources.json",
+      "trains": [
+        {
+          "slot": "squad_01",
+          "ref": "tyranids_squad_spore_cluster_spam"
+        }
+      ],
+      "otherSlots": []
+    },
+    {
+      "ref": "warrior_hive",
+      "faction": "Tyranids",
+      "kind": "structure",
+      "name": "Brood Hive",
+      "alias": false,
+      "price": {
+        "requisition": 180.0,
+        "power": 0.0
+      },
+      "time": 35.0,
+      "hp": 2500.0,
+      "armour": "type_armour/tp_building_med.lua",
+      "stage": "model",
+      "id": "ebps/races/tyranids/structures/tyranids_warrior_hive.lua",
+      "entity": "ebps/races/tyranids/structures/tyranids_warrior_hive.lua",
+      "source": "ebps/races/tyranids/structures/tyranids_warrior_hive.rgd",
+      "sha": "51bd9a29e84218e5d3c25b1f427b4e5823254e51ed9ee823c9904dfde8220801",
+      "entitySha": "51bd9a29e84218e5d3c25b1f427b4e5823254e51ed9ee823c9904dfde8220801",
+      "requirements": [
+        {
+          "slot": "required_10",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        }
+      ],
+      "evidence": "pack/sources.json",
+      "group": "Facilities",
+      "host": null,
+      "modelHash": "aefc86b30c07e4d96a222ca02085d30b410d656f03447c85273ca1be2d33a049",
+      "image": "docs/buildings/warrior_hive.png",
+      "imageHash": "b24038110def20bc6df4107efbb1bdc9fcef7d9f12e16819ace5169f17b5d68d",
+      "trains": [
+        {
+          "slot": "squad_01",
+          "ref": "Lictor"
+        },
+        {
+          "slot": "squad_02",
+          "ref": "Ravener"
+        },
+        {
+          "slot": "squad_03",
+          "ref": "Warrior"
+        },
+        {
+          "slot": "squad_04",
+          "ref": "Biovore"
+        },
+        {
+          "slot": "squad_05",
+          "ref": "Genestealer"
+        },
+        {
+          "slot": "squad_06",
+          "ref": "Zoanthrope"
+        },
+        {
+          "slot": "squad_07",
+          "ref": "tyranids_squad_broodlord"
+        },
+        {
+          "slot": "squad_08",
+          "ref": "tyranids_squad_lictor_alpha"
+        }
+      ],
+      "otherSlots": [],
+      "open": "docs/buildings/warrior_hive.png"
+    },
+    {
+      "ref": "xeno_hive",
+      "faction": "Tyranids",
+      "kind": "structure",
+      "name": "Manipulator Hive",
+      "alias": false,
+      "price": {
+        "requisition": 290.0,
+        "power": 0.0
+      },
+      "time": 60.0,
+      "hp": 2500.0,
+      "armour": "type_armour/tp_building_med.lua",
+      "stage": "model",
+      "id": "ebps/races/tyranids/structures/tyranids_xeno_hive.lua",
+      "entity": "ebps/races/tyranids/structures/tyranids_xeno_hive.lua",
+      "source": "ebps/races/tyranids/structures/tyranids_xeno_hive.rgd",
+      "sha": "1a8b793a731daf8e142399656a73f95605f22d70689d9cdf303360521969226b",
+      "entitySha": "1a8b793a731daf8e142399656a73f95605f22d70689d9cdf303360521969226b",
+      "requirements": [
+        {
+          "slot": "required_4",
+          "kind": "requirements/global_required_addon.lua",
+          "global_addon_name": "addons/tyranids_hq_addon_2.lua",
+          "is_display_requirement": false
+        },
+        {
+          "slot": "required_5",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        }
+      ],
+      "evidence": "pack/sources.json",
+      "group": "Facilities",
+      "host": null,
+      "modelHash": "150f282e1bafce0a4de2706c4f7ab87ac5dde2aec5a1a9a31581ea9f59e7a884",
+      "image": "docs/buildings/xeno_hive.png",
+      "imageHash": "8a6cd5134d958d0f95fba7599808be72262c361526ae568666dd7c4a8d62a998",
+      "trains": [
+        {
+          "slot": "squad_02",
+          "ref": "tyranids_squad_woth"
+        }
+      ],
+      "otherSlots": [],
+      "open": "docs/buildings/xeno_hive.png"
+    }
+  ]
+}

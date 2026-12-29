@@ -1,0 +1,810 @@
+{
+  "march": {
+    "frames": 48804,
+    "selected": [
+      "Wraithlord",
+      "DarkReaper",
+      "FireDragon",
+      "Farseer",
+      "Autarch",
+      "Ravener",
+      "Zoanthrope"
+    ],
+    "denied": 7
+  },
+  "armament": {
+    "steps": 8964,
+    "switches": 64,
+    "neutral": 411,
+    "refused": 3,
+    "scope": "Runtime choice only. Renderer calls require Unity."
+  },
+  "actors": [
+    {
+      "Unit": "unit_eld_bonesinger",
+      "Key": "Bonesinger",
+      "checkedSteps": 5976,
+      "states": [
+        "Build",
+        "Idle0",
+        "Melee",
+        "Move"
+      ],
+      "loops": [
+        {
+          "target": "Move",
+          "sourceJointGap": 0.03906683,
+          "crossingJointStep": 0.00041385583
+        },
+        {
+          "target": "Build",
+          "sourceJointGap": 1.8956664e-05,
+          "crossingJointStep": 3.9069015e-05
+        },
+        {
+          "target": "Melee",
+          "sourceJointGap": 0.00012937418,
+          "crossingJointStep": 0.0012400877
+        }
+      ]
+    },
+    {
+      "Unit": "unit_eld_guardians",
+      "Key": "GuardianDefender",
+      "checkedSteps": 5976,
+      "states": [
+        "Attack",
+        "Idle0",
+        "Melee",
+        "Move",
+        "MoveFire"
+      ],
+      "loops": [
+        {
+          "target": "Move",
+          "sourceJointGap": 5.364418e-07,
+          "crossingJointStep": 0.00042315715
+        },
+        {
+          "target": "Melee",
+          "sourceJointGap": 2.7478e-06,
+          "crossingJointStep": 0.0019055732
+        },
+        {
+          "target": "Attack",
+          "sourceJointGap": 3.4240261e-07,
+          "crossingJointStep": 0.00017934578
+        },
+        {
+          "target": "MoveFire",
+          "sourceJointGap": 1.8560322e-06,
+          "crossingJointStep": 0.0006381652
+        }
+      ]
+    },
+    {
+      "Unit": "unit_eld_storm_guardians",
+      "Key": "StormGuardian",
+      "checkedSteps": 5976,
+      "states": [
+        "Attack",
+        "Idle0",
+        "Melee",
+        "Move",
+        "MoveFire"
+      ],
+      "loops": [
+        {
+          "target": "Move",
+          "sourceJointGap": 0.0028384775,
+          "crossingJointStep": 0.0003816495
+        },
+        {
+          "target": "Melee",
+          "sourceJointGap": 0,
+          "crossingJointStep": 0.0009767341
+        },
+        {
+          "target": "Attack",
+          "sourceJointGap": 0,
+          "crossingJointStep": 0.0002703124
+        },
+        {
+          "target": "MoveFire",
+          "sourceJointGap": 1.1406934e-06,
+          "crossingJointStep": 0.0006380676
+        }
+      ]
+    },
+    {
+      "Unit": "unit_eld_rangers",
+      "Key": "EldarRanger",
+      "checkedSteps": 5976,
+      "states": [
+        "Attack",
+        "Idle0",
+        "Melee",
+        "Move"
+      ],
+      "loops": [
+        {
+          "target": "Move",
+          "sourceJointGap": 1.3978528e-06,
+          "crossingJointStep": 0.00037659146
+        },
+        {
+          "target": "Melee",
+          "sourceJointGap": 5.623091e-07,
+          "crossingJointStep": 0.0022002375
+        },
+        {
+          "target": "Attack",
+          "sourceJointGap": 0.02265524,
+          "crossingJointStep": 0.0003244298
+        }
+      ]
+    },
+    {
+      "Unit": "unit_tyr_ripperswarm",
+      "Key": "RipperSwarm",
+      "checkedSteps": 5976,
+      "states": [
+        "Build",
+        "Idle0",
+        "Melee",
+        "Move"
+      ],
+      "loops": [
+        {
+          "target": "Move",
+          "sourceJointGap": 0.015890123,
+          "crossingJointStep": 0.00014863357
+        },
+        {
+          "target": "Build",
+          "sourceJointGap": 0.06521198,
+          "crossingJointStep": 9.1315706e-05
+        },
+        {
+          "target": "Melee",
+          "sourceJointGap": 0.071519695,
+          "crossingJointStep": 0.00045457645
+        }
+      ]
+    },
+    {
+      "Unit": "unit_tyr_spinegaunt",
+      "Key": "Spinegaunt",
+      "checkedSteps": 5976,
+      "states": [
+        "Attack",
+        "Idle0",
+        "Idle2",
+        "Melee",
+        "Move",
+        "MoveFire"
+      ],
+      "loops": [
+        {
+          "target": "Move",
+          "sourceJointGap": 2.6802033e-07,
+          "crossingJointStep": 0.0008465412
+        },
+        {
+          "target": "Melee",
+          "sourceJointGap": 3.2098083e-07,
+          "crossingJointStep": 0.00014996041
+        },
+        {
+          "target": "Attack",
+          "sourceJointGap": 0,
+          "crossingJointStep": 0.00017194974
+        },
+        {
+          "target": "MoveFire",
+          "sourceJointGap": 2.6656008e-07,
+          "crossingJointStep": 0.0008465412
+        }
+      ]
+    },
+    {
+      "Unit": "unit_tyr_termagant",
+      "Key": "TermagantUA",
+      "checkedSteps": 5976,
+      "states": [
+        "Attack",
+        "Idle0",
+        "Melee",
+        "Move",
+        "MoveFire"
+      ],
+      "loops": [
+        {
+          "target": "Move",
+          "sourceJointGap": 1.562847e-07,
+          "crossingJointStep": 0.00032105265
+        },
+        {
+          "target": "Melee",
+          "sourceJointGap": 0.24882555,
+          "crossingJointStep": 0.00010200174
+        },
+        {
+          "target": "Attack",
+          "sourceJointGap": 0,
+          "crossingJointStep": 5.503352e-07
+        },
+        {
+          "target": "MoveFire",
+          "sourceJointGap": 0.14524919,
+          "crossingJointStep": 0.00038274014
+        }
+      ]
+    },
+    {
+      "Unit": "unit_tyr_hormagaunt",
+      "Key": "HormagauntUA",
+      "checkedSteps": 5976,
+      "states": [
+        "Idle0",
+        "Melee",
+        "Move"
+      ],
+      "loops": [
+        {
+          "target": "Move",
+          "sourceJointGap": 1.1198696e-06,
+          "crossingJointStep": 0.00063286134
+        },
+        {
+          "target": "Melee",
+          "sourceJointGap": 4.549127e-07,
+          "crossingJointStep": 0.00059781846
+        }
+      ]
+    },
+    {
+      "Unit": "unit_eld_dire_avengers",
+      "Key": "DireAvenger",
+      "checkedSteps": 5976,
+      "states": [
+        "Attack",
+        "Idle0",
+        "Melee",
+        "Move",
+        "MoveFire"
+      ],
+      "loops": [
+        {
+          "target": "Move",
+          "sourceJointGap": 1.6945444e-06,
+          "crossingJointStep": 0.00042309554
+        },
+        {
+          "target": "Melee",
+          "sourceJointGap": 4.4662984e-06,
+          "crossingJointStep": 0.001953789
+        },
+        {
+          "target": "Attack",
+          "sourceJointGap": 1.6258663e-06,
+          "crossingJointStep": 0.00017979964
+        },
+        {
+          "target": "MoveFire",
+          "sourceJointGap": 0.0021307769,
+          "crossingJointStep": 0.0006377878
+        }
+      ]
+    },
+    {
+      "Unit": "unit_eld_howling_banshees",
+      "Key": "HowlingBanshee",
+      "checkedSteps": 5976,
+      "states": [
+        "Attack",
+        "Idle0",
+        "Melee",
+        "Move",
+        "MoveFire"
+      ],
+      "loops": [
+        {
+          "target": "Move",
+          "sourceJointGap": 2.9615472e-07,
+          "crossingJointStep": 0.0016503731
+        },
+        {
+          "target": "Melee",
+          "sourceJointGap": 2.4412109e-06,
+          "crossingJointStep": 0.0017661487
+        },
+        {
+          "target": "Attack",
+          "sourceJointGap": 7.4505806e-07,
+          "crossingJointStep": 0.00062407175
+        },
+        {
+          "target": "MoveFire",
+          "sourceJointGap": 2.9615472e-07,
+          "crossingJointStep": 0.0016503731
+        }
+      ]
+    },
+    {
+      "Unit": "unit_tyr_vectori_broodlord",
+      "Key": "BroodlordCommander",
+      "checkedSteps": 5976,
+      "states": [
+        "Idle0",
+        "Idle2",
+        "Melee",
+        "Move"
+      ],
+      "loops": [
+        {
+          "target": "Move",
+          "sourceJointGap": 0.006579649,
+          "crossingJointStep": 0.00078141113
+        },
+        {
+          "target": "Melee",
+          "sourceJointGap": 0.01503606,
+          "crossingJointStep": 0.0018090426
+        }
+      ]
+    },
+    {
+      "Unit": "unit_tyr_spore_cluster",
+      "Key": "SporeCluster",
+      "checkedSteps": 5976,
+      "states": [
+        "Idle0",
+        "Move"
+      ],
+      "loops": [
+        {
+          "target": "Move",
+          "sourceJointGap": 0,
+          "crossingJointStep": 3.317977e-05
+        }
+      ]
+    },
+    {
+      "Unit": "unit_eld_wave_serpent",
+      "Key": "WaveSerpent",
+      "checkedSteps": 5976,
+      "states": [
+        "Attack",
+        "Idle0",
+        "Move",
+        "MoveFire"
+      ],
+      "loops": [
+        {
+          "target": "Move",
+          "sourceJointGap": 3.245734e-05,
+          "crossingJointStep": 1.3930665e-05
+        },
+        {
+          "target": "Attack",
+          "sourceJointGap": 0.10471085,
+          "crossingJointStep": 7.078021e-05
+        },
+        {
+          "target": "MoveFire",
+          "sourceJointGap": 0.10471085,
+          "crossingJointStep": 7.078021e-05
+        }
+      ]
+    },
+    {
+      "Unit": "unit_eld_falcon",
+      "Key": "Falcon",
+      "checkedSteps": 5976,
+      "states": [
+        "Attack",
+        "Idle0",
+        "Move",
+        "MoveFire"
+      ],
+      "loops": [
+        {
+          "target": "Move",
+          "sourceJointGap": 3.544392e-05,
+          "crossingJointStep": 1.3693778e-05
+        },
+        {
+          "target": "Attack",
+          "sourceJointGap": 0.109494135,
+          "crossingJointStep": 2.5439176e-05
+        },
+        {
+          "target": "MoveFire",
+          "sourceJointGap": 0.109494135,
+          "crossingJointStep": 2.5439176e-05
+        }
+      ]
+    },
+    {
+      "Unit": "unit_eld_wraithlord",
+      "Key": "Wraithlord",
+      "checkedSteps": 5976,
+      "states": [
+        "Attack",
+        "Idle0",
+        "Melee",
+        "Move",
+        "MoveFire"
+      ],
+      "loops": [
+        {
+          "target": "Move",
+          "sourceJointGap": 0.02892377,
+          "crossingJointStep": 0.000661398
+        },
+        {
+          "target": "Melee",
+          "sourceJointGap": 2.3813902e-06,
+          "crossingJointStep": 0.000658987
+        },
+        {
+          "target": "Attack",
+          "sourceJointGap": 0.15773535,
+          "crossingJointStep": 2.1963806e-05
+        },
+        {
+          "target": "MoveFire",
+          "sourceJointGap": 0.02892377,
+          "crossingJointStep": 0.000661398
+        }
+      ]
+    },
+    {
+      "Unit": "unit_eld_war_walker",
+      "Key": "WarWalker",
+      "checkedSteps": 5976,
+      "states": [
+        "Attack",
+        "Idle0",
+        "Idle2",
+        "Move",
+        "MoveFire"
+      ],
+      "loops": [
+        {
+          "target": "Move",
+          "sourceJointGap": 5.9604645e-07,
+          "crossingJointStep": 0.0011930137
+        },
+        {
+          "target": "Attack",
+          "sourceJointGap": 0.086299285,
+          "crossingJointStep": 1.546462e-05
+        },
+        {
+          "target": "MoveFire",
+          "sourceJointGap": 5.9604645e-07,
+          "crossingJointStep": 0.0011930137
+        }
+      ]
+    },
+    {
+      "Unit": "unit_eld_dark_reapers",
+      "Key": "DarkReaper",
+      "checkedSteps": 5976,
+      "states": [
+        "Attack",
+        "Idle0",
+        "Melee",
+        "Move"
+      ],
+      "loops": [
+        {
+          "target": "Move",
+          "sourceJointGap": 2.6656008e-07,
+          "crossingJointStep": 0.0009816355
+        },
+        {
+          "target": "Melee",
+          "sourceJointGap": 5.6329543e-07,
+          "crossingJointStep": 0.0026491468
+        },
+        {
+          "target": "Attack",
+          "sourceJointGap": 0.0061104754,
+          "crossingJointStep": 0.00014055226
+        }
+      ]
+    },
+    {
+      "Unit": "unit_eld_fire_dragons",
+      "Key": "FireDragon",
+      "checkedSteps": 5976,
+      "states": [
+        "Attack",
+        "Idle0",
+        "Melee",
+        "Move",
+        "MoveFire"
+      ],
+      "loops": [
+        {
+          "target": "Move",
+          "sourceJointGap": 1.5910086e-07,
+          "crossingJointStep": 0.00041687704
+        },
+        {
+          "target": "Melee",
+          "sourceJointGap": 3.8628224e-07,
+          "crossingJointStep": 0.0019057298
+        },
+        {
+          "target": "Attack",
+          "sourceJointGap": 6.9526334e-07,
+          "crossingJointStep": 0.00027297135
+        },
+        {
+          "target": "MoveFire",
+          "sourceJointGap": 6.519152e-07,
+          "crossingJointStep": 0.0006511862
+        }
+      ]
+    },
+    {
+      "Unit": "unit_eld_farseer",
+      "Key": "Farseer",
+      "checkedSteps": 5976,
+      "states": [
+        "Attack",
+        "Idle0",
+        "Melee",
+        "Move",
+        "MoveFire"
+      ],
+      "loops": [
+        {
+          "target": "Move",
+          "sourceJointGap": 2.1084486e-06,
+          "crossingJointStep": 0.0005340232
+        },
+        {
+          "target": "Melee",
+          "sourceJointGap": 5.662441e-07,
+          "crossingJointStep": 0.0011420072
+        },
+        {
+          "target": "Attack",
+          "sourceJointGap": 3.1292439e-07,
+          "crossingJointStep": 0.0002848923
+        },
+        {
+          "target": "MoveFire",
+          "sourceJointGap": 2.6333455e-06,
+          "crossingJointStep": 0.0005340893
+        }
+      ]
+    },
+    {
+      "Unit": "unit_eld_autarch",
+      "Key": "Autarch",
+      "checkedSteps": 5976,
+      "states": [
+        "Attack",
+        "Idle0",
+        "Melee",
+        "Move",
+        "MoveFire"
+      ],
+      "loops": [
+        {
+          "target": "Move",
+          "sourceJointGap": 6.4196166e-07,
+          "crossingJointStep": 0.00042260683
+        },
+        {
+          "target": "Melee",
+          "sourceJointGap": 0.43898883,
+          "crossingJointStep": 0.00215834
+        },
+        {
+          "target": "Attack",
+          "sourceJointGap": 0.0056480495,
+          "crossingJointStep": 0.00010121465
+        },
+        {
+          "target": "MoveFire",
+          "sourceJointGap": 9.3533725e-07,
+          "crossingJointStep": 0.00042274647
+        }
+      ]
+    },
+    {
+      "Unit": "unit_tyr_warrior",
+      "Key": "Warrior",
+      "checkedSteps": 5976,
+      "states": [
+        "Idle0",
+        "Melee",
+        "Move"
+      ],
+      "loops": [
+        {
+          "target": "Move",
+          "sourceJointGap": 0.014879168,
+          "crossingJointStep": 8.0568265e-05
+        },
+        {
+          "target": "Melee",
+          "sourceJointGap": 1.7520116e-06,
+          "crossingJointStep": 0.00039196384
+        }
+      ]
+    },
+    {
+      "Unit": "unit_tyr_carnifex",
+      "Key": "Carnifex",
+      "checkedSteps": 5976,
+      "states": [
+        "Idle0",
+        "Melee",
+        "Move"
+      ],
+      "loops": [
+        {
+          "target": "Move",
+          "sourceJointGap": 0.015388671,
+          "crossingJointStep": 0.00016788271
+        },
+        {
+          "target": "Melee",
+          "sourceJointGap": 0.7383731,
+          "crossingJointStep": 0.000108982655
+        }
+      ]
+    },
+    {
+      "Unit": "unit_tyr_genestealers",
+      "Key": "Genestealer",
+      "checkedSteps": 5976,
+      "states": [
+        "Idle0",
+        "Idle2",
+        "Melee",
+        "Move"
+      ],
+      "loops": [
+        {
+          "target": "Move",
+          "sourceJointGap": 0.0046788026,
+          "crossingJointStep": 0.0005544106
+        },
+        {
+          "target": "Melee",
+          "sourceJointGap": 0.010692684,
+          "crossingJointStep": 0.0012847172
+        }
+      ]
+    },
+    {
+      "Unit": "unit_tyr_lictor",
+      "Key": "Lictor",
+      "checkedSteps": 5976,
+      "states": [
+        "Idle0",
+        "Melee",
+        "Move"
+      ],
+      "loops": [
+        {
+          "target": "Move",
+          "sourceJointGap": 0,
+          "crossingJointStep": 0.0021567391
+        },
+        {
+          "target": "Melee",
+          "sourceJointGap": 1.1920929e-07,
+          "crossingJointStep": 0.00016880897
+        }
+      ]
+    },
+    {
+      "Unit": "unit_tyr_hive_tyrant",
+      "Key": "HiveTyrant",
+      "checkedSteps": 5976,
+      "states": [
+        "Idle0",
+        "Melee",
+        "Move"
+      ],
+      "loops": [
+        {
+          "target": "Move",
+          "sourceJointGap": 9.902267e-07,
+          "crossingJointStep": 0.00035982853
+        },
+        {
+          "target": "Melee",
+          "sourceJointGap": 0.30162796,
+          "crossingJointStep": 0.0006979076
+        }
+      ]
+    },
+    {
+      "Unit": "unit_tyr_tyrant_guard",
+      "Key": "TyrantGuard",
+      "checkedSteps": 5976,
+      "states": [
+        "Idle0",
+        "Melee",
+        "Move"
+      ],
+      "loops": [
+        {
+          "target": "Move",
+          "sourceJointGap": 0.0038825816,
+          "crossingJointStep": 0.00050888926
+        },
+        {
+          "target": "Melee",
+          "sourceJointGap": 0.0036914384,
+          "crossingJointStep": 0.00034122614
+        }
+      ]
+    },
+    {
+      "Unit": "unit_tyr_ravener",
+      "Key": "Ravener",
+      "checkedSteps": 5976,
+      "states": [
+        "Idle0",
+        "Idle2",
+        "Melee",
+        "Move"
+      ],
+      "loops": [
+        {
+          "target": "Move",
+          "sourceJointGap": 8.4293696e-08,
+          "crossingJointStep": 2.0814681e-05
+        },
+        {
+          "target": "Melee",
+          "sourceJointGap": 8.2590617e-07,
+          "crossingJointStep": 9.441403e-05
+        }
+      ]
+    },
+    {
+      "Unit": "unit_tyr_zoanthropes",
+      "Key": "Zoanthrope",
+      "checkedSteps": 5976,
+      "states": [
+        "Attack",
+        "Idle0",
+        "Melee",
+        "Move"
+      ],
+      "loops": [
+        {
+          "target": "Move",
+          "sourceJointGap": 6.7434956e-07,
+          "crossingJointStep": 9.934728e-06
+        },
+        {
+          "target": "Melee",
+          "sourceJointGap": 6.4196166e-07,
+          "crossingJointStep": 0.00012670294
+        },
+        {
+          "target": "Attack",
+          "sourceJointGap": 5.9604645e-08,
+          "crossingJointStep": 2.5808279e-06
+        }
+      ]
+    }
+  ],
+  "passed": 335166,
+  "expectedFailures": 308,
+  "scope": "Offline C# playback against shipped mesh companion inputs, no Unity load"
+}

@@ -1,0 +1,4208 @@
+{
+  "squads": [
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_biovores.lua",
+      "source": "sbps/races/tyranids/tyranids_squad_biovores.rgd",
+      "editor_source": "sbps/races/tyranids/tyranids_squad_biovores.lua",
+      "entities": [
+        "ebps/races/tyranids/troops/tyranids_biovores.lua"
+      ],
+      "unit_min": 2,
+      "unit_max": 3,
+      "cost": {
+        "requisition": 400.0,
+        "power": 100.0
+      },
+      "build_time": 40.0,
+      "support_cap_usage": 3.0,
+      "squad_cap_usage": 0.0,
+      "requirements": [
+        {
+          "slot": "required_10",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        },
+        {
+          "slot": "required_3",
+          "kind": "requirements/global_required_addon.lua",
+          "global_addon_name": "addons/tyranids_hq_addon_2.lua",
+          "is_display_requirement": false
+        }
+      ],
+      "leaders": [],
+      "max_leaders": 0,
+      "can_upgrade": true,
+      "max_upgrades": 2.0,
+      "morale": {},
+      "reinforce": {
+        "cost": {
+          "requisition": 200.0,
+          "power": 50.0
+        },
+        "build_time": 20.0,
+        "combat_multiplier": 2.0
+      },
+      "name_id": "$16026120",
+      "name": "Biovores",
+      "broken": [],
+      "capture_rate": null
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_broodlord.lua",
+      "source": "sbps/races/tyranids/tyranids_squad_broodlord.rgd",
+      "editor_source": "sbps/races/tyranids/tyranids_squad_broodlord.lua",
+      "entities": [
+        "ebps/races/tyranids/troops/tyranids_broodlord.lua"
+      ],
+      "unit_min": 3,
+      "unit_max": 8,
+      "cost": {
+        "requisition": 660.0,
+        "power": 0.0
+      },
+      "build_time": 72.0,
+      "support_cap_usage": 0.0,
+      "squad_cap_usage": 6.0,
+      "requirements": [
+        {
+          "slot": "required_10",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        },
+        {
+          "slot": "required_2",
+          "kind": "requirements/required_research.lua",
+          "research_must_not_be_complete": false,
+          "hide_the_button_when_failed": false,
+          "research_name": "research/tyranids_assimilation_research.lua",
+          "is_display_requirement": false
+        },
+        {
+          "slot": "required_3",
+          "kind": "requirements/global_required_addon.lua",
+          "global_addon_name": "addons/tyranids_hq_addon_2.lua",
+          "is_display_requirement": false
+        }
+      ],
+      "leaders": [],
+      "max_leaders": 0,
+      "can_upgrade": false,
+      "max_upgrades": 0.0,
+      "morale": {},
+      "reinforce": {
+        "cost": {
+          "requisition": 220.0,
+          "power": 0.0
+        },
+        "build_time": 18.0,
+        "combat_multiplier": 1.3300000429153442
+      },
+      "name_id": "$16026130",
+      "name": "Broodlord",
+      "broken": [],
+      "capture_rate": null
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_broodlord_commander.lua",
+      "source": "sbps/races/tyranids/tyranids_squad_broodlord_commander.rgd",
+      "editor_source": "sbps/races/tyranids/tyranids_squad_broodlord_commander.lua",
+      "entities": [
+        "ebps/races/tyranids/troops/tyranids_broodlord_commander.lua"
+      ],
+      "unit_min": 1,
+      "unit_max": 1,
+      "cost": {
+        "requisition": 300.0,
+        "power": 0.0
+      },
+      "build_time": 62.0,
+      "support_cap_usage": 0.0,
+      "squad_cap_usage": 0.0,
+      "requirements": [
+        {
+          "slot": "required_1",
+          "kind": "requirements/required_squad_cap.lua",
+          "max_squad_cap": 1.0,
+          "is_display_requirement": false
+        },
+        {
+          "slot": "required_10",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        }
+      ],
+      "leaders": [],
+      "max_leaders": 0,
+      "can_upgrade": false,
+      "max_upgrades": 0,
+      "morale": {},
+      "reinforce": null,
+      "name_id": "$16026145",
+      "name": "Vectori Broodlord",
+      "broken": [],
+      "capture_rate": null
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_carnifex.lua",
+      "source": "sbps/races/tyranids/tyranids_squad_carnifex.rgd",
+      "editor_source": "sbps/races/tyranids/tyranids_squad_carnifex.lua",
+      "entities": [
+        "ebps/races/tyranids/troops/tyranids_carnifex.lua"
+      ],
+      "unit_min": 1,
+      "unit_max": 1,
+      "cost": {
+        "requisition": 700.0,
+        "power": 150.0
+      },
+      "build_time": 45.0,
+      "support_cap_usage": 4.0,
+      "squad_cap_usage": 0.0,
+      "requirements": [
+        {
+          "slot": "required_1",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_carnifex_hive.lua",
+          "is_display_requirement": false
+        },
+        {
+          "slot": "required_10",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        },
+        {
+          "slot": "required_2",
+          "kind": "requirements/required_research.lua",
+          "research_must_not_be_complete": false,
+          "hide_the_button_when_failed": false,
+          "research_name": "research/tyranids_arrival3_research.lua",
+          "is_display_requirement": false
+        }
+      ],
+      "leaders": [],
+      "max_leaders": 0,
+      "can_upgrade": true,
+      "max_upgrades": 1.0,
+      "morale": {},
+      "reinforce": {
+        "cost": {
+          "requisition": 0.0,
+          "power": 0.0
+        },
+        "build_time": 0.0,
+        "combat_multiplier": 2.0
+      },
+      "name_id": "$16026100",
+      "name": "Carnifex",
+      "broken": [],
+      "capture_rate": null
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_carnifex_khazi.lua",
+      "source": "sbps/races/tyranids/tyranids_squad_carnifex_khazi.rgd",
+      "editor_source": "sbps/races/tyranids/tyranids_squad_carnifex_khazi.lua",
+      "entities": [
+        "ebps/races/tyranids/troops/tyranids_carnifex_khazi.lua"
+      ],
+      "unit_min": 1,
+      "unit_max": 1,
+      "cost": {
+        "requisition": 325.0,
+        "power": 0.0
+      },
+      "build_time": 25.0,
+      "support_cap_usage": 2.0,
+      "squad_cap_usage": 0.0,
+      "requirements": [
+        {
+          "slot": "required_10",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        },
+        {
+          "slot": "required_2",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_carnifex_hive.lua",
+          "is_display_requirement": false
+        }
+      ],
+      "leaders": [],
+      "max_leaders": 0,
+      "can_upgrade": true,
+      "max_upgrades": 1.0,
+      "morale": {},
+      "reinforce": {
+        "cost": {
+          "requisition": 0.0,
+          "power": 0.0
+        },
+        "build_time": 0.0,
+        "combat_multiplier": 2.0
+      },
+      "name_id": "$16026150",
+      "name": "Hellfex (Carnifex)",
+      "broken": [],
+      "capture_rate": null
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_carnifex_skiller.lua",
+      "source": "sbps/races/tyranids/tyranids_squad_carnifex_skiller.rgd",
+      "editor_source": "sbps/races/tyranids/tyranids_squad_carnifex_skiller.lua",
+      "entities": [
+        "ebps/races/tyranids/troops/tyranids_carnifex_skiller.lua"
+      ],
+      "unit_min": 1,
+      "unit_max": 1,
+      "cost": {
+        "requisition": 325.0,
+        "power": 0.0
+      },
+      "build_time": 25.0,
+      "support_cap_usage": 2.0,
+      "squad_cap_usage": 0.0,
+      "requirements": [
+        {
+          "slot": "required_10",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        },
+        {
+          "slot": "required_2",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_carnifex_hive.lua",
+          "is_display_requirement": false
+        }
+      ],
+      "leaders": [],
+      "max_leaders": 0,
+      "can_upgrade": false,
+      "max_upgrades": 0,
+      "morale": {},
+      "reinforce": null,
+      "name_id": "$16026210",
+      "name": "Screamer Killer (Carnifex)",
+      "broken": [],
+      "capture_rate": null
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_carnifex_tervigon.lua",
+      "source": "sbps/races/tyranids/tyranids_squad_carnifex_tervigon.rgd",
+      "editor_source": "sbps/races/tyranids/tyranids_squad_carnifex_tervigon.lua",
+      "entities": [
+        "ebps/races/tyranids/troops/tyranids_carnifex_tervigon.lua"
+      ],
+      "unit_min": 1,
+      "unit_max": 1,
+      "cost": {
+        "requisition": 1100.0,
+        "power": 0.0
+      },
+      "build_time": 60.0,
+      "support_cap_usage": 0.0,
+      "squad_cap_usage": 0.0,
+      "requirements": [
+        {
+          "slot": "required_2",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_relic_hive.lua",
+          "is_display_requirement": true
+        },
+        {
+          "slot": "required_3",
+          "kind": "requirements/required_research.lua",
+          "research_must_not_be_complete": false,
+          "hide_the_button_when_failed": false,
+          "research_name": "research/tyranids_arrival3_research.lua",
+          "is_display_requirement": false
+        }
+      ],
+      "leaders": [],
+      "max_leaders": 0,
+      "can_upgrade": false,
+      "max_upgrades": 0,
+      "morale": {},
+      "reinforce": null,
+      "name_id": "$16026234",
+      "name": "Tervigon (Carnifex)",
+      "broken": [],
+      "capture_rate": null
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_carnifex_uber.lua",
+      "source": "sbps/races/tyranids/tyranids_squad_carnifex_uber.rgd",
+      "editor_source": "sbps/races/tyranids/tyranids_squad_carnifex_uber.lua",
+      "entities": [
+        "ebps/races/tyranids/troops/tyranids_carnifex_uber.lua"
+      ],
+      "unit_min": 1,
+      "unit_max": 1,
+      "cost": {
+        "requisition": 1250.0,
+        "power": 0.0
+      },
+      "build_time": 60.0,
+      "support_cap_usage": 0.0,
+      "squad_cap_usage": 0.0,
+      "requirements": [
+        {
+          "slot": "required_2",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_relic_hive.lua",
+          "is_display_requirement": true
+        },
+        {
+          "slot": "required_3",
+          "kind": "requirements/required_research.lua",
+          "research_must_not_be_complete": false,
+          "hide_the_button_when_failed": false,
+          "research_name": "research/tyranids_arrival3_research.lua",
+          "is_display_requirement": false
+        }
+      ],
+      "leaders": [],
+      "max_leaders": 0,
+      "can_upgrade": true,
+      "max_upgrades": 1.0,
+      "morale": {},
+      "reinforce": {
+        "cost": {
+          "requisition": 0.0,
+          "power": 0.0
+        },
+        "build_time": 0.0,
+        "combat_multiplier": 2.0
+      },
+      "name_id": "$16026202",
+      "name": "Uberfex (Carnifex)",
+      "broken": [],
+      "capture_rate": null
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_gargoyle.lua",
+      "source": "sbps/races/tyranids/tyranids_squad_gargoyle.rgd",
+      "editor_source": "sbps/races/tyranids/tyranids_squad_gargoyle.lua",
+      "entities": [
+        "ebps/races/tyranids/troops/tyranids_gargoyle.lua"
+      ],
+      "unit_min": 5,
+      "unit_max": 12,
+      "cost": {
+        "requisition": 225.0,
+        "power": 0.0
+      },
+      "build_time": 20.0,
+      "support_cap_usage": 0.0,
+      "squad_cap_usage": 2.0,
+      "requirements": [
+        {
+          "slot": "required_1",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_gaunt_hive.lua",
+          "is_display_requirement": false
+        },
+        {
+          "slot": "required_10",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        },
+        {
+          "slot": "required_2",
+          "kind": "requirements/global_required_addon.lua",
+          "global_addon_name": "addons/tyranids_hq_addon_1.lua",
+          "is_display_requirement": false
+        }
+      ],
+      "leaders": [],
+      "max_leaders": 0,
+      "can_upgrade": false,
+      "max_upgrades": 0.0,
+      "morale": {},
+      "reinforce": {
+        "cost": {
+          "requisition": 45.0,
+          "power": 0.0
+        },
+        "build_time": 4.0,
+        "combat_multiplier": 2.0
+      },
+      "name_id": "$16026222",
+      "name": "Gargoyles",
+      "broken": [],
+      "capture_rate": null
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_genestealer.lua",
+      "source": "sbps/races/tyranids/tyranids_squad_genestealer.rgd",
+      "editor_source": "sbps/races/tyranids/tyranids_squad_genestealer.lua",
+      "entities": [
+        "ebps/races/tyranids/troops/tyranids_genestealer.lua"
+      ],
+      "unit_min": 4,
+      "unit_max": 6,
+      "cost": {
+        "requisition": 300.0,
+        "power": 80.0
+      },
+      "build_time": 44.0,
+      "support_cap_usage": 0.0,
+      "squad_cap_usage": 3.0,
+      "requirements": [
+        {
+          "slot": "required_10",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        },
+        {
+          "slot": "required_3",
+          "kind": "requirements/global_required_addon.lua",
+          "global_addon_name": "addons/tyranids_hq_addon_2.lua",
+          "is_display_requirement": false
+        }
+      ],
+      "leaders": [],
+      "max_leaders": 0,
+      "can_upgrade": false,
+      "max_upgrades": 0.0,
+      "morale": {},
+      "reinforce": {
+        "cost": {
+          "requisition": 80.0,
+          "power": 20.0
+        },
+        "build_time": 8.0,
+        "combat_multiplier": 2.0
+      },
+      "name_id": "$16026040",
+      "name": "Genestealers",
+      "broken": [],
+      "capture_rate": 0.6299999952316284
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_hierophant.lua",
+      "source": "sbps/races/tyranids/tyranids_squad_hierophant.rgd",
+      "editor_source": "sbps/races/tyranids/tyranids_squad_hierophant.lua",
+      "entities": [
+        "ebps/races/tyranids/troops/tyranids_hierophant.lua"
+      ],
+      "unit_min": 1,
+      "unit_max": 1,
+      "cost": {
+        "requisition": 1800.0,
+        "power": 5800.0
+      },
+      "build_time": 200.0,
+      "support_cap_usage": 0.0,
+      "squad_cap_usage": 0.0,
+      "requirements": [
+        {
+          "slot": "required_10",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        },
+        {
+          "slot": "required_7",
+          "kind": "requirements/global_required_addon.lua",
+          "global_addon_name": "addons/tyranids_hq_addon_2.lua",
+          "is_display_requirement": false
+        },
+        {
+          "slot": "required_8",
+          "kind": "requirements/required_research.lua",
+          "research_must_not_be_complete": false,
+          "hide_the_button_when_failed": false,
+          "research_name": "research/tyranids_assimilation_research.lua",
+          "is_display_requirement": false
+        },
+        {
+          "slot": "required_9",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_biotitan_hive.lua",
+          "is_display_requirement": false
+        }
+      ],
+      "leaders": [],
+      "max_leaders": 0,
+      "can_upgrade": true,
+      "max_upgrades": 1.0,
+      "morale": {},
+      "reinforce": {
+        "cost": {
+          "requisition": 0.0,
+          "power": 0.0
+        },
+        "build_time": 0.0,
+        "combat_multiplier": 2.0
+      },
+      "name_id": "$16026217",
+      "name": "Hierophant Bio Titan",
+      "broken": [],
+      "capture_rate": null
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_hive_tyrant.lua",
+      "source": "sbps/races/tyranids/tyranids_squad_hive_tyrant.rgd",
+      "editor_source": "sbps/races/tyranids/tyranids_squad_hive_tyrant.lua",
+      "entities": [
+        "ebps/races/tyranids/troops/tyranids_hive_tyrant.lua"
+      ],
+      "unit_min": 1,
+      "unit_max": 1,
+      "cost": {
+        "requisition": 380.0,
+        "power": 0.0
+      },
+      "build_time": 75.0,
+      "support_cap_usage": 0.0,
+      "squad_cap_usage": 0.0,
+      "requirements": [
+        {
+          "slot": "required_1",
+          "kind": "requirements/required_squad_cap.lua",
+          "max_squad_cap": 1.0,
+          "is_display_requirement": false
+        },
+        {
+          "slot": "required_10",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        },
+        {
+          "slot": "required_2",
+          "kind": "requirements/local_required_addon.lua",
+          "is_display_requirement": false,
+          "replace_when_done": false,
+          "addon_name": "addons/tyranids_hq_addon_1.lua"
+        }
+      ],
+      "leaders": [],
+      "max_leaders": 0,
+      "can_upgrade": false,
+      "max_upgrades": 0,
+      "morale": {},
+      "reinforce": null,
+      "name_id": "$16026140",
+      "name": "Hive Tyrant",
+      "broken": [],
+      "capture_rate": null
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_hormagaunt.lua",
+      "source": "sbps/races/tyranids/tyranids_squad_hormagaunt.rgd",
+      "editor_source": "sbps/races/tyranids/tyranids_squad_hormagaunt.lua",
+      "entities": [
+        "ebps/races/tyranids/troops/tyranids_hormagaunt.lua"
+      ],
+      "unit_min": 6,
+      "unit_max": 10,
+      "cost": {
+        "requisition": 180.0,
+        "power": 0.0
+      },
+      "build_time": 12.0,
+      "support_cap_usage": 0.0,
+      "squad_cap_usage": 2.0,
+      "requirements": [
+        {
+          "slot": "required_1",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_gaunt_hive.lua",
+          "is_display_requirement": false
+        },
+        {
+          "slot": "required_10",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        }
+      ],
+      "leaders": [],
+      "max_leaders": 0,
+      "can_upgrade": false,
+      "max_upgrades": 0.0,
+      "morale": {
+        "rate_per_second": 0.0,
+        "default": 500.0,
+        "rate_num_seconds_no_combat": 0.0,
+        "broken_min_time": 0.0,
+        "morale_armour": 0.5,
+        "broken_min_morale": 50.0,
+        "max": 500.0
+      },
+      "reinforce": {
+        "cost": {
+          "requisition": 20.0,
+          "power": 0.0
+        },
+        "build_time": 1.5,
+        "combat_multiplier": 1.5
+      },
+      "name_id": "$16026030",
+      "name": "Hormagaunt",
+      "broken": [
+        {
+          "slot": "modifier_01",
+          "kind": "modifiers/lose_control.lua",
+          "value": 1.0,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+          "lifetime": null
+        },
+        {
+          "slot": "modifier_02",
+          "kind": "modifiers/max_damage_weapon_modifier.lua",
+          "value": 1.2000000476837158,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+          "lifetime": null
+        },
+        {
+          "slot": "modifier_03",
+          "kind": "modifiers/min_damage_weapon_modifier.lua",
+          "value": 1.2000000476837158,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+          "lifetime": null
+        },
+        {
+          "slot": "modifier_04",
+          "kind": "modifiers/morale_break_event.lua",
+          "value": 1.0,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+          "lifetime": null
+        }
+      ],
+      "capture_rate": 0.6299999952316284
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_lictor.lua",
+      "source": "sbps/races/tyranids/tyranids_squad_lictor.rgd",
+      "editor_source": "sbps/races/tyranids/tyranids_squad_lictor.lua",
+      "entities": [
+        "ebps/races/tyranids/troops/tyranids_lictor.lua"
+      ],
+      "unit_min": 1,
+      "unit_max": 1,
+      "cost": {
+        "requisition": 150.0,
+        "power": 0.0
+      },
+      "build_time": 25.0,
+      "support_cap_usage": 0.0,
+      "squad_cap_usage": 1.0,
+      "requirements": [],
+      "leaders": [],
+      "max_leaders": 0,
+      "can_upgrade": false,
+      "max_upgrades": 0,
+      "morale": {},
+      "reinforce": null,
+      "name_id": "$16026065",
+      "name": "Lictor",
+      "broken": [],
+      "capture_rate": null
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_lictor_alpha.lua",
+      "source": "sbps/races/tyranids/tyranids_squad_lictor_alpha.rgd",
+      "editor_source": "sbps/races/tyranids/tyranids_squad_lictor_alpha.lua",
+      "entities": [
+        "ebps/races/tyranids/troops/tyranids_lictor_alpha.lua"
+      ],
+      "unit_min": 1,
+      "unit_max": 1,
+      "cost": {
+        "requisition": 240.0,
+        "power": 0.0
+      },
+      "build_time": 55.0,
+      "support_cap_usage": 0.0,
+      "squad_cap_usage": 0.0,
+      "requirements": [
+        {
+          "slot": "required_1",
+          "kind": "requirements/required_squad_cap.lua",
+          "max_squad_cap": 1.0,
+          "is_display_requirement": false
+        },
+        {
+          "slot": "required_10",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        },
+        {
+          "slot": "required_11",
+          "kind": "requirements/global_required_addon.lua",
+          "global_addon_name": "addons/tyranids_hq_addon_1.lua",
+          "is_display_requirement": false
+        }
+      ],
+      "leaders": [],
+      "max_leaders": 0,
+      "can_upgrade": false,
+      "max_upgrades": 0,
+      "morale": {},
+      "reinforce": null,
+      "name_id": "$16026060",
+      "name": "Lictor Alpha",
+      "broken": [],
+      "capture_rate": null
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_neuranthropes.lua",
+      "source": "sbps/races/tyranids/tyranids_squad_neuranthropes.rgd",
+      "editor_source": "sbps/races/tyranids/tyranids_squad_neuranthropes.lua",
+      "entities": [
+        "ebps/races/tyranids/troops/tyranids_neuranthrope.lua"
+      ],
+      "unit_min": 1,
+      "unit_max": 1,
+      "cost": {
+        "requisition": 260.0,
+        "power": 80.0
+      },
+      "build_time": 65.0,
+      "support_cap_usage": 0.0,
+      "squad_cap_usage": 0.0,
+      "requirements": [
+        {
+          "slot": "required_10",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        },
+        {
+          "slot": "required_11",
+          "kind": "requirements/required_cumulative_squad_cap.lua",
+          "max_cumulative_squad_cap": 3.0,
+          "is_display_requirement": false,
+          "squad_table": [
+            "sbps/races/tyranids/troops/tyranids_squad_neuranthropes.lua"
+          ]
+        },
+        {
+          "slot": "required_2",
+          "kind": "requirements/required_research.lua",
+          "research_must_not_be_complete": false,
+          "hide_the_button_when_failed": false,
+          "research_name": "research/tyranids_arrival3_research.lua",
+          "is_display_requirement": false
+        },
+        {
+          "slot": "required_3",
+          "kind": "requirements/global_required_addon.lua",
+          "global_addon_name": "addons/tyranids_hq_addon_2.lua",
+          "is_display_requirement": false
+        }
+      ],
+      "leaders": [],
+      "max_leaders": 0,
+      "can_upgrade": false,
+      "max_upgrades": 0,
+      "morale": {
+        "rate_per_second": 5.0,
+        "default": 500.0,
+        "rate_num_seconds_no_combat": 0.0,
+        "broken_min_time": 20.0,
+        "morale_armour": 0.5,
+        "broken_min_morale": 50.0,
+        "max": 500.0
+      },
+      "reinforce": null,
+      "name_id": "$16026109",
+      "name": "Neuranthrope",
+      "broken": [
+        {
+          "slot": "modifier_01",
+          "kind": "modifiers/speed_maximum_modifier.lua",
+          "value": 0.8999999761581421,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+          "lifetime": null
+        },
+        {
+          "slot": "modifier_02",
+          "kind": "modifiers/accuracy_weapon_modifier.lua",
+          "value": 1.100000023841858,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+          "lifetime": null
+        },
+        {
+          "slot": "modifier_03",
+          "kind": "modifiers/health_meleedamage_received_modifier.lua",
+          "value": 1.75,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+          "lifetime": null
+        },
+        {
+          "slot": "modifier_04",
+          "kind": "modifiers/ability_word_of_the_emperor_event.lua",
+          "value": 1.0,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+          "lifetime": null
+        },
+        {
+          "slot": "modifier_05",
+          "kind": "modifiers/ability_energy_field_event.lua",
+          "value": -1.0,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+          "lifetime": null
+        },
+        {
+          "slot": "modifier_06",
+          "kind": "modifiers/enable_health_damage.lua",
+          "value": 1.0,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+          "lifetime": null
+        },
+        {
+          "slot": "modifier_07",
+          "kind": "modifiers/morale_meleedamage_received_modifier.lua",
+          "value": 0.0,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+          "lifetime": null
+        },
+        {
+          "slot": "modifier_08",
+          "kind": "modifiers/morale_rangeddamage_received_modifier.lua",
+          "value": 0.0,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+          "lifetime": null
+        },
+        {
+          "slot": "modifier_09",
+          "kind": "modifiers/morale_otherdamage_received_modifier.lua",
+          "value": 0.0,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+          "lifetime": null
+        }
+      ],
+      "capture_rate": null
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_ravener.lua",
+      "source": "sbps/races/tyranids/tyranids_squad_ravener.rgd",
+      "editor_source": "sbps/races/tyranids/tyranids_squad_ravener.lua",
+      "entities": [
+        "ebps/races/tyranids/troops/tyranids_ravener.lua"
+      ],
+      "unit_min": 4,
+      "unit_max": 7,
+      "cost": {
+        "requisition": 180.0,
+        "power": 0.0
+      },
+      "build_time": 28.0,
+      "support_cap_usage": 0.0,
+      "squad_cap_usage": 2.0,
+      "requirements": [
+        {
+          "slot": "required_1",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_warrior_hive.lua",
+          "is_display_requirement": false
+        },
+        {
+          "slot": "required_10",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        }
+      ],
+      "leaders": [],
+      "max_leaders": 0,
+      "can_upgrade": true,
+      "max_upgrades": 2.0,
+      "morale": {},
+      "reinforce": {
+        "cost": {
+          "requisition": 50.0,
+          "power": 0.0
+        },
+        "build_time": 5.0,
+        "combat_multiplier": 2.0
+      },
+      "name_id": "$16026160",
+      "name": "Ravener",
+      "broken": [],
+      "capture_rate": 0.6299999952316284
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_ripperswarm.lua",
+      "source": "sbps/races/tyranids/tyranids_squad_ripperswarm.rgd",
+      "editor_source": "sbps/races/tyranids/tyranids_squad_ripperswarm.lua",
+      "entities": [
+        "ebps/races/tyranids/troops/tyranids_ripperswarm.lua"
+      ],
+      "unit_min": 1,
+      "unit_max": 5,
+      "cost": {
+        "requisition": 50.0,
+        "power": 0.0
+      },
+      "build_time": 10.0,
+      "support_cap_usage": 0.0,
+      "squad_cap_usage": 0.0,
+      "requirements": [
+        {
+          "slot": "required_1",
+          "kind": "requirements/required_cumulative_squad_cap.lua",
+          "max_cumulative_squad_cap": 8.0,
+          "is_display_requirement": false,
+          "squad_table": [
+            "sbps/races/tyranids/tyranids_squad_ripperswarm_global.lua"
+          ]
+        },
+        {
+          "slot": "required_10",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        }
+      ],
+      "leaders": [],
+      "max_leaders": 0,
+      "can_upgrade": true,
+      "max_upgrades": 0.0,
+      "morale": {},
+      "reinforce": {
+        "cost": {
+          "requisition": 0.0,
+          "power": 0.0
+        },
+        "build_time": 10.0,
+        "combat_multiplier": 2.0
+      },
+      "name_id": "$16026010",
+      "name": "Ripper Swarm",
+      "broken": [],
+      "capture_rate": null
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_spinegaunt.lua",
+      "source": "sbps/races/tyranids/tyranids_squad_spinegaunt.rgd",
+      "editor_source": "sbps/races/tyranids/tyranids_squad_spinegaunt.lua",
+      "entities": [
+        "ebps/races/tyranids/troops/tyranids_spinegaunt.lua"
+      ],
+      "unit_min": 6,
+      "unit_max": 16,
+      "cost": {
+        "requisition": 45.0,
+        "power": 0.0
+      },
+      "build_time": 18.0,
+      "support_cap_usage": 0.0,
+      "squad_cap_usage": 2.0,
+      "requirements": [
+        {
+          "slot": "required_10",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        },
+        {
+          "slot": "required_2",
+          "kind": "requirements/required_cumulative_squad_cap.lua",
+          "max_cumulative_squad_cap": 8.0,
+          "is_display_requirement": false,
+          "squad_table": [
+            "sbps/races/tyranids/tyranids_squad_gaunt_won.lua",
+            "sbps/races/tyranids/tyranids_squad_spinegaunt_max.lua"
+          ]
+        }
+      ],
+      "leaders": [],
+      "max_leaders": 0,
+      "can_upgrade": false,
+      "max_upgrades": 0.0,
+      "morale": {
+        "rate_per_second": 0.0,
+        "default": 500.0,
+        "rate_num_seconds_no_combat": 0.0,
+        "broken_min_time": 0.0,
+        "morale_armour": 0.5,
+        "broken_min_morale": 150.0,
+        "max": 500.0
+      },
+      "reinforce": {
+        "cost": {
+          "requisition": 6.0,
+          "power": 0.0
+        },
+        "build_time": 1.2000000476837158,
+        "combat_multiplier": 2.0
+      },
+      "name_id": "$16026050",
+      "name": "Spinegaunt",
+      "broken": [
+        {
+          "slot": "modifier_01",
+          "kind": "modifiers/lose_control.lua",
+          "value": 1.0,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+          "lifetime": null
+        },
+        {
+          "slot": "modifier_02",
+          "kind": "modifiers/max_damage_weapon_modifier.lua",
+          "value": 1.2000000476837158,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+          "lifetime": null
+        },
+        {
+          "slot": "modifier_03",
+          "kind": "modifiers/min_damage_weapon_modifier.lua",
+          "value": 1.2000000476837158,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+          "lifetime": null
+        },
+        {
+          "slot": "modifier_04",
+          "kind": "modifiers/morale_break_event.lua",
+          "value": 1.0,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+          "lifetime": null
+        }
+      ],
+      "capture_rate": 0.6299999952316284
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_spore_cluster.lua",
+      "source": "sbps/races/tyranids/tyranids_squad_spore_cluster.rgd",
+      "editor_source": "sbps/races/tyranids/tyranids_squad_spore_cluster.lua",
+      "entities": [
+        "ebps/races/tyranids/troops/tyranids_spore_cluster.lua"
+      ],
+      "unit_min": 6,
+      "unit_max": 12,
+      "cost": {
+        "requisition": 150.0,
+        "power": 0.0
+      },
+      "build_time": 18.0,
+      "support_cap_usage": 0.0,
+      "squad_cap_usage": 2.0,
+      "requirements": [
+        {
+          "slot": "required_1",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_gaunt_hive.lua",
+          "is_display_requirement": false
+        },
+        {
+          "slot": "required_10",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        },
+        {
+          "slot": "required_2",
+          "kind": "requirements/global_required_addon.lua",
+          "global_addon_name": "addons/tyranids_hq_addon_1.lua",
+          "is_display_requirement": false
+        }
+      ],
+      "leaders": [],
+      "max_leaders": 0,
+      "can_upgrade": false,
+      "max_upgrades": 0.0,
+      "morale": {},
+      "reinforce": {
+        "cost": {
+          "requisition": 25.0,
+          "power": 0.0
+        },
+        "build_time": 2.0,
+        "combat_multiplier": 2.0
+      },
+      "name_id": "$16026180",
+      "name": "Spore Cluster",
+      "broken": [],
+      "capture_rate": null
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_spore_cluster_spam.lua",
+      "source": "sbps/races/tyranids/tyranids_squad_spore_cluster_spam.rgd",
+      "editor_source": "sbps/races/tyranids/tyranids_squad_spore_cluster_spam.lua",
+      "entities": [
+        "ebps/races/tyranids/troops/tyranids_spore_cluster_spam.lua"
+      ],
+      "unit_min": 1,
+      "unit_max": 1,
+      "cost": {
+        "requisition": 0.0,
+        "power": 0.0
+      },
+      "build_time": 50.0,
+      "support_cap_usage": 0.0,
+      "squad_cap_usage": 0.0,
+      "requirements": [
+        {
+          "slot": "required_1",
+          "kind": "requirements/required_squad_cap.lua",
+          "max_squad_cap": 40.0,
+          "is_display_requirement": false
+        },
+        {
+          "slot": "required_2",
+          "kind": "requirements/local_required_addon.lua",
+          "is_display_requirement": false,
+          "replace_when_done": false,
+          "addon_name": "addons/tyranids_turret_production_addon.lua"
+        }
+      ],
+      "leaders": [],
+      "max_leaders": 0,
+      "can_upgrade": false,
+      "max_upgrades": 0,
+      "morale": {},
+      "reinforce": null,
+      "name_id": "$16025050",
+      "name": "",
+      "broken": [],
+      "capture_rate": null
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_swarmlord.lua",
+      "source": "sbps/races/tyranids/tyranids_squad_swarmlord.rgd",
+      "editor_source": "sbps/races/tyranids/tyranids_squad_swarmlord.lua",
+      "entities": [
+        "ebps/races/tyranids/troops/tyranids_swarmlord.lua"
+      ],
+      "unit_min": 1,
+      "unit_max": 1,
+      "cost": {
+        "requisition": 8000.0,
+        "power": 4000.0
+      },
+      "build_time": 300.0,
+      "support_cap_usage": 0.0,
+      "squad_cap_usage": 0.0,
+      "requirements": [
+        {
+          "slot": "required_1",
+          "kind": "requirements/required_squad_cap.lua",
+          "max_squad_cap": 1.0,
+          "is_display_requirement": false
+        },
+        {
+          "slot": "required_10",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        },
+        {
+          "slot": "required_2",
+          "kind": "requirements/required_research.lua",
+          "research_must_not_be_complete": false,
+          "hide_the_button_when_failed": false,
+          "research_name": "research/tyranids_apocalypse_research.lua",
+          "is_display_requirement": false
+        },
+        {
+          "slot": "required_3",
+          "kind": "requirements/required_ownership.lua",
+          "owned_count": 1.0,
+          "own_name": "relic_struct",
+          "is_display_requirement": false
+        }
+      ],
+      "leaders": [],
+      "max_leaders": 0,
+      "can_upgrade": false,
+      "max_upgrades": 0,
+      "morale": {},
+      "reinforce": null,
+      "name_id": "$16026187",
+      "name": "Swarmlord",
+      "broken": [],
+      "capture_rate": null
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_termagant.lua",
+      "source": "sbps/races/tyranids/tyranids_squad_termagant.rgd",
+      "editor_source": "sbps/races/tyranids/tyranids_squad_termagant.lua",
+      "entities": [
+        "ebps/races/tyranids/troops/tyranids_termagant.lua"
+      ],
+      "unit_min": 6,
+      "unit_max": 10,
+      "cost": {
+        "requisition": 180.0,
+        "power": 0.0
+      },
+      "build_time": 12.0,
+      "support_cap_usage": 0.0,
+      "squad_cap_usage": 2.0,
+      "requirements": [
+        {
+          "slot": "required_1",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_gaunt_hive.lua",
+          "is_display_requirement": false
+        },
+        {
+          "slot": "required_10",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        }
+      ],
+      "leaders": [],
+      "max_leaders": 0,
+      "can_upgrade": false,
+      "max_upgrades": 0.0,
+      "morale": {
+        "rate_per_second": 0.0,
+        "default": 500.0,
+        "rate_num_seconds_no_combat": 0.0,
+        "broken_min_time": 0.0,
+        "morale_armour": 0.5,
+        "broken_min_morale": 150.0,
+        "max": 500.0
+      },
+      "reinforce": {
+        "cost": {
+          "requisition": 25.0,
+          "power": 0.0
+        },
+        "build_time": 2.0,
+        "combat_multiplier": 2.0
+      },
+      "name_id": "$16026020",
+      "name": "Termagant",
+      "broken": [
+        {
+          "slot": "modifier_01",
+          "kind": "modifiers/lose_control.lua",
+          "value": 1.0,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+          "lifetime": null
+        },
+        {
+          "slot": "modifier_02",
+          "kind": "modifiers/max_damage_weapon_modifier.lua",
+          "value": 1.2000000476837158,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+          "lifetime": null
+        },
+        {
+          "slot": "modifier_03",
+          "kind": "modifiers/min_damage_weapon_modifier.lua",
+          "value": 1.2000000476837158,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+          "lifetime": null
+        },
+        {
+          "slot": "modifier_04",
+          "kind": "modifiers/morale_break_event.lua",
+          "value": 1.0,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+          "lifetime": null
+        }
+      ],
+      "capture_rate": 0.6299999952316284
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_trygon.lua",
+      "source": "sbps/races/tyranids/tyranids_squad_trygon.rgd",
+      "editor_source": "sbps/races/tyranids/tyranids_squad_trygon.lua",
+      "entities": [
+        "ebps/races/tyranids/troops/tyranids_trygon.lua"
+      ],
+      "unit_min": 1,
+      "unit_max": 1,
+      "cost": {
+        "requisition": 1000.0,
+        "power": 0.0
+      },
+      "build_time": 90.0,
+      "support_cap_usage": 0.0,
+      "squad_cap_usage": 0.0,
+      "requirements": [
+        {
+          "slot": "required_1",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_relic_hive.lua",
+          "is_display_requirement": false
+        },
+        {
+          "slot": "required_10",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        },
+        {
+          "slot": "required_2",
+          "kind": "requirements/required_research.lua",
+          "research_must_not_be_complete": false,
+          "hide_the_button_when_failed": false,
+          "research_name": "research/tyranids_arrival3_research.lua",
+          "is_display_requirement": false
+        }
+      ],
+      "leaders": [],
+      "max_leaders": 0,
+      "can_upgrade": true,
+      "max_upgrades": 1.0,
+      "morale": {},
+      "reinforce": {
+        "cost": {
+          "requisition": 0.0,
+          "power": 0.0
+        },
+        "build_time": 0.0,
+        "combat_multiplier": 2.0
+      },
+      "name_id": "$16026170",
+      "name": "Trygon",
+      "broken": [],
+      "capture_rate": null
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_tyrant_guard.lua",
+      "source": "sbps/races/tyranids/tyranids_squad_tyrant_guard.rgd",
+      "editor_source": "sbps/races/tyranids/tyranids_squad_tyrant_guard.lua",
+      "entities": [
+        "ebps/races/tyranids/troops/tyranids_tyrant_guard.lua"
+      ],
+      "unit_min": 1,
+      "unit_max": 1,
+      "cost": {
+        "requisition": 500.0,
+        "power": 0.0
+      },
+      "build_time": 45.0,
+      "support_cap_usage": 4.0,
+      "squad_cap_usage": 0.0,
+      "requirements": [
+        {
+          "slot": "required_1",
+          "kind": "requirements/global_required_addon.lua",
+          "global_addon_name": "addons/tyranids_hq_addon_2.lua",
+          "is_display_requirement": false
+        },
+        {
+          "slot": "required_10",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        },
+        {
+          "slot": "required_2",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_carnifex_hive.lua",
+          "is_display_requirement": false
+        }
+      ],
+      "leaders": [],
+      "max_leaders": 0,
+      "can_upgrade": true,
+      "max_upgrades": 1.0,
+      "morale": {},
+      "reinforce": {
+        "cost": {
+          "requisition": 220.0,
+          "power": 0.0
+        },
+        "build_time": 10.0,
+        "combat_multiplier": 2.0
+      },
+      "name_id": "$16026090",
+      "name": "Tyrant Guard",
+      "broken": [],
+      "capture_rate": null
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_warrior.lua",
+      "source": "sbps/races/tyranids/tyranids_squad_warrior.rgd",
+      "editor_source": "sbps/races/tyranids/tyranids_squad_warrior.lua",
+      "entities": [
+        "ebps/races/tyranids/troops/tyranids_warrior.lua"
+      ],
+      "unit_min": 4,
+      "unit_max": 8,
+      "cost": {
+        "requisition": 280.0,
+        "power": 0.0
+      },
+      "build_time": 32.0,
+      "support_cap_usage": 0.0,
+      "squad_cap_usage": 3.0,
+      "requirements": [
+        {
+          "slot": "required_1",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_warrior_hive.lua",
+          "is_display_requirement": false
+        },
+        {
+          "slot": "required_10",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        },
+        {
+          "slot": "required_2",
+          "kind": "requirements/global_required_addon.lua",
+          "global_addon_name": "addons/tyranids_hq_addon_1.lua",
+          "is_display_requirement": false
+        }
+      ],
+      "leaders": [
+        {
+          "slot": "leader_1",
+          "entity": "ebps/races/tyranids/troops/tyranids_warrior_hvy.lua",
+          "cost": {
+            "requisition": 80.0,
+            "power": 0.0
+          },
+          "build_time": 15.0,
+          "available": true
+        },
+        {
+          "slot": "leader_2",
+          "entity": "ebps/races/tyranids/troops/tyranids_warrior_hvy_bs.lua",
+          "cost": {
+            "requisition": 80.0,
+            "power": 0.0
+          },
+          "build_time": 15.0,
+          "available": true
+        }
+      ],
+      "max_leaders": 2.0,
+      "can_upgrade": true,
+      "max_upgrades": 4.0,
+      "morale": {},
+      "reinforce": {
+        "cost": {
+          "requisition": 80.0,
+          "power": 0.0
+        },
+        "build_time": 5.0,
+        "combat_multiplier": 2.0
+      },
+      "name_id": "$16026070",
+      "name": "Warrior",
+      "broken": [],
+      "capture_rate": 0.6299999952316284
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_woth.lua",
+      "source": "sbps/races/tyranids/tyranids_squad_woth.rgd",
+      "editor_source": "sbps/races/tyranids/tyranids_squad_woth.lua",
+      "entities": [
+        "ebps/races/tyranids/troops/tyranids_woth.lua"
+      ],
+      "unit_min": 1,
+      "unit_max": 1,
+      "cost": {
+        "requisition": 0.0,
+        "power": 0.0
+      },
+      "build_time": 1.0,
+      "support_cap_usage": 0.0,
+      "squad_cap_usage": 0.0,
+      "requirements": [
+        {
+          "slot": "required_1",
+          "kind": "requirements/required_squad_cap.lua",
+          "max_squad_cap": 1.0,
+          "is_display_requirement": false
+        },
+        {
+          "slot": "required_10",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        }
+      ],
+      "leaders": [],
+      "max_leaders": 0,
+      "can_upgrade": false,
+      "max_upgrades": 0,
+      "morale": {},
+      "reinforce": null,
+      "name_id": "$16026227",
+      "name": "Hivemind",
+      "broken": [],
+      "capture_rate": null
+    },
+    {
+      "id": "sbps/races/tyranids/tyranids_squad_zoanthropes.lua",
+      "source": "sbps/races/tyranids/tyranids_squad_zoanthropes.rgd",
+      "editor_source": "sbps/races/tyranids/tyranids_squad_zoanthropes.lua",
+      "entities": [
+        "ebps/races/tyranids/troops/tyranids_zoanthropes.lua"
+      ],
+      "unit_min": 2,
+      "unit_max": 4,
+      "cost": {
+        "requisition": 360.0,
+        "power": 120.0
+      },
+      "build_time": 64.0,
+      "support_cap_usage": 0.0,
+      "squad_cap_usage": 5.0,
+      "requirements": [
+        {
+          "slot": "required_10",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        },
+        {
+          "slot": "required_2",
+          "kind": "requirements/required_research.lua",
+          "research_must_not_be_complete": false,
+          "hide_the_button_when_failed": false,
+          "research_name": "research/tyranids_arrival3_research.lua",
+          "is_display_requirement": false
+        },
+        {
+          "slot": "required_3",
+          "kind": "requirements/global_required_addon.lua",
+          "global_addon_name": "addons/tyranids_hq_addon_2.lua",
+          "is_display_requirement": false
+        }
+      ],
+      "leaders": [
+        {
+          "slot": "leader_1",
+          "entity": "ebps/races/tyranids/troops/data/attrib/ebps/races/tyranids/troops/tyranids_neuranthrope.lua",
+          "cost": {
+            "requisition": 260.0,
+            "power": 80.0
+          },
+          "build_time": 24.0,
+          "available": false
+        }
+      ],
+      "max_leaders": 1.0,
+      "can_upgrade": false,
+      "max_upgrades": 0.0,
+      "morale": {
+        "rate_per_second": 5.0,
+        "default": 500.0,
+        "rate_num_seconds_no_combat": 0.0,
+        "broken_min_time": 20.0,
+        "morale_armour": 0.5,
+        "broken_min_morale": 100.0,
+        "max": 500.0
+      },
+      "reinforce": {
+        "cost": {
+          "requisition": 180.0,
+          "power": 60.0
+        },
+        "build_time": 8.0,
+        "combat_multiplier": 1.5
+      },
+      "name_id": "$16026110",
+      "name": "Zoanthrope",
+      "broken": [
+        {
+          "slot": "modifier_01",
+          "kind": "modifiers/speed_maximum_modifier.lua",
+          "value": 0.8999999761581421,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+          "lifetime": null
+        },
+        {
+          "slot": "modifier_02",
+          "kind": "modifiers/accuracy_weapon_modifier.lua",
+          "value": 1.100000023841858,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+          "lifetime": null
+        },
+        {
+          "slot": "modifier_03",
+          "kind": "modifiers/health_meleedamage_received_modifier.lua",
+          "value": 1.75,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+          "lifetime": null
+        },
+        {
+          "slot": "modifier_04",
+          "kind": "modifiers/ability_combat_drugs_event.lua",
+          "value": 1.0,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+          "lifetime": null
+        },
+        {
+          "slot": "modifier_05",
+          "kind": "modifiers/ability_energy_field_event.lua",
+          "value": -1.0,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+          "lifetime": null
+        },
+        {
+          "slot": "modifier_06",
+          "kind": "modifiers/enable_health_damage.lua",
+          "value": 1.0,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+          "lifetime": null
+        },
+        {
+          "slot": "modifier_07",
+          "kind": "modifiers/morale_meleedamage_received_modifier.lua",
+          "value": 0.0,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+          "lifetime": null
+        },
+        {
+          "slot": "modifier_08",
+          "kind": "modifiers/morale_rangeddamage_received_modifier.lua",
+          "value": 0.0,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+          "lifetime": null
+        },
+        {
+          "slot": "modifier_09",
+          "kind": "modifiers/morale_otherdamage_received_modifier.lua",
+          "value": 0.0,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+          "lifetime": null
+        }
+      ],
+      "capture_rate": null
+    }
+  ],
+  "entities": [
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_biovores.lua",
+      "source": "ebps/races/tyranids/troops/tyranids_biovores.rgd",
+      "editor_source": "ebps/races/tyranids/troops/tyranids_biovores.lua",
+      "weapons": [
+        "weapon/tyranids_biovores_spores2_actu_toxin.lua",
+        "weapon/tyranids_biovores_spores_toxin_actu_bioacid.lua",
+        "weapon/tyranids_biovores_spores_frag.lua",
+        "weapon/tyranids_melee_termagant.lua"
+      ],
+      "mounts": [
+        {
+          "hardpoint": "hardpoint_01",
+          "slot": "weapon_01",
+          "id": "weapon/tyranids_biovores_spores2_actu_toxin.lua"
+        },
+        {
+          "hardpoint": "hardpoint_01",
+          "slot": "weapon_02",
+          "id": "weapon/tyranids_biovores_spores_toxin_actu_bioacid.lua"
+        },
+        {
+          "hardpoint": "hardpoint_01",
+          "slot": "weapon_03",
+          "id": "weapon/tyranids_biovores_spores_frag.lua"
+        },
+        {
+          "hardpoint": "hardpoint_04",
+          "slot": "weapon_01",
+          "id": "weapon/tyranids_melee_termagant.lua"
+        }
+      ],
+      "hitpoints": 1400.0,
+      "armour_type": "type_armour/tp_monster_med.lua",
+      "armour": 100.0,
+      "regeneration_rate": 3.0,
+      "abilities": {
+        "ability_10": "abilities/all_run!.lua"
+      },
+      "tech_slots": {},
+      "cost": {
+        "requisition": 200.0,
+        "power": 50.0
+      },
+      "build_time": 20.0,
+      "builder": false,
+      "repair": {},
+      "requirements": [],
+      "regeneration_decrease_in_combat": 0.0,
+      "charge_range": 10.0,
+      "speed": 16.0,
+      "sight": 25.0,
+      "name_id": "$16026120",
+      "name": "Biovores",
+      "modifiers": [],
+      "charge_modifiers": []
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_broodlord.lua",
+      "source": "ebps/races/tyranids/troops/tyranids_broodlord.rgd",
+      "editor_source": "ebps/races/tyranids/troops/tyranids_broodlord.lua",
+      "weapons": [
+        "weapon/tyranids_melee_broodlord.lua",
+        "weapon/tyranids_scyth_broodlord.lua"
+      ],
+      "mounts": [
+        {
+          "hardpoint": "hardpoint_02",
+          "slot": "weapon_01",
+          "id": "weapon/tyranids_melee_broodlord.lua"
+        },
+        {
+          "hardpoint": "hardpoint_02",
+          "slot": "weapon_02",
+          "id": "weapon/tyranids_scyth_broodlord.lua"
+        }
+      ],
+      "hitpoints": 2550.0,
+      "armour_type": "type_armour/tp_infantry_heavy_high.lua",
+      "armour": 104.0,
+      "regeneration_rate": 2.0,
+      "abilities": {
+        "ability_04": "abilities/tyranids_infiltration.lua"
+      },
+      "tech_slots": {},
+      "cost": {
+        "requisition": 220.0,
+        "power": 0.0
+      },
+      "build_time": 24.0,
+      "builder": false,
+      "repair": {},
+      "requirements": [],
+      "regeneration_decrease_in_combat": 0.0,
+      "charge_range": 16.0,
+      "speed": 22.5,
+      "sight": 25.0,
+      "name_id": "$16026130",
+      "name": "Broodlord",
+      "modifiers": [],
+      "charge_modifiers": [
+        {
+          "slot": "modifier_01",
+          "kind": "modifiers/speed_maximum_modifier.lua",
+          "value": 1.5,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+          "lifetime": null
+        }
+      ]
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_broodlord_commander.lua",
+      "source": "ebps/races/tyranids/troops/tyranids_broodlord_commander.rgd",
+      "editor_source": "ebps/races/tyranids/troops/tyranids_broodlord_commander.lua",
+      "weapons": [
+        "weapon/tyranids_melee_broodlord.lua",
+        "weapon/tyranids_wargear_broodlord_scything_talons.lua",
+        "weapon/tyranids_wargear_broodlord_massive_rending_claws.lua"
+      ],
+      "mounts": [
+        {
+          "hardpoint": "hardpoint_01",
+          "slot": "weapon_01",
+          "id": "weapon/tyranids_melee_broodlord.lua"
+        },
+        {
+          "hardpoint": "hardpoint_01",
+          "slot": "weapon_02",
+          "id": "weapon/tyranids_wargear_broodlord_scything_talons.lua"
+        },
+        {
+          "hardpoint": "hardpoint_01",
+          "slot": "weapon_03",
+          "id": "weapon/tyranids_wargear_broodlord_massive_rending_claws.lua"
+        }
+      ],
+      "hitpoints": 2150.0,
+      "armour_type": "type_armour/tp_commander.lua",
+      "armour": 100.0,
+      "regeneration_rate": 8.0,
+      "abilities": {
+        "ability_01": "abilities/tyranids_wargear_broodlord_corrosive_miasma.lua",
+        "ability_02": "abilities/tyranids_wargear_broodlord_aura_of_despair.lua",
+        "ability_03": "abilities/tyranids_wargear_broodlord_hypnotic_gaze.lua",
+        "ability_04": "abilities/tyranids_wargear_broodlord_chameleon_skin.lua",
+        "ability_05": "abilities/all_commander_level1_tyranids.lua",
+        "ability_06": "abilities/tyranids_constant_morale_aura_broodlord_commander.lua",
+        "ability_07": "abilities/tyranids_commander_production_speed.lua",
+        "ability_08": "abilities/tyranids_commander_production_speed_2.lua"
+      },
+      "tech_slots": {
+        "research_01": "research/tyranids_wargear_broodlord_scything_talons.lua",
+        "research_02": "research/tyranids_wargear_broodlord_massive_rending_claws.lua",
+        "research_04": "research/tyranids_wargear_broodlord_adrenalin_glands.lua",
+        "research_05": "research/tyranids_wargear_broodlord_corrosive_miasma.lua",
+        "research_06": "research/tyranids_wargear_broodlord_sharp_senses.lua",
+        "research_12": "research/tyranids_commander_level1_research.lua",
+        "research_13": "research/tyranids_commander_level2_research.lua",
+        "research_14": "research/tyranids_commander_level3_research.lua",
+        "research_15": "research/tyranids_commander_level4_research.lua",
+        "research_16": "research/tyranids_commander_level5_research.lua",
+        "research_17": "research/tyranids_commander_level6_research.lua",
+        "research_18": "research/tyranids_commander_level7_research.lua",
+        "addon_01": "addons/addon_tyranids_commanders_cap_squad.lua",
+        "addon_02": "addons/addon_tyranids_commanders_cap_support.lua",
+        "addon_03": "addons/addon_tyranids_commanders_cap_relic.lua",
+        "addon_04": "addons/addon_tyranids_commanders_increase_production.lua",
+        "addon_05": "addons/addon_tyranids_commanders_increase_health.lua",
+        "addon_06": "addons/addon_tyranids_commanders_increase_morale.lua",
+        "addon_07": "addons/addon_tyranids_commanders_cap_squad_2.lua",
+        "addon_08": "addons/addon_tyranids_commanders_cap_support_2.lua",
+        "addon_09": "addons/addon_tyranids_commanders_increase_production_2.lua",
+        "addon_12": "addons/tyranids_wargear_broodlord_chameleon_skin.lua"
+      },
+      "cost": {
+        "requisition": 300.0,
+        "power": 0.0
+      },
+      "build_time": 62.0,
+      "builder": false,
+      "repair": {},
+      "requirements": [],
+      "regeneration_decrease_in_combat": 4.0,
+      "charge_range": 20.0,
+      "speed": 16.0,
+      "sight": 30.0,
+      "name_id": "$16026145",
+      "name": "Vectori Broodlord",
+      "modifiers": [],
+      "charge_modifiers": [
+        {
+          "slot": "modifier_01",
+          "kind": "modifiers/speed_maximum_modifier.lua",
+          "value": 1.25,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+          "lifetime": null
+        }
+      ]
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_carnifex.lua",
+      "source": "ebps/races/tyranids/troops/tyranids_carnifex.rgd",
+      "editor_source": "ebps/races/tyranids/troops/tyranids_carnifex.lua",
+      "weapons": [
+        "weapon/tyranids_melee_carnifex.lua",
+        "weapon/tyranids_barbed_strangler_carnifex.lua",
+        "weapon/tyranids_venom_canon_carnifex.lua",
+        "weapon/tyranids_melee_carnifex_crushclaw.lua",
+        "weapon/chaos_marine_dummy_weapon.lua",
+        "weapon/tyranids_bioplasma_carnifex.lua",
+        "weapon/tyranids_spinefist_carnifex.lua"
+      ],
+      "mounts": [
+        {
+          "hardpoint": "hardpoint_01",
+          "slot": "weapon_01",
+          "id": "weapon/tyranids_melee_carnifex.lua"
+        },
+        {
+          "hardpoint": "hardpoint_01",
+          "slot": "weapon_02",
+          "id": "weapon/tyranids_barbed_strangler_carnifex.lua"
+        },
+        {
+          "hardpoint": "hardpoint_01",
+          "slot": "weapon_03",
+          "id": "weapon/tyranids_venom_canon_carnifex.lua"
+        },
+        {
+          "hardpoint": "hardpoint_02",
+          "slot": "weapon_01",
+          "id": "weapon/tyranids_melee_carnifex.lua"
+        },
+        {
+          "hardpoint": "hardpoint_02",
+          "slot": "weapon_02",
+          "id": "weapon/tyranids_melee_carnifex_crushclaw.lua"
+        },
+        {
+          "hardpoint": "hardpoint_03",
+          "slot": "weapon_01",
+          "id": "weapon/chaos_marine_dummy_weapon.lua"
+        },
+        {
+          "hardpoint": "hardpoint_03",
+          "slot": "weapon_02",
+          "id": "weapon/tyranids_bioplasma_carnifex.lua"
+        },
+        {
+          "hardpoint": "hardpoint_05",
+          "slot": "weapon_01",
+          "id": "weapon/tyranids_spinefist_carnifex.lua"
+        },
+        {
+          "hardpoint": "hardpoint_06",
+          "slot": "weapon_01",
+          "id": "weapon/tyranids_spinefist_carnifex.lua"
+        }
+      ],
+      "hitpoints": 9000.0,
+      "armour_type": "type_armour/tp_monster_med.lua",
+      "armour": 102.0,
+      "regeneration_rate": 16.0,
+      "abilities": {
+        "ability_01": "abilities/tyranids_carnifex_toxic_miasma.lua",
+        "ability_02": "abilities/tyranids_bioplasma.lua"
+      },
+      "tech_slots": {},
+      "cost": {
+        "requisition": 700.0,
+        "power": 150.0
+      },
+      "build_time": 45.0,
+      "builder": false,
+      "repair": {},
+      "requirements": [],
+      "regeneration_decrease_in_combat": 4.0,
+      "charge_range": 16.0,
+      "speed": 16.0,
+      "sight": 35.0,
+      "name_id": "$16026100",
+      "name": "Carnifex",
+      "modifiers": [],
+      "charge_modifiers": [
+        {
+          "slot": "modifier_01",
+          "kind": "modifiers/speed_maximum_modifier.lua",
+          "value": 1.5,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+          "lifetime": null
+        }
+      ]
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_carnifex_khazi.lua",
+      "source": "ebps/races/tyranids/troops/tyranids_carnifex_khazi.rgd",
+      "editor_source": "ebps/races/tyranids/troops/tyranids_carnifex_khazi.lua",
+      "weapons": [
+        "weapon/tyranids_devourer_khazi_carnifex.lua",
+        "weapon/tyranids_deathspitter_khazi_carnifex.lua",
+        "weapon/tyranids_venom_canon_khazi_carnifex.lua",
+        "weapon/tyranids_melee_carnifex.lua"
+      ],
+      "mounts": [
+        {
+          "hardpoint": "hardpoint_01",
+          "slot": "weapon_01",
+          "id": "weapon/tyranids_devourer_khazi_carnifex.lua"
+        },
+        {
+          "hardpoint": "hardpoint_01",
+          "slot": "weapon_02",
+          "id": "weapon/tyranids_deathspitter_khazi_carnifex.lua"
+        },
+        {
+          "hardpoint": "hardpoint_02",
+          "slot": "weapon_01",
+          "id": "weapon/tyranids_devourer_khazi_carnifex.lua"
+        },
+        {
+          "hardpoint": "hardpoint_02",
+          "slot": "weapon_02",
+          "id": "weapon/tyranids_venom_canon_khazi_carnifex.lua"
+        },
+        {
+          "hardpoint": "hardpoint_03",
+          "slot": "weapon_01",
+          "id": "weapon/tyranids_melee_carnifex.lua"
+        }
+      ],
+      "hitpoints": 4500.0,
+      "armour_type": "type_armour/tp_monster_med.lua",
+      "armour": 100.0,
+      "regeneration_rate": 12.0,
+      "abilities": {
+        "ability_01": "abilities/tyranids_carnifex_toxic_miasma.lua"
+      },
+      "tech_slots": {},
+      "cost": {
+        "requisition": 325.0,
+        "power": 0.0
+      },
+      "build_time": 25.0,
+      "builder": false,
+      "repair": {},
+      "requirements": [],
+      "regeneration_decrease_in_combat": 3.0,
+      "charge_range": 16.0,
+      "speed": 16.0,
+      "sight": 35.0,
+      "name_id": "$16026150",
+      "name": "Hellfex (Carnifex)",
+      "modifiers": [],
+      "charge_modifiers": [
+        {
+          "slot": "modifier_01",
+          "kind": "modifiers/speed_maximum_modifier.lua",
+          "value": 1.399999976158142,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+          "lifetime": null
+        }
+      ]
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_carnifex_skiller.lua",
+      "source": "ebps/races/tyranids/troops/tyranids_carnifex_skiller.rgd",
+      "editor_source": "ebps/races/tyranids/troops/tyranids_carnifex_skiller.lua",
+      "weapons": [
+        "weapon/tyranids_melee_carnifex.lua"
+      ],
+      "mounts": [
+        {
+          "hardpoint": "hardpoint_01",
+          "slot": "weapon_01",
+          "id": "weapon/tyranids_melee_carnifex.lua"
+        },
+        {
+          "hardpoint": "hardpoint_02",
+          "slot": "weapon_01",
+          "id": "weapon/tyranids_melee_carnifex.lua"
+        }
+      ],
+      "hitpoints": 5000.0,
+      "armour_type": "type_armour/tp_monster_med.lua",
+      "armour": 100.0,
+      "regeneration_rate": 14.0,
+      "abilities": {
+        "ability_01": "abilities/tyranids_carnifex_toxic_miasma.lua",
+        "ability_02": "abilities/tyranids_carnifex_scream.lua"
+      },
+      "tech_slots": {},
+      "cost": {
+        "requisition": 325.0,
+        "power": 0.0
+      },
+      "build_time": 25.0,
+      "builder": false,
+      "repair": {},
+      "requirements": [],
+      "regeneration_decrease_in_combat": 4.0,
+      "charge_range": 30.0,
+      "speed": 16.0,
+      "sight": 35.0,
+      "name_id": "$16026210",
+      "name": "Screamer Killer (Carnifex)",
+      "modifiers": [],
+      "charge_modifiers": [
+        {
+          "slot": "modifier_01",
+          "kind": "modifiers/speed_maximum_modifier.lua",
+          "value": 1.399999976158142,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+          "lifetime": null
+        }
+      ]
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_carnifex_tervigon.lua",
+      "source": "ebps/races/tyranids/troops/tyranids_carnifex_tervigon.rgd",
+      "editor_source": "ebps/races/tyranids/troops/tyranids_carnifex_tervigon.lua",
+      "weapons": [
+        "weapon/tyranids_melee_uberfex.lua",
+        "weapon/space_marine_dummy_weapon.lua"
+      ],
+      "mounts": [
+        {
+          "hardpoint": "hardpoint_01",
+          "slot": "weapon_01",
+          "id": "weapon/tyranids_melee_uberfex.lua"
+        },
+        {
+          "hardpoint": "hardpoint_02",
+          "slot": "weapon_01",
+          "id": "weapon/space_marine_dummy_weapon.lua"
+        },
+        {
+          "hardpoint": "hardpoint_03",
+          "slot": "weapon_01",
+          "id": "weapon/tyranids_melee_uberfex.lua"
+        },
+        {
+          "hardpoint": "hardpoint_04",
+          "slot": "weapon_01",
+          "id": "weapon/space_marine_dummy_weapon.lua"
+        }
+      ],
+      "hitpoints": 18000.0,
+      "armour_type": "type_armour/tp_monster_high.lua",
+      "armour": 100.0,
+      "regeneration_rate": 30.0,
+      "abilities": {
+        "ability_01": "abilities/tyranids_carnifex_toxic_miasma.lua",
+        "ability_02": "abilities/tyranids_constant_morale_aura_tervigon.lua",
+        "ability_03": "abilities/tyranids_groupswarm.lua",
+        "ability_04": "abilities/tyranids_transport_heal.lua",
+        "ability_05": "abilities/all_transport_abilityrecharge.lua",
+        "ability_06": "abilities/all_transport_reinforce.lua"
+      },
+      "tech_slots": {},
+      "cost": {
+        "requisition": 1100.0,
+        "power": 0.0
+      },
+      "build_time": 60.0,
+      "builder": false,
+      "repair": {},
+      "requirements": [],
+      "regeneration_decrease_in_combat": 0.0,
+      "charge_range": 16.0,
+      "speed": 22.0,
+      "sight": 35.0,
+      "name_id": "$16026234",
+      "name": "Tervigon (Carnifex)",
+      "modifiers": [
+        {
+          "slot": "modifier_01",
+          "kind": "modifiers/enable_infiltration.lua",
+          "value": -1.0,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+          "lifetime": null
+        },
+        {
+          "slot": "modifier_02",
+          "kind": "modifiers/squad_cap_player_modifier.lua",
+          "value": 3.0,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_addition.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_player.lua",
+          "lifetime": null
+        },
+        {
+          "slot": "modifier_03",
+          "kind": "modifiers/support_cap_player_modifier.lua",
+          "value": 3.0,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_addition.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_player.lua",
+          "lifetime": null
+        },
+        {
+          "slot": "modifier_04",
+          "kind": "modifiers/production_speed_modifier.lua",
+          "value": 3.0,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+          "lifetime": null
+        }
+      ],
+      "charge_modifiers": [
+        {
+          "slot": "modifier_01",
+          "kind": "modifiers/speed_maximum_modifier.lua",
+          "value": 1.5,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+          "lifetime": null
+        }
+      ]
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_carnifex_uber.lua",
+      "source": "ebps/races/tyranids/troops/tyranids_carnifex_uber.rgd",
+      "editor_source": "ebps/races/tyranids/troops/tyranids_carnifex_uber.lua",
+      "weapons": [
+        "weapon/tyranids_melee_uberfex.lua",
+        "weapon/tyranids_venom_canon_uberfex.lua",
+        "weapon/space_marine_dummy_weapon.lua",
+        "weapon/tyranids_bioplasma_uberfex.lua",
+        "weapon/tyranids_melee_uberfex_crushclaw.lua"
+      ],
+      "mounts": [
+        {
+          "hardpoint": "hardpoint_01",
+          "slot": "weapon_01",
+          "id": "weapon/tyranids_melee_uberfex.lua"
+        },
+        {
+          "hardpoint": "hardpoint_01",
+          "slot": "weapon_02",
+          "id": "weapon/tyranids_venom_canon_uberfex.lua"
+        },
+        {
+          "hardpoint": "hardpoint_02",
+          "slot": "weapon_01",
+          "id": "weapon/space_marine_dummy_weapon.lua"
+        },
+        {
+          "hardpoint": "hardpoint_02",
+          "slot": "weapon_02",
+          "id": "weapon/tyranids_bioplasma_uberfex.lua"
+        },
+        {
+          "hardpoint": "hardpoint_03",
+          "slot": "weapon_01",
+          "id": "weapon/tyranids_melee_uberfex.lua"
+        },
+        {
+          "hardpoint": "hardpoint_03",
+          "slot": "weapon_02",
+          "id": "weapon/tyranids_melee_uberfex_crushclaw.lua"
+        },
+        {
+          "hardpoint": "hardpoint_04",
+          "slot": "weapon_01",
+          "id": "weapon/space_marine_dummy_weapon.lua"
+        }
+      ],
+      "hitpoints": 16500.0,
+      "armour_type": "type_armour/tp_monster_high.lua",
+      "armour": 100.0,
+      "regeneration_rate": 45.0,
+      "abilities": {
+        "ability_01": "abilities/tyranids_carnifex_toxic_miasma.lua"
+      },
+      "tech_slots": {},
+      "cost": {
+        "requisition": 1250.0,
+        "power": 0.0
+      },
+      "build_time": 60.0,
+      "builder": false,
+      "repair": {},
+      "requirements": [],
+      "regeneration_decrease_in_combat": 0.0,
+      "charge_range": 16.0,
+      "speed": 22.0,
+      "sight": 45.0,
+      "name_id": "$16026202",
+      "name": "Uberfex (Carnifex)",
+      "modifiers": [],
+      "charge_modifiers": [
+        {
+          "slot": "modifier_01",
+          "kind": "modifiers/speed_maximum_modifier.lua",
+          "value": 1.5,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+          "lifetime": null
+        }
+      ]
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_gargoyle.lua",
+      "source": "ebps/races/tyranids/troops/tyranids_gargoyle.rgd",
+      "editor_source": "ebps/races/tyranids/troops/tyranids_gargoyle.lua",
+      "weapons": [
+        "weapon/tyranids_fleshborer_gargoyle.lua"
+      ],
+      "mounts": [
+        {
+          "hardpoint": "hardpoint_01",
+          "slot": "weapon_01",
+          "id": "weapon/tyranids_fleshborer_gargoyle.lua"
+        },
+        {
+          "hardpoint": "hardpoint_01",
+          "slot": "weapon_02",
+          "id": "weapon/tyranids_fleshborer_gargoyle.lua"
+        }
+      ],
+      "hitpoints": 407.0,
+      "armour_type": "type_armour/tp_infantry_med.lua",
+      "armour": 100.0,
+      "regeneration_rate": 1.5,
+      "abilities": {},
+      "tech_slots": {},
+      "cost": {
+        "requisition": 45.0,
+        "power": 0.0
+      },
+      "build_time": 4.0,
+      "builder": false,
+      "repair": {},
+      "requirements": [],
+      "regeneration_decrease_in_combat": 0.0,
+      "charge_range": null,
+      "speed": 34.0,
+      "sight": 45.0,
+      "name_id": "$16026222",
+      "name": "Gargoyles",
+      "modifiers": [],
+      "charge_modifiers": []
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_genestealer.lua",
+      "source": "ebps/races/tyranids/troops/tyranids_genestealer.rgd",
+      "editor_source": "ebps/races/tyranids/troops/tyranids_genestealer.lua",
+      "weapons": [
+        "weapon/tyranids_claw_genestealer.lua",
+        "weapon/tyranids_rending_claw_genestealer.lua",
+        "weapon/tyranids_scyth_genestealer.lua"
+      ],
+      "mounts": [
+        {
+          "hardpoint": "hardpoint_01",
+          "slot": "weapon_01",
+          "id": "weapon/tyranids_claw_genestealer.lua"
+        },
+        {
+          "hardpoint": "hardpoint_01",
+          "slot": "weapon_02",
+          "id": "weapon/tyranids_rending_claw_genestealer.lua"
+        },
+        {
+          "hardpoint": "hardpoint_01",
+          "slot": "weapon_03",
+          "id": "weapon/tyranids_scyth_genestealer.lua"
+        }
+      ],
+      "hitpoints": 1200.0,
+      "armour_type": "type_armour/tp_infantry_heavy_med.lua",
+      "armour": 100.0,
+      "regeneration_rate": 3.0,
+      "abilities": {
+        "ability_01": "abilities/tyranids_infiltration.lua"
+      },
+      "tech_slots": {},
+      "cost": {
+        "requisition": 75.0,
+        "power": 20.0
+      },
+      "build_time": 11.0,
+      "builder": false,
+      "repair": {},
+      "requirements": [],
+      "regeneration_decrease_in_combat": 3.0,
+      "charge_range": 20.0,
+      "speed": 22.5,
+      "sight": 25.0,
+      "name_id": "$16026040",
+      "name": "Genestealers",
+      "modifiers": [],
+      "charge_modifiers": [
+        {
+          "slot": "modifier_01",
+          "kind": "modifiers/speed_maximum_modifier.lua",
+          "value": 1.2999999523162842,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+          "lifetime": null
+        }
+      ]
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_hierophant.lua",
+      "source": "ebps/races/tyranids/troops/tyranids_hierophant.rgd",
+      "editor_source": "ebps/races/tyranids/troops/tyranids_hierophant.lua",
+      "weapons": [
+        "weapon/tyranids_venom_canon_hierophant.lua",
+        "weapon/tyranids_venom_canon_improved_left_hierophant.lua",
+        "weapon/tyranids_venom_canon_improved_hierophant.lua",
+        "weapon/tyranids_melee_hiero.lua",
+        "weapon/tyranids_melee_hiero_improved_left.lua",
+        "weapon/tyranids_melee_hiero_improved.lua",
+        "weapon/tyranids_turret_mine_hierophant.lua",
+        "weapon/space_marine_dummy_weapon.lua",
+        "weapon/tyranids_turret_mine_launcher_improved_hierophant.lua",
+        "weapon/tyranids_bioplasma_hierophant.lua"
+      ],
+      "mounts": [
+        {
+          "hardpoint": "hardpoint_01",
+          "slot": "weapon_01",
+          "id": "weapon/tyranids_venom_canon_hierophant.lua"
+        },
+        {
+          "hardpoint": "hardpoint_01",
+          "slot": "weapon_02",
+          "id": "weapon/tyranids_venom_canon_improved_left_hierophant.lua"
+        },
+        {
+          "hardpoint": "hardpoint_02",
+          "slot": "weapon_01",
+          "id": "weapon/tyranids_venom_canon_hierophant.lua"
+        },
+        {
+          "hardpoint": "hardpoint_02",
+          "slot": "weapon_02",
+          "id": "weapon/tyranids_venom_canon_improved_hierophant.lua"
+        },
+        {
+          "hardpoint": "hardpoint_03",
+          "slot": "weapon_01",
+          "id": "weapon/tyranids_melee_hiero.lua"
+        },
+        {
+          "hardpoint": "hardpoint_03",
+          "slot": "weapon_02",
+          "id": "weapon/tyranids_melee_hiero_improved_left.lua"
+        },
+        {
+          "hardpoint": "hardpoint_04",
+          "slot": "weapon_01",
+          "id": "weapon/tyranids_melee_hiero.lua"
+        },
+        {
+          "hardpoint": "hardpoint_04",
+          "slot": "weapon_02",
+          "id": "weapon/tyranids_melee_hiero_improved.lua"
+        },
+        {
+          "hardpoint": "hardpoint_05",
+          "slot": "weapon_01",
+          "id": "weapon/tyranids_turret_mine_hierophant.lua"
+        },
+        {
+          "hardpoint": "hardpoint_06",
+          "slot": "weapon_01",
+          "id": "weapon/tyranids_turret_mine_hierophant.lua"
+        },
+        {
+          "hardpoint": "hardpoint_07",
+          "slot": "weapon_01",
+          "id": "weapon/space_marine_dummy_weapon.lua"
+        },
+        {
+          "hardpoint": "hardpoint_07",
+          "slot": "weapon_02",
+          "id": "weapon/tyranids_turret_mine_launcher_improved_hierophant.lua"
+        },
+        {
+          "hardpoint": "hardpoint_08",
+          "slot": "weapon_01",
+          "id": "weapon/space_marine_dummy_weapon.lua"
+        },
+        {
+          "hardpoint": "hardpoint_08",
+          "slot": "weapon_02",
+          "id": "weapon/tyranids_bioplasma_hierophant.lua"
+        }
+      ],
+      "hitpoints": 36000.0,
+      "armour_type": "type_armour/tp_titan.lua",
+      "armour": 100.0,
+      "regeneration_rate": 30.0,
+      "abilities": {
+        "ability_01": "abilities/tyranids_building_synapse_aura.lua",
+        "ability_02": "abilities/tyranids_building_synapse_aurax2.lua",
+        "ability_03": "abilities/tyranids_building_miasma.lua",
+        "ability_04": "abilities/tyranids_building_miasmax2.lua",
+        "ability_05": "abilities/tyranids_building_woth_regen_aura.lua",
+        "ability_06": "abilities/tyranids_building_depression_aura.lua",
+        "ability_07": "abilities/tyranids_hierophant_infest.lua",
+        "ability_09": "abilities/titan_turret_mode.lua"
+      },
+      "tech_slots": {},
+      "cost": {
+        "requisition": 1800.0,
+        "power": 5800.0
+      },
+      "build_time": 200.0,
+      "builder": false,
+      "repair": {},
+      "requirements": [],
+      "regeneration_decrease_in_combat": 28.0,
+      "charge_range": 12.0,
+      "speed": 16.0,
+      "sight": 50.0,
+      "name_id": "$16026217",
+      "name": "Hierophant Bio Titan",
+      "modifiers": [],
+      "charge_modifiers": [
+        {
+          "slot": "modifier_01",
+          "kind": "modifiers/speed_maximum_modifier.lua",
+          "value": 1.2000000476837158,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+          "lifetime": null
+        }
+      ]
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_hive_tyrant.lua",
+      "source": "ebps/races/tyranids/troops/tyranids_hive_tyrant.rgd",
+      "editor_source": "ebps/races/tyranids/troops/tyranids_hive_tyrant.lua",
+      "weapons": [
+        "weapon/tyranids_melee_hivetyrant.lua",
+        "weapon/tyranids_devourer_hivetyrant.lua",
+        "weapon/tyranids_scyth_hivetyrant.lua",
+        "weapon/tyranids_barbed_strangler_hivetyrant.lua",
+        "weapon/tyranids_venom_canon_hivetyrant.lua",
+        "weapon/space_marine_dummy_weapon.lua"
+      ],
+      "mounts": [
+        {
+          "hardpoint": "hardpoint_01",
+          "slot": "weapon_01",
+          "id": "weapon/tyranids_melee_hivetyrant.lua"
+        },
+        {
+          "hardpoint": "hardpoint_01",
+          "slot": "weapon_02",
+          "id": "weapon/tyranids_devourer_hivetyrant.lua"
+        },
+        {
+          "hardpoint": "hardpoint_01",
+          "slot": "weapon_03",
+          "id": "weapon/tyranids_scyth_hivetyrant.lua"
+        },
+        {
+          "hardpoint": "hardpoint_02",
+          "slot": "weapon_01",
+          "id": "weapon/tyranids_melee_hivetyrant.lua"
+        },
+        {
+          "hardpoint": "hardpoint_02",
+          "slot": "weapon_02",
+          "id": "weapon/tyranids_scyth_hivetyrant.lua"
+        },
+        {
+          "hardpoint": "hardpoint_02",
+          "slot": "weapon_03",
+          "id": "weapon/tyranids_devourer_hivetyrant.lua"
+        },
+        {
+          "hardpoint": "hardpoint_02",
+          "slot": "weapon_04",
+          "id": "weapon/tyranids_barbed_strangler_hivetyrant.lua"
+        },
+        {
+          "hardpoint": "hardpoint_02",
+          "slot": "weapon_05",
+          "id": "weapon/tyranids_venom_canon_hivetyrant.lua"
+        },
+        {
+          "hardpoint": "hardpoint_03",
+          "slot": "weapon_01",
+          "id": "weapon/space_marine_dummy_weapon.lua"
+        },
+        {
+          "hardpoint": "hardpoint_03",
+          "slot": "weapon_02",
+          "id": "weapon/space_marine_dummy_weapon.lua"
+        },
+        {
+          "hardpoint": "hardpoint_03",
+          "slot": "weapon_03",
+          "id": "weapon/space_marine_dummy_weapon.lua"
+        },
+        {
+          "hardpoint": "hardpoint_04",
+          "slot": "weapon_01",
+          "id": "weapon/space_marine_dummy_weapon.lua"
+        },
+        {
+          "hardpoint": "hardpoint_04",
+          "slot": "weapon_02",
+          "id": "weapon/space_marine_dummy_weapon.lua"
+        },
+        {
+          "hardpoint": "hardpoint_05",
+          "slot": "weapon_01",
+          "id": "weapon/space_marine_dummy_weapon.lua"
+        },
+        {
+          "hardpoint": "hardpoint_05",
+          "slot": "weapon_02",
+          "id": "weapon/space_marine_dummy_weapon.lua"
+        },
+        {
+          "hardpoint": "hardpoint_06",
+          "slot": "weapon_01",
+          "id": "weapon/space_marine_dummy_weapon.lua"
+        },
+        {
+          "hardpoint": "hardpoint_06",
+          "slot": "weapon_02",
+          "id": "weapon/space_marine_dummy_weapon.lua"
+        },
+        {
+          "hardpoint": "hardpoint_06",
+          "slot": "weapon_03",
+          "id": "weapon/space_marine_dummy_weapon.lua"
+        },
+        {
+          "hardpoint": "hardpoint_06",
+          "slot": "weapon_04",
+          "id": "weapon/space_marine_dummy_weapon.lua"
+        }
+      ],
+      "hitpoints": 3400.0,
+      "armour_type": "type_armour/tp_commander.lua",
+      "armour": 100.0,
+      "regeneration_rate": 12.0,
+      "abilities": {
+        "ability_01": "abilities/tyranids_synapse_aura_hivetyrant.lua",
+        "ability_02": "abilities/all_commander_level1_tyranids.lua",
+        "ability_03": "abilities/tyranids_hivetyrant_warp_field.lua",
+        "ability_04": "abilities/tyranids_lashwhips.lua",
+        "ability_05": "abilities/tyranids_hivetyrant_toxic_miasma.lua",
+        "ability_06": "abilities/tyranids_hivetyrant_catalyst.lua",
+        "ability_07": "abilities/tyranids_hive_tyrant_storm.lua",
+        "ability_08": "abilities/all_run!.lua",
+        "ability_09": "abilities/tyranids_constant_morale_aura_hive_tyrant.lua",
+        "ability_10": "abilities/tyranids_commander_production_speed_2.lua",
+        "ability_11": "abilities/tyranids_commander_production_speed.lua",
+        "ability_12": "abilities/tyranids_hive_tyrant_damage_global_synapse_network.lua"
+      },
+      "tech_slots": {
+        "research_01": "research/tyranids_hivetyrant_implant_research.lua",
+        "research_02": "research/tyranids_hivetyrant_adrenal_research.lua",
+        "research_03": "research/tyranids_hivetyrant_toxic_miasma_research.lua",
+        "research_04": "research/tyranids_hivetyrant_carapace_research.lua",
+        "research_05": "research/tyranids_hivetyrant_warp_field_research.lua",
+        "research_06": "research/tyranids_hivetyrant_wings_research.lua",
+        "research_11": "research/tyranids_commander_level1_research.lua",
+        "research_12": "research/tyranids_commander_level2_research.lua",
+        "research_13": "research/tyranids_commander_level3_research.lua",
+        "research_14": "research/tyranids_commander_level4_research.lua",
+        "research_15": "research/tyranids_commander_level5_research.lua",
+        "research_16": "research/tyranids_commander_level6_research.lua",
+        "research_17": "research/tyranids_commander_level7_research.lua",
+        "addon_01": "addons/tyranids_ht_dvh_addon.lua",
+        "addon_02": "addons/tyranids_ht_bw_addon.lua",
+        "addon_03": "addons/tyranids_ht_stl_addon.lua",
+        "addon_04": "addons/tyranids_ht_bs_addon.lua",
+        "addon_05": "addons/tyranids_ht_vc_addon.lua",
+        "addon_06": "addons/tyranids_ht_dvh2_addon.lua",
+        "addon_08": "addons/addon_tyranids_commanders_cap_squad.lua",
+        "addon_09": "addons/addon_tyranids_commanders_cap_support.lua",
+        "addon_10": "addons/addon_tyranids_commanders_cap_relic.lua",
+        "addon_11": "addons/addon_tyranids_commanders_increase_production.lua",
+        "addon_12": "addons/addon_tyranids_commanders_increase_health.lua",
+        "addon_13": "addons/addon_tyranids_commanders_increase_morale.lua",
+        "addon_14": "addons/addon_tyranids_commanders_cap_squad_2.lua",
+        "addon_15": "addons/addon_tyranids_commanders_cap_support_2.lua",
+        "addon_16": "addons/addon_tyranids_commanders_increase_production_2.lua"
+      },
+      "cost": {
+        "requisition": 380.0,
+        "power": 0.0
+      },
+      "build_time": 75.0,
+      "builder": false,
+      "repair": {},
+      "requirements": [
+        {
+          "slot": "required_1",
+          "kind": "requirements/required_cap.lua",
+          "max_cap": 1.0,
+          "is_display_requirement": false
+        },
+        {
+          "slot": "required_2",
+          "kind": "requirements/local_required_addon.lua",
+          "is_display_requirement": false,
+          "replace_when_done": false,
+          "addon_name": "addons/tyranids_hq_addon_1.lua"
+        },
+        {
+          "slot": "required_3",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+          "is_display_requirement": true
+        }
+      ],
+      "regeneration_decrease_in_combat": 8.0,
+      "charge_range": 16.0,
+      "speed": 12.5,
+      "sight": 40.0,
+      "name_id": "$16026140",
+      "name": "Hive Tyrant",
+      "modifiers": [
+        {
+          "slot": "modifier_01",
+          "kind": "modifiers/enable_squad_jump.lua",
+          "value": -1.0,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+          "lifetime": null
+        }
+      ],
+      "charge_modifiers": []
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_hormagaunt.lua",
+      "source": "ebps/races/tyranids/troops/tyranids_hormagaunt.rgd",
+      "editor_source": "ebps/races/tyranids/troops/tyranids_hormagaunt.lua",
+      "weapons": [
+        "weapon/tyranids_melee_hormagaunt.lua"
+      ],
+      "mounts": [
+        {
+          "hardpoint": "hardpoint_02",
+          "slot": "weapon_01",
+          "id": "weapon/tyranids_melee_hormagaunt.lua"
+        }
+      ],
+      "hitpoints": 335.0,
+      "armour_type": "type_armour/tp_infantry_med.lua",
+      "armour": 100.0,
+      "regeneration_rate": 1.0,
+      "abilities": {
+        "ability_09": "abilities/tyranids_groupswarm.lua",
+        "ability_10": "abilities/all_run!.lua"
+      },
+      "tech_slots": {},
+      "cost": {
+        "requisition": 30.0,
+        "power": 0.0
+      },
+      "build_time": 2.0,
+      "builder": false,
+      "repair": {},
+      "requirements": [],
+      "regeneration_decrease_in_combat": 0.0,
+      "charge_range": 15.0,
+      "speed": 18.0,
+      "sight": 25.0,
+      "name_id": "$16026030",
+      "name": "Hormagaunt",
+      "modifiers": [
+        {
+          "slot": "modifier_01",
+          "kind": "modifiers/enable_melee_leap.lua",
+          "value": 1.0,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_player.lua",
+          "lifetime": null
+        }
+      ],
+      "charge_modifiers": []
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_lictor.lua",
+      "source": "ebps/races/tyranids/troops/tyranids_lictor.rgd",
+      "editor_source": "ebps/races/tyranids/troops/tyranids_lictor.lua",
+      "weapons": [
+        "weapon/tyranids_melee_lictor.lua"
+      ],
+      "mounts": [
+        {
+          "hardpoint": "hardpoint_01",
+          "slot": "weapon_01",
+          "id": "weapon/tyranids_melee_lictor.lua"
+        },
+        {
+          "hardpoint": "hardpoint_02",
+          "slot": "weapon_01",
+          "id": "weapon/tyranids_melee_lictor.lua"
+        }
+      ],
+      "hitpoints": 500.0,
+      "armour_type": "type_armour/tp_infantry_high.lua",
+      "armour": 100.0,
+      "regeneration_rate": 5.0,
+      "abilities": {
+        "ability_04": "abilities/tyranids_lictor_stealth.lua",
+        "ability_05": "abilities/tyranids_lictor_protection.lua",
+        "ability_11": "abilities/all_run!.lua"
+      },
+      "tech_slots": {},
+      "cost": {
+        "requisition": 150.0,
+        "power": 0.0
+      },
+      "build_time": 25.0,
+      "builder": false,
+      "repair": {},
+      "requirements": [
+        {
+          "slot": "required_1",
+          "kind": "requirements/required_cap.lua",
+          "max_cap": 3.0,
+          "is_display_requirement": false
+        }
+      ],
+      "regeneration_decrease_in_combat": 5.0,
+      "charge_range": 40.0,
+      "speed": 28.0,
+      "sight": 55.0,
+      "name_id": "$16026065",
+      "name": "Lictor",
+      "modifiers": [
+        {
+          "slot": "modifier_01",
+          "kind": "modifiers/enable_melee_leap.lua",
+          "value": 1.0,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_player.lua",
+          "lifetime": null
+        }
+      ],
+      "charge_modifiers": []
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_lictor_alpha.lua",
+      "source": "ebps/races/tyranids/troops/tyranids_lictor_alpha.rgd",
+      "editor_source": "ebps/races/tyranids/troops/tyranids_lictor_alpha.lua",
+      "weapons": [
+        "weapon/tyranids_melee_lictor_alpha.lua"
+      ],
+      "mounts": [
+        {
+          "hardpoint": "hardpoint_01",
+          "slot": "weapon_01",
+          "id": "weapon/tyranids_melee_lictor_alpha.lua"
+        },
+        {
+          "hardpoint": "hardpoint_02",
+          "slot": "weapon_01",
+          "id": "weapon/tyranids_melee_lictor_alpha.lua"
+        }
+      ],
+      "hitpoints": 1200.0,
+      "armour_type": "type_armour/tp_commander.lua",
+      "armour": 100.0,
+      "regeneration_rate": 18.0,
+      "abilities": {
+        "ability_01": "abilities/all_commander_level1_tyranids.lua",
+        "ability_04": "abilities/tyranids_lictor_stealth.lua",
+        "ability_05": "abilities/tyranids_lictor_protection.lua",
+        "ability_06": "abilities/tyranids_commander_production_speed_2.lua",
+        "ability_07": "abilities/tyranids_commander_production_speed.lua",
+        "ability_11": "abilities/all_run!.lua"
+      },
+      "tech_slots": {
+        "research_02": "research/tyranids_lictor_implant_research.lua",
+        "research_03": "research/tyranids_lictor_adrenal_research.lua",
+        "research_04": "research/tyranids_lictor_senses_research.lua",
+        "research_05": "research/tyranids_lictor_tendrils_research.lua",
+        "research_11": "research/tyranids_commander_level1_research.lua",
+        "research_12": "research/tyranids_commander_level2_research.lua",
+        "research_13": "research/tyranids_commander_level3_research.lua",
+        "research_14": "research/tyranids_commander_level4_research.lua",
+        "research_15": "research/tyranids_commander_level5_research.lua",
+        "research_16": "research/tyranids_commander_level6_research.lua",
+        "research_17": "research/tyranids_commander_level7_research.lua",
+        "addon_01": "addons/addon_tyranids_commanders_cap_squad.lua",
+        "addon_02": "addons/addon_tyranids_commanders_cap_support.lua",
+        "addon_03": "addons/addon_tyranids_commanders_cap_relic.lua",
+        "addon_04": "addons/addon_tyranids_commanders_increase_production.lua",
+        "addon_05": "addons/addon_tyranids_commanders_increase_health.lua",
+        "addon_06": "addons/addon_tyranids_commanders_increase_morale.lua",
+        "addon_07": "addons/addon_tyranids_commanders_cap_squad_2.lua",
+        "addon_08": "addons/addon_tyranids_commanders_cap_support_2.lua",
+        "addon_09": "addons/addon_tyranids_commanders_increase_production_2.lua"
+      },
+      "cost": {
+        "requisition": 240.0,
+        "power": 0.0
+      },
+      "build_time": 55.0,
+      "builder": false,
+      "repair": {},
+      "requirements": [
+        {
+          "slot": "required_1",
+          "kind": "requirements/required_cap.lua",
+          "max_cap": 3.0,
+          "is_display_requirement": false
+        }
+      ],
+      "regeneration_decrease_in_combat": 14.0,
+      "charge_range": 30.0,
+      "speed": 24.0,
+      "sight": 45.0,
+      "name_id": "$16026060",
+      "name": "Lictor Alpha",
+      "modifiers": [
+        {
+          "slot": "modifier_01",
+          "kind": "modifiers/enable_melee_leap.lua",
+          "value": 1.0,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_player.lua",
+          "lifetime": null
+        }
+      ],
+      "charge_modifiers": []
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_neuranthrope.lua",
+      "source": "ebps/races/tyranids/troops/tyranids_neuranthrope.rgd",
+      "editor_source": "ebps/races/tyranids/troops/tyranids_neuranthrope.lua",
+      "weapons": [
+        "weapon/tyranids_zoanthropes_blast.lua",
+        "weapon/tyranids_melee_warrior.lua"
+      ],
+      "mounts": [
+        {
+          "hardpoint": "hardpoint_01",
+          "slot": "weapon_01",
+          "id": "weapon/tyranids_zoanthropes_blast.lua"
+        },
+        {
+          "hardpoint": "hardpoint_02",
+          "slot": "weapon_01",
+          "id": "weapon/tyranids_melee_warrior.lua"
+        }
+      ],
+      "hitpoints": 4500.0,
+      "armour_type": "type_armour/tp_infantry_heavy_high.lua",
+      "armour": 100.0,
+      "regeneration_rate": 2.0,
+      "abilities": {
+        "ability_01": "abilities/tyranids_zohan_warp_field.lua",
+        "ability_02": "abilities/tyranids_zohan_catalyst.lua",
+        "ability_03": "abilities/tyranids_building_woth_regen_aura.lua",
+        "ability_04": "abilities/tyranids_zohan_toxic_miasma.lua",
+        "ability_05": "abilities/tyranids_zohan_scream_aura.lua",
+        "ability_06": "abilities/tyranids_zohan_inspiring_aura.lua",
+        "ability_07": "abilities/tyranids_constant_morale_aura_neuronthrope_morale_regen_thrall_aura.lua",
+        "ability_09": "abilities/tyranids_synapse_aura.lua",
+        "ability_10": "abilities/all_run!.lua"
+      },
+      "tech_slots": {},
+      "cost": {
+        "requisition": 260.0,
+        "power": 80.0
+      },
+      "build_time": 65.0,
+      "builder": false,
+      "repair": {},
+      "requirements": [],
+      "regeneration_decrease_in_combat": 0.0,
+      "charge_range": 16.0,
+      "speed": 16.0,
+      "sight": 45.0,
+      "name_id": "$16026109",
+      "name": "Neuranthrope",
+      "modifiers": [],
+      "charge_modifiers": []
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_ravener.lua",
+      "source": "ebps/races/tyranids/troops/tyranids_ravener.rgd",
+      "editor_source": "ebps/races/tyranids/troops/tyranids_ravener.lua",
+      "weapons": [
+        "weapon/space_marine_dummy_weapon.lua",
+        "weapon/tyranids_deathspitter_ravener.lua",
+        "weapon/tyranids_bioplasma_ravener.lua",
+        "weapon/tyranids_melee_ravener.lua",
+        "weapon/tyranids_melee_ravener_rend.lua"
+      ],
+      "mounts": [
+        {
+          "hardpoint": "hardpoint_01",
+          "slot": "weapon_01",
+          "id": "weapon/space_marine_dummy_weapon.lua"
+        },
+        {
+          "hardpoint": "hardpoint_01",
+          "slot": "weapon_02",
+          "id": "weapon/tyranids_deathspitter_ravener.lua"
+        },
+        {
+          "hardpoint": "hardpoint_01",
+          "slot": "weapon_03",
+          "id": "weapon/tyranids_bioplasma_ravener.lua"
+        },
+        {
+          "hardpoint": "hardpoint_02",
+          "slot": "weapon_01",
+          "id": "weapon/tyranids_melee_ravener.lua"
+        },
+        {
+          "hardpoint": "hardpoint_02",
+          "slot": "weapon_02",
+          "id": "weapon/tyranids_melee_ravener_rend.lua"
+        },
+        {
+          "hardpoint": "hardpoint_03",
+          "slot": "weapon_01",
+          "id": "weapon/tyranids_melee_ravener.lua"
+        }
+      ],
+      "hitpoints": 500.0,
+      "armour_type": "type_armour/tp_infantry_high.lua",
+      "armour": 100.0,
+      "regeneration_rate": 2.0,
+      "abilities": {
+        "ability_01": "abilities/tyranids_tunnel_spawn.lua",
+        "ability_02": "abilities/tyranids_zohan_inspiring_aura_ravener.lua",
+        "ability_10": "abilities/all_run!.lua"
+      },
+      "tech_slots": {},
+      "cost": {
+        "requisition": 45.0,
+        "power": 0.0
+      },
+      "build_time": 7.0,
+      "builder": false,
+      "repair": {},
+      "requirements": [
+        {
+          "slot": "required_1",
+          "kind": "requirements/required_cap.lua",
+          "max_cap": 3.0,
+          "is_display_requirement": false
+        }
+      ],
+      "regeneration_decrease_in_combat": 0.0,
+      "charge_range": 30.0,
+      "speed": 24.0,
+      "sight": 30.0,
+      "name_id": "$16026160",
+      "name": "Ravener",
+      "modifiers": [],
+      "charge_modifiers": [
+        {
+          "slot": "modifier_01",
+          "kind": "modifiers/speed_maximum_modifier.lua",
+          "value": 1.25,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+          "lifetime": null
+        }
+      ]
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_ripperswarm.lua",
+      "source": "ebps/races/tyranids/troops/tyranids_ripperswarm.rgd",
+      "editor_source": "ebps/races/tyranids/troops/tyranids_ripperswarm.lua",
+      "weapons": [
+        "weapon/tyranids_melee_ripperswarm.lua"
+      ],
+      "mounts": [
+        {
+          "hardpoint": "hardpoint_02",
+          "slot": "weapon_01",
+          "id": "weapon/tyranids_melee_ripperswarm.lua"
+        }
+      ],
+      "hitpoints": 100.0,
+      "armour_type": "type_armour/tp_infantry_low.lua",
+      "armour": 100.0,
+      "regeneration_rate": 2.0,
+      "abilities": {
+        "ability_10": "abilities/all_run!.lua"
+      },
+      "tech_slots": {},
+      "cost": {
+        "requisition": 50.0,
+        "power": 0.0
+      },
+      "build_time": 10.0,
+      "builder": true,
+      "repair": {
+        "health_repaired_per_second": 25.0,
+        "percent_of_target_cost_for_full_repair": 25.0
+      },
+      "requirements": [],
+      "regeneration_decrease_in_combat": 0.0,
+      "charge_range": 16.0,
+      "speed": 16.0,
+      "sight": 20.0,
+      "name_id": "$16026010",
+      "name": "Ripper Swarm",
+      "modifiers": [
+        {
+          "slot": "modifier_01",
+          "kind": "modifiers/health_rangedamage_received_1_modifier.lua",
+          "value": 0.699999988079071,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": true,
+          "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+          "lifetime": null
+        },
+        {
+          "slot": "modifier_02",
+          "kind": "modifiers/health_rangedamage_received_2_modifier.lua",
+          "value": 0.699999988079071,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": true,
+          "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+          "lifetime": null
+        }
+      ],
+      "charge_modifiers": [
+        {
+          "slot": "modifier_01",
+          "kind": "modifiers/speed_maximum_modifier.lua",
+          "value": 1.5,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+          "lifetime": null
+        }
+      ],
+      "builds": [
+        "ebps/races/tyranids/structures/tyranids_adv_magma_vent.lua",
+        "ebps/races/tyranids/structures/tyranids_biomorph_hive.lua",
+        "ebps/races/tyranids/structures/tyranids_biotitan_hive.lua",
+        "ebps/races/tyranids/structures/tyranids_capillary_tower.lua",
+        "ebps/races/tyranids/structures/tyranids_capillary_vein.lua",
+        "ebps/races/tyranids/structures/tyranids_carnifex_hive.lua",
+        "ebps/races/tyranids/structures/tyranids_digest_pool.lua",
+        "ebps/races/tyranids/structures/tyranids_gaunt_hive.lua",
+        "ebps/races/tyranids/structures/tyranids_hq.lua",
+        "ebps/races/tyranids/structures/tyranids_mines.lua",
+        "ebps/races/tyranids/structures/tyranids_relic_hive.lua",
+        "ebps/races/tyranids/structures/tyranids_spore_chimney.lua",
+        "ebps/races/tyranids/structures/tyranids_turret.lua",
+        "ebps/races/tyranids/structures/tyranids_turret_bioacid.lua",
+        "ebps/races/tyranids/structures/tyranids_turret_bioacid_cap.lua",
+        "ebps/races/tyranids/structures/tyranids_turret_cap.lua",
+        "ebps/races/tyranids/structures/tyranids_warrior_hive.lua",
+        "ebps/races/tyranids/structures/tyranids_xeno_hive.lua"
+      ]
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_spinegaunt.lua",
+      "source": "ebps/races/tyranids/troops/tyranids_spinegaunt.rgd",
+      "editor_source": "ebps/races/tyranids/troops/tyranids_spinegaunt.lua",
+      "weapons": [
+        "weapon/tyranids_spinefist_gaunt.lua",
+        "weapon/tyranids_melee_spinegaunt.lua"
+      ],
+      "mounts": [
+        {
+          "hardpoint": "hardpoint_01",
+          "slot": "weapon_01",
+          "id": "weapon/tyranids_spinefist_gaunt.lua"
+        },
+        {
+          "hardpoint": "hardpoint_02",
+          "slot": "weapon_01",
+          "id": "weapon/tyranids_melee_spinegaunt.lua"
+        }
+      ],
+      "hitpoints": 150.0,
+      "armour_type": "type_armour/tp_infantry_med.lua",
+      "armour": 95.0,
+      "regeneration_rate": 1.5,
+      "abilities": {
+        "ability_08": "abilities/tyranids_groupswarm.lua",
+        "ability_10": "abilities/all_run!.lua"
+      },
+      "tech_slots": {},
+      "cost": {
+        "requisition": 7.5,
+        "power": 0.0
+      },
+      "build_time": 3.0,
+      "builder": false,
+      "repair": {},
+      "requirements": [],
+      "regeneration_decrease_in_combat": 0.5,
+      "charge_range": 10.0,
+      "speed": 16.0,
+      "sight": 25.0,
+      "name_id": "$16026050",
+      "name": "Spinegaunt",
+      "modifiers": [],
+      "charge_modifiers": [
+        {
+          "slot": "modifier_01",
+          "kind": "modifiers/speed_maximum_modifier.lua",
+          "value": 1.2000000476837158,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+          "lifetime": null
+        }
+      ]
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_spore_cluster.lua",
+      "source": "ebps/races/tyranids/troops/tyranids_spore_cluster.rgd",
+      "editor_source": "ebps/races/tyranids/troops/tyranids_spore_cluster.lua",
+      "weapons": [
+        "weapon/tyranids_spore_cluster.lua",
+        "weapon/tyranids_melee_termagant.lua"
+      ],
+      "mounts": [
+        {
+          "hardpoint": "hardpoint_01",
+          "slot": "weapon_01",
+          "id": "weapon/tyranids_spore_cluster.lua"
+        },
+        {
+          "hardpoint": "hardpoint_02",
+          "slot": "weapon_01",
+          "id": "weapon/tyranids_melee_termagant.lua"
+        }
+      ],
+      "hitpoints": 113.0,
+      "armour_type": "type_armour/tp_infantry_low.lua",
+      "armour": 100.0,
+      "regeneration_rate": 1.0,
+      "abilities": {},
+      "tech_slots": {},
+      "cost": {
+        "requisition": 25.0,
+        "power": 0.0
+      },
+      "build_time": 3.0,
+      "builder": false,
+      "repair": {},
+      "requirements": [],
+      "regeneration_decrease_in_combat": 222.0,
+      "charge_range": 40.0,
+      "speed": 22.0,
+      "sight": 15.0,
+      "name_id": "$16026180",
+      "name": "Spore Cluster",
+      "modifiers": [],
+      "charge_modifiers": [
+        {
+          "slot": "modifier_01",
+          "kind": "modifiers/speed_maximum_modifier.lua",
+          "value": 1.100000023841858,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+          "lifetime": null
+        }
+      ]
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_spore_cluster_spam.lua",
+      "source": "ebps/races/tyranids/troops/tyranids_spore_cluster_spam.rgd",
+      "editor_source": "ebps/races/tyranids/troops/tyranids_spore_cluster_spam.lua",
+      "weapons": [
+        "weapon/tyranids_spore_cluster.lua",
+        "weapon/tyranids_melee_termagant.lua"
+      ],
+      "mounts": [
+        {
+          "hardpoint": "hardpoint_01",
+          "slot": "weapon_01",
+          "id": "weapon/tyranids_spore_cluster.lua"
+        },
+        {
+          "hardpoint": "hardpoint_02",
+          "slot": "weapon_01",
+          "id": "weapon/tyranids_melee_termagant.lua"
+        }
+      ],
+      "hitpoints": 113.0,
+      "armour_type": "type_armour/tp_infantry_low.lua",
+      "armour": 100.0,
+      "regeneration_rate": 1.0,
+      "abilities": {},
+      "tech_slots": {},
+      "cost": {
+        "requisition": 0.0,
+        "power": 0.0
+      },
+      "build_time": 50.0,
+      "builder": false,
+      "repair": {},
+      "requirements": [],
+      "regeneration_decrease_in_combat": 222.0,
+      "charge_range": 40.0,
+      "speed": 22.0,
+      "sight": 15.0,
+      "name_id": "$16025050",
+      "name": "",
+      "modifiers": [],
+      "charge_modifiers": [
+        {
+          "slot": "modifier_01",
+          "kind": "modifiers/speed_maximum_modifier.lua",
+          "value": 1.100000023841858,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+          "lifetime": null
+        }
+      ]
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_swarmlord.lua",
+      "source": "ebps/races/tyranids/troops/tyranids_swarmlord.rgd",
+      "editor_source": "ebps/races/tyranids/troops/tyranids_swarmlord.lua",
+      "weapons": [
+        "weapon/tyranids_melee_swarmlord.lua"
+      ],
+      "mounts": [
+        {
+          "hardpoint": "hardpoint_01",
+          "slot": "weapon_01",
+          "id": "weapon/tyranids_melee_swarmlord.lua"
+        },
+        {
+          "hardpoint": "hardpoint_02",
+          "slot": "weapon_01",
+          "id": "weapon/tyranids_melee_swarmlord.lua"
+        },
+        {
+          "hardpoint": "hardpoint_03",
+          "slot": "weapon_01",
+          "id": "weapon/tyranids_melee_swarmlord.lua"
+        },
+        {
+          "hardpoint": "hardpoint_04",
+          "slot": "weapon_01",
+          "id": "weapon/tyranids_melee_swarmlord.lua"
+        }
+      ],
+      "hitpoints": 40000.0,
+      "armour_type": "type_armour/tp_commander.lua",
+      "armour": 106.0,
+      "regeneration_rate": 100.0,
+      "abilities": {
+        "ability_01": "abilitys/tyranids_swarmlord_defense.lua",
+        "ability_02": "abilities/tyranids_swarmlord_inspiring_aura.lua",
+        "ability_03": "abilities/tyranids_swarmlord_scream_aura.lua",
+        "ability_04": "abilitys/tyranids_swarmlord_scream.lua",
+        "ability_05": "abilitys/tyranids_swarmlord_synapse.lua",
+        "ability_06": "abilities/tyranids_bio_bomb.lua",
+        "ability_07": "abilities/tyranids_constant_morale_aura_swarmlord.lua",
+        "ability_08": "abilities/tyranids_swarmlord_planet_siphon_global_synapse_network.lua",
+        "ability_09": "abilities/tyranids_building_synapse_aura.lua",
+        "ability_10": "abilities/tyranids_building_miasma.lua",
+        "ability_11": "abilities/tyranids_building_synapse_aurax2.lua",
+        "ability_12": "abilities/tyranids_building_miasmax2.lua",
+        "ability_20": "abilities/all_run!.lua"
+      },
+      "tech_slots": {
+        "research_01": "research/tyranids_swarmlord_blades_research.lua",
+        "research_02": "research/tyranids_swarmlord_carapace_research.lua",
+        "research_03": "research/tyranids_swarmlord_regeneration_research.lua",
+        "research_04": "research/tyranids_swarmlord_abilities_research.lua",
+        "research_11": "research/tyranids_commander_level1_research.lua",
+        "research_12": "research/tyranids_commander_level2_research.lua",
+        "research_13": "research/tyranids_commander_level3_research.lua",
+        "research_14": "research/tyranids_commander_level4_research.lua",
+        "research_15": "research/tyranids_commander_level5_research.lua",
+        "research_16": "research/tyranids_commander_level6_research.lua",
+        "research_17": "research/tyranids_commander_level7_research.lua",
+        "addon_01": "addons/addon_tyranids_commanders_cap_squad.lua",
+        "addon_02": "addons/addon_tyranids_commanders_cap_support.lua",
+        "addon_03": "addons/addon_tyranids_commanders_cap_relic.lua",
+        "addon_04": "addons/addon_tyranids_commanders_increase_production.lua",
+        "addon_05": "addons/addon_tyranids_commanders_increase_health.lua",
+        "addon_06": "addons/addon_tyranids_commanders_increase_morale.lua",
+        "addon_07": "addons/addon_tyranids_commanders_cap_squad_2.lua",
+        "addon_08": "addons/addon_tyranids_commanders_cap_support_2.lua",
+        "addon_09": "addons/addon_tyranids_commanders_increase_production_2.lua"
+      },
+      "cost": {
+        "requisition": 8000.0,
+        "power": 4000.0
+      },
+      "build_time": 300.0,
+      "builder": false,
+      "repair": {},
+      "requirements": [
+        {
+          "slot": "required_1",
+          "kind": "requirements/required_cap.lua",
+          "max_cap": 1.0,
+          "is_display_requirement": false
+        }
+      ],
+      "regeneration_decrease_in_combat": 50.0,
+      "charge_range": 16.0,
+      "speed": 20.0,
+      "sight": 40.0,
+      "name_id": "$16026187",
+      "name": "Swarmlord",
+      "modifiers": [
+        {
+          "slot": "modifier_01",
+          "kind": "modifiers/enable_squad_jump.lua",
+          "value": -1.0,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+          "lifetime": null
+        }
+      ],
+      "charge_modifiers": []
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_termagant.lua",
+      "source": "ebps/races/tyranids/troops/tyranids_termagant.rgd",
+      "editor_source": "ebps/races/tyranids/troops/tyranids_termagant.lua",
+      "weapons": [
+        "weapon/tyranids_fleshborer_gaunt.lua",
+        "weapon/tyranids_devourer_gaunt.lua",
+        "weapon/tyranids_melee_termagant.lua"
+      ],
+      "mounts": [
+        {
+          "hardpoint": "hardpoint_01",
+          "slot": "weapon_01",
+          "id": "weapon/tyranids_fleshborer_gaunt.lua"
+        },
+        {
+          "hardpoint": "hardpoint_01",
+          "slot": "weapon_02",
+          "id": "weapon/tyranids_devourer_gaunt.lua"
+        },
+        {
+          "hardpoint": "hardpoint_02",
+          "slot": "weapon_01",
+          "id": "weapon/tyranids_melee_termagant.lua"
+        }
+      ],
+      "hitpoints": 300.0,
+      "armour_type": "type_armour/tp_infantry_med.lua",
+      "armour": 100.0,
+      "regeneration_rate": 1.0,
+      "abilities": {
+        "ability_09": "abilities/tyranids_groupswarm.lua",
+        "ability_10": "abilities/all_run!.lua"
+      },
+      "tech_slots": {},
+      "cost": {
+        "requisition": 30.0,
+        "power": 0.0
+      },
+      "build_time": 2.0,
+      "builder": false,
+      "repair": {},
+      "requirements": [],
+      "regeneration_decrease_in_combat": 0.0,
+      "charge_range": 20.0,
+      "speed": 17.0,
+      "sight": 25.0,
+      "name_id": "$16026020",
+      "name": "Termagant",
+      "modifiers": [],
+      "charge_modifiers": [
+        {
+          "slot": "modifier_01",
+          "kind": "modifiers/speed_maximum_modifier.lua",
+          "value": 1.2999999523162842,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+          "lifetime": null
+        }
+      ]
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_trygon.lua",
+      "source": "ebps/races/tyranids/troops/tyranids_trygon.rgd",
+      "editor_source": "ebps/races/tyranids/troops/tyranids_trygon.lua",
+      "weapons": [
+        "weapon/tyranids_melee_trygon.lua",
+        "weapon/tyranids_melee_trygon_crushclaw.lua"
+      ],
+      "mounts": [
+        {
+          "hardpoint": "hardpoint_01",
+          "slot": "weapon_01",
+          "id": "weapon/tyranids_melee_trygon.lua"
+        },
+        {
+          "hardpoint": "hardpoint_01",
+          "slot": "weapon_02",
+          "id": "weapon/tyranids_melee_trygon_crushclaw.lua"
+        },
+        {
+          "hardpoint": "hardpoint_02",
+          "slot": "weapon_01",
+          "id": "weapon/tyranids_melee_trygon.lua"
+        },
+        {
+          "hardpoint": "hardpoint_02",
+          "slot": "weapon_02",
+          "id": "weapon/tyranids_melee_trygon_crushclaw.lua"
+        },
+        {
+          "hardpoint": "hardpoint_03",
+          "slot": "weapon_01",
+          "id": "weapon/tyranids_melee_trygon.lua"
+        },
+        {
+          "hardpoint": "hardpoint_03",
+          "slot": "weapon_02",
+          "id": "weapon/tyranids_melee_trygon_crushclaw.lua"
+        },
+        {
+          "hardpoint": "hardpoint_04",
+          "slot": "weapon_01",
+          "id": "weapon/tyranids_melee_trygon.lua"
+        },
+        {
+          "hardpoint": "hardpoint_04",
+          "slot": "weapon_02",
+          "id": "weapon/tyranids_melee_trygon_crushclaw.lua"
+        }
+      ],
+      "hitpoints": 14700.0,
+      "armour_type": "type_armour/tp_monster_high.lua",
+      "armour": 100.0,
+      "regeneration_rate": 30.0,
+      "abilities": {
+        "ability_01": "abilities/tyranids_trygon_storm.lua",
+        "ability_02": "abilities/tyranids_bioplasma_trygon.lua",
+        "ability_03": "abilities/tyranids_tunnel_spawn.lua",
+        "ability_10": "abilities/all_run!.lua"
+      },
+      "tech_slots": {},
+      "cost": {
+        "requisition": 1000.0,
+        "power": 0.0
+      },
+      "build_time": 90.0,
+      "builder": false,
+      "repair": {},
+      "requirements": [
+        {
+          "slot": "required_1",
+          "kind": "requirements/required_cap.lua",
+          "max_cap": 1.0,
+          "is_display_requirement": false
+        }
+      ],
+      "regeneration_decrease_in_combat": 10.0,
+      "charge_range": 30.0,
+      "speed": 36.0,
+      "sight": 40.0,
+      "name_id": "$16026170",
+      "name": "Trygon",
+      "modifiers": [],
+      "charge_modifiers": [
+        {
+          "slot": "modifier_01",
+          "kind": "modifiers/speed_maximum_modifier.lua",
+          "value": 1.3333300352096558,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+          "lifetime": null
+        }
+      ]
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_tyrant_guard.lua",
+      "source": "ebps/races/tyranids/troops/tyranids_tyrant_guard.rgd",
+      "editor_source": "ebps/races/tyranids/troops/tyranids_tyrant_guard.lua",
+      "weapons": [
+        "weapon/tyranids_melee_tyrant_guard.lua",
+        "weapon/tyranids_melee_tyrant_guard_crushclaw.lua"
+      ],
+      "mounts": [
+        {
+          "hardpoint": "hardpoint_01",
+          "slot": "weapon_01",
+          "id": "weapon/tyranids_melee_tyrant_guard.lua"
+        },
+        {
+          "hardpoint": "hardpoint_01",
+          "slot": "weapon_02",
+          "id": "weapon/tyranids_melee_tyrant_guard_crushclaw.lua"
+        }
+      ],
+      "hitpoints": 8500.0,
+      "armour_type": "type_armour/tp_monster_med.lua",
+      "armour": 103.0,
+      "regeneration_rate": 22.0,
+      "abilities": {
+        "ability_01": "abilities/tyranids_tyrant_guard_hive_guard_shell.lua",
+        "ability_10": "abilities/all_run!.lua"
+      },
+      "tech_slots": {},
+      "cost": {
+        "requisition": 500.0,
+        "power": 0.0
+      },
+      "build_time": 45.0,
+      "builder": false,
+      "repair": {},
+      "requirements": [
+        {
+          "slot": "required_1",
+          "kind": "requirements/global_required_addon.lua",
+          "global_addon_name": "addons/tyranids_hq_addon_2.lua",
+          "is_display_requirement": false
+        }
+      ],
+      "regeneration_decrease_in_combat": -8.0,
+      "charge_range": 30.0,
+      "speed": 13.0,
+      "sight": 30.0,
+      "name_id": "$16026090",
+      "name": "Tyrant Guard",
+      "modifiers": [
+        {
+          "slot": "modifier_01",
+          "kind": "modifiers/health_rangedamage_received_1_modifier.lua",
+          "value": 0.5,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+          "lifetime": null
+        },
+        {
+          "slot": "modifier_02",
+          "kind": "modifiers/health_rangedamage_received_2_modifier.lua",
+          "value": 0.800000011920929,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+          "lifetime": null
+        }
+      ],
+      "charge_modifiers": [
+        {
+          "slot": "modifier_01",
+          "kind": "modifiers/speed_maximum_modifier.lua",
+          "value": 1.2999999523162842,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+          "lifetime": null
+        }
+      ]
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_warrior.lua",
+      "source": "ebps/races/tyranids/troops/tyranids_warrior.rgd",
+      "editor_source": "ebps/races/tyranids/troops/tyranids_warrior.lua",
+      "weapons": [
+        "weapon/tyranids_melee_warrior.lua",
+        "weapon/tyranids_melee_warrior_rend.lua",
+        "weapon/tyranids_devourer_warrior.lua",
+        "weapon/tyranids_deathspitter_warrior.lua",
+        "weapon/tyranids_venom_canon_warrior.lua",
+        "weapon/chaos_marine_dummy_weapon.lua",
+        "weapon/tyranids_bioplasma_warrior.lua"
+      ],
+      "mounts": [
+        {
+          "hardpoint": "hardpoint_01",
+          "slot": "weapon_01",
+          "id": "weapon/tyranids_melee_warrior.lua"
+        },
+        {
+          "hardpoint": "hardpoint_01",
+          "slot": "weapon_02",
+          "id": "weapon/tyranids_melee_warrior_rend.lua"
+        },
+        {
+          "hardpoint": "hardpoint_01",
+          "slot": "weapon_03",
+          "id": "weapon/tyranids_devourer_warrior.lua"
+        },
+        {
+          "hardpoint": "hardpoint_01",
+          "slot": "weapon_04",
+          "id": "weapon/tyranids_deathspitter_warrior.lua"
+        },
+        {
+          "hardpoint": "hardpoint_01",
+          "slot": "weapon_05",
+          "id": "weapon/tyranids_venom_canon_warrior.lua"
+        },
+        {
+          "hardpoint": "hardpoint_02",
+          "slot": "weapon_01",
+          "id": "weapon/tyranids_melee_warrior.lua"
+        },
+        {
+          "hardpoint": "hardpoint_03",
+          "slot": "weapon_01",
+          "id": "weapon/chaos_marine_dummy_weapon.lua"
+        },
+        {
+          "hardpoint": "hardpoint_03",
+          "slot": "weapon_02",
+          "id": "weapon/tyranids_bioplasma_warrior.lua"
+        }
+      ],
+      "hitpoints": 1100.0,
+      "armour_type": "type_armour/tp_infantry_heavy_med.lua",
+      "armour": 101.0,
+      "regeneration_rate": 2.0,
+      "abilities": {
+        "ability_02": "abilities/tyranids_constant_morale_aura_warriors_morale_regen_thrall_aura.lua",
+        "ability_10": "abilities/all_run!.lua"
+      },
+      "tech_slots": {},
+      "cost": {
+        "requisition": 70.0,
+        "power": 0.0
+      },
+      "build_time": 8.0,
+      "builder": false,
+      "repair": {},
+      "requirements": [],
+      "regeneration_decrease_in_combat": 0.0,
+      "charge_range": 20.0,
+      "speed": 16.0,
+      "sight": 30.0,
+      "name_id": "$16026070",
+      "name": "Warrior",
+      "modifiers": [
+        {
+          "slot": "modifier_01",
+          "kind": "modifiers/enable_melee_leap.lua",
+          "value": 1.0,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_player.lua",
+          "lifetime": null
+        }
+      ],
+      "charge_modifiers": []
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_warrior_hvy.lua",
+      "source": "ebps/races/tyranids/troops/tyranids_warrior_hvy.rgd",
+      "editor_source": "ebps/races/tyranids/troops/tyranids_warrior_hvy.lua",
+      "weapons": [
+        "weapon/tyranids_melee_warrior_rend.lua",
+        "weapon/tyranids_melee_warrior.lua",
+        "weapon/chaos_marine_dummy_weapon.lua",
+        "weapon/tyranids_bioplasma_warrior.lua"
+      ],
+      "mounts": [
+        {
+          "hardpoint": "hardpoint_01",
+          "slot": "weapon_01",
+          "id": "weapon/tyranids_melee_warrior_rend.lua"
+        },
+        {
+          "hardpoint": "hardpoint_02",
+          "slot": "weapon_01",
+          "id": "weapon/tyranids_melee_warrior.lua"
+        },
+        {
+          "hardpoint": "hardpoint_03",
+          "slot": "weapon_01",
+          "id": "weapon/chaos_marine_dummy_weapon.lua"
+        },
+        {
+          "hardpoint": "hardpoint_03",
+          "slot": "weapon_02",
+          "id": "weapon/tyranids_bioplasma_warrior.lua"
+        }
+      ],
+      "hitpoints": 1400.0,
+      "armour_type": "type_armour/tp_infantry_heavy_med.lua",
+      "armour": 102.0,
+      "regeneration_rate": 2.0,
+      "abilities": {
+        "ability_10": "abilities/all_run!.lua"
+      },
+      "tech_slots": {},
+      "cost": {
+        "requisition": 110.0,
+        "power": 0.0
+      },
+      "build_time": 6.75,
+      "builder": false,
+      "repair": {},
+      "requirements": [
+        {
+          "slot": "required_1",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_warrior_hive.lua",
+          "is_display_requirement": false
+        },
+        {
+          "slot": "required_2",
+          "kind": "requirements/global_required_addon.lua",
+          "global_addon_name": "addons/tyranids_hq_addon_1.lua",
+          "is_display_requirement": false
+        }
+      ],
+      "regeneration_decrease_in_combat": 0.0,
+      "charge_range": 18.0,
+      "speed": 14.0,
+      "sight": 30.0,
+      "name_id": "$16026080",
+      "name": "Elite Warrior with Rending Claw",
+      "modifiers": [
+        {
+          "slot": "modifier_01",
+          "kind": "modifiers/population_cap_player_modifier.lua",
+          "value": 1.0,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_addition.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_player.lua",
+          "lifetime": null
+        }
+      ],
+      "charge_modifiers": [
+        {
+          "slot": "modifier_01",
+          "kind": "modifiers/speed_maximum_modifier.lua",
+          "value": 1.5,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+          "lifetime": null
+        }
+      ]
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_warrior_hvy_bs.lua",
+      "source": "ebps/races/tyranids/troops/tyranids_warrior_hvy_bs.rgd",
+      "editor_source": "ebps/races/tyranids/troops/tyranids_warrior_hvy_bs.lua",
+      "weapons": [
+        "weapon/tyranids_deathspitter_warrior.lua",
+        "weapon/tyranids_melee_warrior.lua"
+      ],
+      "mounts": [
+        {
+          "hardpoint": "hardpoint_01",
+          "slot": "weapon_01",
+          "id": "weapon/tyranids_deathspitter_warrior.lua"
+        },
+        {
+          "hardpoint": "hardpoint_02",
+          "slot": "weapon_01",
+          "id": "weapon/tyranids_melee_warrior.lua"
+        }
+      ],
+      "hitpoints": 1400.0,
+      "armour_type": "type_armour/tp_infantry_heavy_med.lua",
+      "armour": 102.0,
+      "regeneration_rate": 2.0,
+      "abilities": {
+        "ability_10": "abilities/all_run!.lua"
+      },
+      "tech_slots": {},
+      "cost": {
+        "requisition": 110.0,
+        "power": 0.0
+      },
+      "build_time": 7.5,
+      "builder": false,
+      "repair": {},
+      "requirements": [
+        {
+          "slot": "required_1",
+          "kind": "requirements/required_structure.lua",
+          "structure_name": "ebps/races/tyranids/structures/tyranids_warrior_hive.lua",
+          "is_display_requirement": false
+        },
+        {
+          "slot": "required_2",
+          "kind": "requirements/global_required_addon.lua",
+          "global_addon_name": "addons/tyranids_hq_addon_1.lua",
+          "is_display_requirement": false
+        }
+      ],
+      "regeneration_decrease_in_combat": 0.0,
+      "charge_range": 18.0,
+      "speed": 16.0,
+      "sight": 30.0,
+      "name_id": "$16026077",
+      "name": "Elite Warrior with Deathspitter",
+      "modifiers": [
+        {
+          "slot": "modifier_01",
+          "kind": "modifiers/population_cap_player_modifier.lua",
+          "value": 1.0,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_addition.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_player.lua",
+          "lifetime": null
+        }
+      ],
+      "charge_modifiers": [
+        {
+          "slot": "modifier_01",
+          "kind": "modifiers/speed_maximum_modifier.lua",
+          "value": 1.5,
+          "target": "",
+          "probability": 1.0,
+          "exclusive": false,
+          "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+          "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+          "lifetime": null
+        }
+      ]
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_woth.lua",
+      "source": "ebps/races/tyranids/troops/tyranids_woth.rgd",
+      "editor_source": "ebps/races/tyranids/troops/tyranids_woth.lua",
+      "weapons": [],
+      "mounts": [],
+      "hitpoints": 5.0,
+      "armour_type": "type_armour/tp_hivefleet.lua",
+      "armour": 100.0,
+      "regeneration_rate": -0.20000000298023224,
+      "abilities": {
+        "ability_01": "abilities/tyranids_hivemind_hivestrike.lua",
+        "ability_02": "abilities/tyranids_hivemind_reveal.lua",
+        "ability_03": "abilities/tyranids_hivemind_infest.lua",
+        "ability_04": "abilities/tyranids_hivemind_tyranoform.lua",
+        "ability_05": "abilities/tyranids_hivemind_hivestrike_greater.lua",
+        "ability_06": "abilities/tyranids_hivemind_eatworld.lua",
+        "ability_08": "abilities/tyranids_woth_slowdeath.lua"
+      },
+      "tech_slots": {},
+      "cost": {
+        "requisition": 0.0,
+        "power": 0.0
+      },
+      "build_time": 1.0,
+      "builder": false,
+      "repair": {},
+      "requirements": [],
+      "regeneration_decrease_in_combat": 0.0,
+      "charge_range": null,
+      "speed": 0.0,
+      "sight": 0.0,
+      "name_id": "$16026227",
+      "name": "Hivemind",
+      "modifiers": [],
+      "charge_modifiers": []
+    },
+    {
+      "id": "ebps/races/tyranids/troops/tyranids_zoanthropes.lua",
+      "source": "ebps/races/tyranids/troops/tyranids_zoanthropes.rgd",
+      "editor_source": "ebps/races/tyranids/troops/tyranids_zoanthropes.lua",
+      "weapons": [
+        "weapon/tyranids_zoanthropes_blast.lua",
+        "weapon/tyranids_melee_warrior.lua"
+      ],
+      "mounts": [
+        {
+          "hardpoint": "hardpoint_01",
+          "slot": "weapon_01",
+          "id": "weapon/tyranids_zoanthropes_blast.lua"
+        },
+        {
+          "hardpoint": "hardpoint_02",
+          "slot": "weapon_01",
+          "id": "weapon/tyranids_melee_warrior.lua"
+        }
+      ],
+      "hitpoints": 3000.0,
+      "armour_type": "type_armour/tp_infantry_heavy_med.lua",
+      "armour": 100.0,
+      "regeneration_rate": 2.0,
+      "abilities": {
+        "ability_01": "abilities/tyranids_zohan_warp_field.lua",
+        "ability_02": "abilities/tyranids_building_woth_regen_aura.lua",
+        "ability_03": "abilities/tyranids_zohan_toxic_miasma.lua",
+        "ability_04": "abilities/tyranids_zohan_scream_aura.lua",
+        "ability_05": "abilities/tyranids_zohan_inspiring_aura.lua",
+        "ability_06": "abilities/tyranids_constant_morale_aura_zoanthrope_morale_regen_thrall_aura.lua",
+        "ability_09": "abilities/tyranids_synapse_aura.lua",
+        "ability_10": "abilities/all_run!.lua"
+      },
+      "tech_slots": {},
+      "cost": {
+        "requisition": 180.0,
+        "power": 60.0
+      },
+      "build_time": 32.0,
+      "builder": false,
+      "repair": {},
+      "requirements": [],
+      "regeneration_decrease_in_combat": 0.0,
+      "charge_range": 16.0,
+      "speed": 16.0,
+      "sight": 45.0,
+      "name_id": "$16026110",
+      "name": "Zoanthrope",
+      "modifiers": [],
+      "charge_modifiers": []
+    }
+  ]
+}

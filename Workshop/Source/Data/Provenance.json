@@ -1,0 +1,675 @@
+{
+  "schema": 1,
+  "source": "Ultimate Apocalypse 18955a hotfix 2 with Tyranids_Art",
+  "package_sha256": "2e7095ff1ddaef7ff04830aaa567e77a09892f60136affadaa707ce68b16c900",
+  "objects": {
+    "Spinegaunt": {
+      "id": "ebps/races/tyranids/troops/tyranids_spinegaunt.lua",
+      "animator": "races/tyranids/troops/spinegaunt",
+      "active": {
+        "whm": {
+          "member": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/spinegaunt.whm",
+          "sha256": "db24d87fd1b2a56075c7c55690b16e1bc56655f2b5fa5e84a59734e4dd6c00ca"
+        },
+        "whe": {
+          "member": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/spinegaunt.whe",
+          "sha256": "19e6f4053e2e7bb65b42aa8f2c2754ecc388ada9e3ef8355c0f0971180799696"
+        }
+      },
+      "export": {
+        "whe": {
+          "plugin": "WHE Plugin",
+          "version": 1,
+          "export_label": "Kavey",
+          "date": "June 29, 2008, 11:05:18 PM"
+        },
+        "whm": {
+          "plugin": "WHMPlugin",
+          "version": 1,
+          "export_label": "Kavey",
+          "date": "June 29, 2008, 11:07:04 PM"
+        }
+      }
+    },
+    "RipperSwarm": {
+      "id": "ebps/races/tyranids/troops/tyranids_ripperswarm.lua",
+      "animator": "races/tyranids/troops/ripper",
+      "active": {
+        "whm": {
+          "member": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/ripper.whm",
+          "sha256": "4e152d25b5ac95970e8839658eb682ff285004389b4c9c7b7dbadf6cdac29b06"
+        },
+        "whe": {
+          "member": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/ripper.whe",
+          "sha256": "530595aa399c1bab80c7c7f007713d86344f3c1bc36da9aac076e654d2cdde52"
+        }
+      },
+      "export": {
+        "whe": {
+          "plugin": "WHE Plugin",
+          "version": 1,
+          "export_label": "Kavey",
+          "date": "June 29, 2008, 8:18:05 PM"
+        },
+        "whm": {
+          "plugin": "WHMPlugin",
+          "version": 1,
+          "export_label": "David",
+          "date": "February 11, 2007, 8:11:00 PM"
+        }
+      }
+    },
+    "TermagantUA": {
+      "id": "ebps/races/tyranids/troops/tyranids_termagant.lua",
+      "animator": "races/tyranids/troops/termagaunt",
+      "active": {
+        "whm": {
+          "member": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/termagaunt.whm",
+          "sha256": "88544fa89b15bf87c63b0cd1cd800d76867ef0de0ccf67fa9e08fe16351f7fd5"
+        },
+        "whe": {
+          "member": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/termagaunt.whe",
+          "sha256": "56df8be5523034371d054fb8b5106ec8fe1b41c10ebfb65d3253e7b064db8394"
+        }
+      },
+      "export": {
+        "whe": {
+          "plugin": "WHE Plugin",
+          "version": 1,
+          "export_label": "Kavey",
+          "date": "June 30, 2008, 2:14:43 AM"
+        },
+        "whm": {
+          "plugin": "WHMPlugin",
+          "version": 1,
+          "export_label": "Kavey",
+          "date": "June 29, 2008, 11:03:41 PM"
+        }
+      }
+    },
+    "HormagauntUA": {
+      "id": "ebps/races/tyranids/troops/tyranids_hormagaunt.lua",
+      "animator": "races/tyranids/troops/hormagaunt",
+      "active": {
+        "whm": {
+          "member": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/hormagaunt.whm",
+          "sha256": "dc3c4aedba83801b7d7fbe063128ab9e1ee9c60c9cd283259ed56b7af16974cb"
+        },
+        "whe": {
+          "member": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/hormagaunt.whe",
+          "sha256": "d1e45e39f9992759f49dae851e27a2edc86bf9174bbb5ecc9b6c661cab90a9cd"
+        }
+      },
+      "export": {
+        "whe": {
+          "plugin": "WHE Plugin",
+          "version": 1,
+          "export_label": "Marcos2_Admin",
+          "date": "December 17, 2015, 7:54:46 PM"
+        },
+        "whm": {
+          "plugin": "WHMPlugin",
+          "version": 1,
+          "export_label": "Kavey",
+          "date": "June 29, 2008, 11:10:20 PM"
+        }
+      }
+    },
+    "BroodlordCommander": {
+      "id": "ebps/races/tyranids/troops/tyranids_broodlord_commander.lua",
+      "animator": "races/ua_tyranids/troops/broodlord_strain",
+      "active": {
+        "whm": {
+          "member": "UltimateApocalypse_18955a_hotfix2/data/art/ebps/races/ua_tyranids/troops/broodlord_strain.whm",
+          "sha256": "8906eefd463f8b01f5496fdda7863c020cc4122bfe5171eccadcb6ec81c09216"
+        },
+        "whe": {
+          "member": "UltimateApocalypse_18955a_hotfix2/data/art/ebps/races/ua_tyranids/troops/broodlord_strain.whe",
+          "sha256": "39934c232124ec3c00256e99abcf2914188b7d793c4c7e44f8349bae772ef901"
+        }
+      },
+      "export": {
+        "whe": {
+          "plugin": "WHE Plugin",
+          "version": 1,
+          "export_label": "JangoXIII",
+          "date": "April 06, 2022, 10:10:44 AM"
+        },
+        "whm": {
+          "plugin": "WHMPlugin",
+          "version": 1,
+          "export_label": "JangoXIII",
+          "date": "April 06, 2022, 10:09:44 AM"
+        }
+      }
+    },
+    "SporeCluster": {
+      "id": "ebps/races/tyranids/troops/tyranids_spore_cluster.lua",
+      "animator": "Races/tyranids/troops/sporemines",
+      "active": {
+        "whm": {
+          "member": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/sporemines.whm",
+          "sha256": "ba9f5417f50e62f9389c5c59167ed535027875deab4bdc6f952f9e6cad3590d4"
+        },
+        "whe": {
+          "member": "UltimateApocalypse_18955a_hotfix2/data/art/ebps/races/tyranids/troops/sporemines.whe",
+          "sha256": "b9281c4d01b13ce0dca9d3d9fc023df54786b2f9281fc7c7294829d8c6b7e527"
+        }
+      },
+      "export": {
+        "whe": {
+          "plugin": "WHE Plugin",
+          "version": 1,
+          "export_label": "Jonathon",
+          "date": "February 19, 2017, 11:24:37 PM"
+        },
+        "whm": {
+          "plugin": "WHMPlugin",
+          "version": 1,
+          "export_label": "Marcos2_Admin",
+          "date": "December 24, 2015, 3:12:17 PM"
+        }
+      }
+    },
+    "Warrior": {
+      "id": "ebps/races/tyranids/troops/tyranids_warrior.lua",
+      "animator": "races/tyranids/troops/warrior",
+      "active": {
+        "whm": {
+          "member": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/warrior.whm",
+          "sha256": "5754838067c694763d603f5b7801861864983fbda4b022733e93c29cc2efd127"
+        },
+        "whe": {
+          "member": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/warrior.whe",
+          "sha256": "6cba018e5ccae5d125e72cd73d00ab4e94df2ed3e95715449883ae1f7b49e01c"
+        }
+      },
+      "export": {
+        "whe": {
+          "plugin": "WHE Plugin",
+          "version": 1,
+          "export_label": "Marcos2_Admin",
+          "date": "December 18, 2015, 4:16:17 PM"
+        },
+        "whm": {
+          "plugin": "WHMPlugin",
+          "version": 1,
+          "declared_length": 9,
+          "export_label": "Marcos",
+          "actual_length": 6,
+          "date": "August 12, 2020, 1:20:02 PM",
+          "payload_hex": "09 00 00 00 57 48 4d 50 6c 75 67 69 6e 01 00 00 00 09 00 00 00 4d 61 72 63 6f 73 1b 00 00 00 41 75 67 75 73 74 20 31 32 2c 20 32 30 32 30 2c 20 31 3a 32 30 3a 30 32 20 50 4d",
+          "observation": "Stored length 9, six label bytes before the only complete date."
+        }
+      }
+    },
+    "Carnifex": {
+      "id": "ebps/races/tyranids/troops/tyranids_carnifex.lua",
+      "animator": "Races/tyranids/Troops/carnifex",
+      "active": {
+        "whm": {
+          "member": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/carnifex.whm",
+          "sha256": "cb9d431d56a119d8ab3ac815b231c36239e7c2a1414278543871d18746ac9358"
+        },
+        "whe": {
+          "member": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/carnifex.whe",
+          "sha256": "46b980c188b7d21ac12f6e5a5d11e616b539043b1efa541007cdf7bd83e6ac69"
+        }
+      },
+      "export": {
+        "whe": {
+          "plugin": "WHE Plugin",
+          "version": 1,
+          "export_label": "Marcos2_Admin",
+          "date": "December 17, 2015, 5:36:09 PM"
+        },
+        "whm": {
+          "plugin": "WHMPlugin",
+          "version": 1,
+          "export_label": "Marcos2_Admin",
+          "date": "July 05, 2014, 1:46:33 AM"
+        }
+      }
+    },
+    "Genestealer": {
+      "id": "ebps/races/tyranids/troops/tyranids_genestealer.lua",
+      "animator": "races/ua_tyranids/troops/genestealer",
+      "active": {
+        "whm": {
+          "member": "UltimateApocalypse_18955a_hotfix2/data/art/ebps/races/ua_tyranids/troops/genestealer.whm",
+          "sha256": "7f9621d4610c2b2ad9cc94dcaa60239573e12fbf83a4ed786773ae763cb3990c"
+        },
+        "whe": {
+          "member": "UltimateApocalypse_18955a_hotfix2/data/art/ebps/races/ua_tyranids/troops/genestealer.whe",
+          "sha256": "1a01f587b96d0635c8216946ced649c4a8a959b70c173ee9e08ed549e39f58b5"
+        }
+      },
+      "export": {
+        "whe": {
+          "plugin": "WHE Plugin",
+          "version": 1,
+          "export_label": "JangoXIII",
+          "date": "April 06, 2022, 9:59:55 AM"
+        },
+        "whm": {
+          "plugin": "WHMPlugin",
+          "version": 1,
+          "export_label": "JangoXIII",
+          "date": "April 06, 2022, 9:57:50 AM"
+        }
+      }
+    },
+    "Lictor": {
+      "id": "ebps/races/tyranids/troops/tyranids_lictor.lua",
+      "animator": "races/tyranids/troops/lictor",
+      "active": {
+        "whm": {
+          "member": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/lictor.whm",
+          "sha256": "ad6e808a96ba0e6cda6f01fde2f79d836b3054126633ac647f2791fc5c83967f"
+        },
+        "whe": {
+          "member": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/lictor.whe",
+          "sha256": "5dd3bad88692be8e002628aae4ef25cd07cca8b2465092061dfd0dc9a0b16abe"
+        }
+      },
+      "export": {
+        "whe": {
+          "plugin": "WHE Plugin",
+          "version": 1,
+          "export_label": "Marcos2_Admin",
+          "date": "December 17, 2015, 10:25:55 PM"
+        },
+        "whm": {
+          "plugin": "WHMPlugin",
+          "version": 1,
+          "export_label": "David",
+          "date": "February 22, 2007, 9:26:10 PM"
+        }
+      }
+    },
+    "HiveTyrant": {
+      "id": "ebps/races/tyranids/troops/tyranids_hive_tyrant.lua",
+      "animator": "races/tyranids/troops/hivetyrant",
+      "active": {
+        "whm": {
+          "member": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/hivetyrant.whm",
+          "sha256": "e1f0cac9e43abf65397b5f6dc59b29290cb940ff3cb37ecabd1836108cb4207b"
+        },
+        "whe": {
+          "member": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/hivetyrant.whe",
+          "sha256": "10d67984920cfaef3c7a4c0d07908430d1ccb4b8a2244f7ef7d5803cc7dd3e04"
+        }
+      },
+      "export": {
+        "whe": {
+          "plugin": "WHE Plugin",
+          "version": 1,
+          "export_label": "Marcos2_Admin",
+          "date": "November 14, 2017, 1:43:03 AM"
+        },
+        "whm": {
+          "plugin": "WHMPlugin",
+          "version": 1,
+          "export_label": "Marcos2_Admin",
+          "date": "November 13, 2017, 9:54:03 PM"
+        }
+      }
+    },
+    "TyrantGuard": {
+      "id": "ebps/races/tyranids/troops/tyranids_tyrant_guard.lua",
+      "animator": "races/tyranids/troops/tyrant_guard",
+      "active": {
+        "whm": {
+          "member": "UltimateApocalypse_18955a_hotfix2/data/art/ebps/races/tyranids/troops/tyrant_guard.whm",
+          "sha256": "fcb53a9a0900b38295918856350db31b3e055e50b04e77dde574a31461d340fe"
+        },
+        "whe": {
+          "member": "UltimateApocalypse_18955a_hotfix2/data/art/ebps/races/tyranids/troops/tyrant_guard.whe",
+          "sha256": "9cdfea5d351fbf132e04636f7b1e32a9dcdc626649853ba0d129c4a7faaa195d"
+        }
+      },
+      "export": {
+        "whe": {
+          "plugin": "WHE Plugin",
+          "version": 1,
+          "export_label": "Warsmith",
+          "date": "December 16, 2012, 10:34:04 PM"
+        },
+        "whm": {
+          "plugin": "WHMPlugin",
+          "version": 1,
+          "export_label": "Warsmith",
+          "date": "December 05, 2012, 1:25:52 AM"
+        }
+      }
+    },
+    "Ravener": {
+      "id": "ebps/races/tyranids/troops/tyranids_ravener.lua",
+      "animator": "races/tyranids/troops/ravener",
+      "active": {
+        "whm": {
+          "member": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/ravener.whm",
+          "sha256": "5673b5f2220b6e30cb1e5612e67133860d5bcdf9f2219b64fc7a5ef4eaada99e"
+        },
+        "whe": {
+          "member": "UltimateApocalypse_18955a_hotfix2/data/art/ebps/races/tyranids/troops/ravener.whe",
+          "sha256": "e97a6c22475dfda7c85a9662e2befe7815fbfa1b53b77726c83c558933b58cc3"
+        }
+      },
+      "export": {
+        "whe": {
+          "plugin": "WHE Plugin",
+          "version": 1,
+          "export_label": "Jonathon",
+          "date": "February 21, 2017, 7:40:25 PM"
+        },
+        "whm": {
+          "plugin": "WHMPlugin",
+          "version": 1,
+          "export_label": "Marcos2_Admin",
+          "date": "June 05, 2014, 2:01:53 PM"
+        }
+      }
+    },
+    "Zoanthrope": {
+      "id": "ebps/races/tyranids/troops/tyranids_zoanthropes.lua",
+      "animator": "races/tyranids/troops/zoanthrope",
+      "active": {
+        "whm": {
+          "member": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/zoanthrope.whm",
+          "sha256": "96fc27c2b83f5cad3fbf0d0d9c6dc3a05b40d594a3ba214aa73c290f45e9f6d3"
+        },
+        "whe": {
+          "member": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/zoanthrope.whe",
+          "sha256": "c80ec945f1f95807d206d5558306199e89251e034cd4eaf418cab81e0b2aa80b"
+        }
+      },
+      "export": {
+        "whe": {
+          "plugin": "WHE Plugin",
+          "version": 1,
+          "export_label": "Marcos2_Admin",
+          "date": "April 14, 2018, 10:55:26 AM"
+        },
+        "whm": {
+          "plugin": "WHMPlugin",
+          "version": 1,
+          "export_label": "Marcos",
+          "date": "August 12, 2020, 1:39:33 AM"
+        }
+      }
+    },
+    "Gargoyle": {
+      "id": "ebps/races/tyranids/troops/tyranids_gargoyle.lua",
+      "animator": "races/tyranids/troops/gargoyle",
+      "active": {
+        "whm": {
+          "member": "UltimateApocalypse_18955a_hotfix2/data/art/ebps/races/tyranids/troops/gargoyle.whm",
+          "sha256": "08c0c7450fb19d641d81bc6980f2ebe2b91a56cd6d9cdc11fd27c18a99d313fb"
+        },
+        "whe": {
+          "member": "UltimateApocalypse_18955a_hotfix2/data/art/ebps/races/tyranids/troops/gargoyle.whe",
+          "sha256": "d056673cf053d082b4a1a5b77cef5e4ad62874a2c648880c2615ae7948f2088a"
+        }
+      },
+      "export": {
+        "whe": {
+          "plugin": "WHE Plugin",
+          "version": 1,
+          "export_label": "Marcos",
+          "date": "September 15, 2011, 3:06:40 AM"
+        },
+        "whm": {
+          "plugin": "WHMPlugin",
+          "version": 1,
+          "export_label": "Kellice",
+          "date": "June 01, 2011, 10:35:58 AM"
+        }
+      }
+    },
+    "Biovore": {
+      "id": "ebps/races/tyranids/troops/tyranids_biovores.lua",
+      "animator": "races/tyranids/troops/biovore",
+      "active": {
+        "whm": {
+          "member": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/biovore.whm",
+          "sha256": "ba58328bfbf3403be2829112b5def62f0e602e9f1a76162495421c7b53ba8969"
+        },
+        "whe": {
+          "member": "UltimateApocalypse_18955a_hotfix2/data/art/ebps/races/tyranids/troops/biovore.whe",
+          "sha256": "43bb663155ecfd55445a63b23cf4b40dc2255c71685b416de0aa1212fac14b83"
+        }
+      },
+      "export": {
+        "whe": {
+          "plugin": "WHE Plugin",
+          "version": 1,
+          "export_label": "Jonathon",
+          "date": "February 20, 2017, 9:24:12 PM"
+        },
+        "whm": {
+          "plugin": "WHMPlugin",
+          "version": 1,
+          "export_label": "Beroc",
+          "date": "February 18, 2008, 12:04:18 AM"
+        }
+      }
+    },
+    "ScreamerKiller": {
+      "id": "ebps/races/tyranids/troops/tyranids_carnifex_skiller.lua",
+      "animator": "races/tyranids/troops/carnifex_skiller",
+      "active": {
+        "whm": {
+          "member": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/carnifex_skiller.whm",
+          "sha256": "cb9d431d56a119d8ab3ac815b231c36239e7c2a1414278543871d18746ac9358"
+        },
+        "whe": {
+          "member": "Tyranids_Art/Data/art/ebps/races/tyranids/troops/carnifex_skiller.whe",
+          "sha256": "46b980c188b7d21ac12f6e5a5d11e616b539043b1efa541007cdf7bd83e6ac69"
+        }
+      },
+      "export": {
+        "whe": {
+          "plugin": "WHE Plugin",
+          "version": 1,
+          "export_label": "Marcos2_Admin",
+          "date": "December 17, 2015, 5:36:09 PM"
+        },
+        "whm": {
+          "plugin": "WHMPlugin",
+          "version": 1,
+          "export_label": "Marcos2_Admin",
+          "date": "July 05, 2014, 1:46:33 AM"
+        }
+      }
+    },
+    "LictorAlpha": {
+      "id": "ebps/races/tyranids/troops/tyranids_lictor_alpha.lua",
+      "animator": "races/tyranids/troops/lictor_alpha",
+      "active": {
+        "whm": {
+          "member": "UltimateApocalypse_18955a_hotfix2/data/art/ebps/races/tyranids/troops/lictor_alpha.whm",
+          "sha256": "4f7bf048381026e02695ee6408244210840e1ce1d91ee488442121482395878f"
+        },
+        "whe": {
+          "member": "UltimateApocalypse_18955a_hotfix2/data/art/ebps/races/tyranids/troops/lictor_alpha.whe",
+          "sha256": "8ba86a3f945b16cd7bcafb5b0153d6d823333f958706b8f2bdaa03076c0a97f4"
+        }
+      },
+      "export": {
+        "whe": {
+          "plugin": "WHE Plugin",
+          "version": 1,
+          "export_label": "Warsmith",
+          "date": "December 17, 2012, 6:20:26 AM"
+        },
+        "whm": {
+          "plugin": "WHMPlugin",
+          "version": 1,
+          "export_label": "Warsmith",
+          "date": "December 04, 2012, 6:36:28 PM"
+        }
+      }
+    },
+    "HiveSpire": {
+      "id": "ebps/races/tyranids/structures/tyranids_hq.lua",
+      "animator": "races/tyranids/structures/hq",
+      "active": {
+        "whm": {
+          "member": "Tyranids_Art/Data/art/ebps/races/tyranids/Structures/hq.whm",
+          "sha256": "15b0b32fae0882526474c3198497b16726fa76a7c08d42eb803fc44b03329358"
+        },
+        "whe": {
+          "member": "UltimateApocalypse_18955a_hotfix2/data/art/ebps/races/tyranids/structures/hq.whe",
+          "sha256": "0e2c922eca9be434a876295aae05a73d3c0423306bd38df7fe653bca0329155e"
+        },
+        "rsh": {
+          "member": "Tyranids_Art/Data/art/ebps/races/tyranids/texture_share/hq.rsh",
+          "sha256": "045c0bd342a55ca9c6ad2d25dd178418796d36ad9b24f562a53cab5d69abd93f"
+        },
+        "wtp": {
+          "member": "Tyranids_Art/Data/art/ebps/races/tyranids/texture_share/hq_default.wtp",
+          "sha256": "1cc840134388dd11f6c5e4946390e7cb9a6f4979abda2a43c76576630f10adf5"
+        }
+      }
+    },
+    "GauntHive": {
+      "id": "ebps/races/tyranids/structures/tyranids_gaunt_hive.lua",
+      "animator": "races/tyranids/structures/troophive",
+      "active": {
+        "whm": {
+          "member": "Tyranids_Art/Data/art/ebps/races/tyranids/Structures/troophive.whm",
+          "sha256": "2eeda960d10ce4fd7735d4bfe8a16aae88186d3ec89aa5b129e2caacb3063a09"
+        },
+        "whe": {
+          "member": "UltimateApocalypse_18955a_hotfix2/data/art/ebps/races/tyranids/structures/troophive.whe",
+          "sha256": "bf806bf85aefee25714fd94dae9418545753e30626c888aba1547de2ae86649c"
+        },
+        "rsh": {
+          "member": "Tyranids_Art/Data/art/ebps/races/tyranids/texture_share/troophive.rsh",
+          "sha256": "77fa2a494037d9a6ad84721d063470c27512b3a48c4b5cdbb3c6e184ca020401"
+        },
+        "wtp": {
+          "member": "UltimateApocalypse_18955a_hotfix2/data/art/ebps/races/tyranids/texture_share/troophive_default.wtp",
+          "sha256": "088b552c072b50220e169c0f9053c8dc3f8e4412a8d084712f68fe29a4e873ff"
+        }
+      }
+    },
+    "ReclamationPool": {
+      "id": "ebps/races/tyranids/structures/tyranids_digest_pool.lua",
+      "animator": "races/tyranids/structures/reclamationpool",
+      "active": {
+        "whm": {
+          "member": "Tyranids_Art/Data/art/ebps/races/tyranids/Structures/reclamationpool.whm",
+          "sha256": "634d3e350cba1f61dd620359577408f380087c42da3f688e0300467d7af301d9"
+        },
+        "whe": {
+          "member": "UltimateApocalypse_18955a_hotfix2/data/art/ebps/races/tyranids/structures/reclamationpool.whe",
+          "sha256": "c10a6e3c2525d5f613d31a7e786c0d02e0f931d5a3a980460445318fcae495c8"
+        },
+        "rsh": {
+          "member": "Tyranids_Art/Data/art/ebps/races/tyranids/texture_share/digestionpool.rsh",
+          "sha256": "8eeaae51f8d2d105855190c3593b84c30d84c92ff9ebe10d0cbf9de782bd42b3"
+        },
+        "wtp": {
+          "member": "Tyranids_Art/Data/art/ebps/races/tyranids/texture_share/digestionpool_default.wtp",
+          "sha256": "7be6901c1f4e62f5db21f4a2afb14d5392266f9c7aacfc7d675d8a89b8486603"
+        }
+      }
+    },
+    "GestationPod": {
+      "id": "ebps/races/tyranids/structures/tyranids_biomorph_hive.lua",
+      "animator": "races/tyranids/structures/stealerhive",
+      "active": {
+        "whm": {
+          "member": "Tyranids_Art/Data/art/ebps/races/tyranids/Structures/stealerhive.whm",
+          "sha256": "f4448ee0dd8a0b5d4316726ea4de49713f78081576eaa2dcecd889c7c31eca9a"
+        },
+        "whe": {
+          "member": "Tyranids_Art/Data/art/ebps/races/tyranids/Structures/stealerhive.whe",
+          "sha256": "45b8382a57778602e87c78bee3175badc2d4db8dc1393e311b403c75f6a01843"
+        },
+        "rsh": {
+          "member": "Tyranids_Art/Data/art/ebps/races/tyranids/texture_share/stealerhive.rsh",
+          "sha256": "14edfe1e25bf73c5cc2a9872abc2df75dafee9830f5c5b3c20d52bbc61a55629"
+        },
+        "wtp": {
+          "member": "Tyranids_Art/Data/art/ebps/races/tyranids/texture_share/stealerhive_default.wtp",
+          "sha256": "a1b8de21abe1905de672006954f38860e3080e86cb8cb6406cd4c677b18535ae"
+        }
+      }
+    },
+    "WarriorHive": {
+      "id": "ebps/races/tyranids/structures/tyranids_warrior_hive.lua",
+      "animator": "races/tyranids/structures/warriorhive",
+      "active": {
+        "whm": {
+          "member": "Tyranids_Art/Data/art/ebps/races/tyranids/Structures/warriorhive.whm",
+          "sha256": "1b21dcb15928ad90652fdf53d3d27db79d3fa52e5625acb93303f74a47025580"
+        },
+        "whe": {
+          "member": "Tyranids_Art/Data/art/ebps/races/tyranids/Structures/warriorhive.whe",
+          "sha256": "8bcb3ecf3e162d7a44758c039edefbf2b855b9787bdab778932a0b85e07c433c"
+        },
+        "rsh": {
+          "member": "Tyranids_Art/Data/art/ebps/races/tyranids/texture_share/warriorhive.rsh",
+          "sha256": "31ede675866340fb0b0b76eba6092b3e07f99b25f90c9d3a6e1ae5a86264571b"
+        },
+        "wtp": {
+          "member": "Tyranids_Art/Data/art/ebps/races/tyranids/texture_share/warriorhive_default.wtp",
+          "sha256": "c26468e96322a547c4d9a49cd32ddccc2e3c87fd1adfe56a7e042ab2609c950d"
+        }
+      }
+    },
+    "CarnifexHive": {
+      "id": "ebps/races/tyranids/structures/tyranids_carnifex_hive.lua",
+      "animator": "races/tyranids/structures/heavyhive",
+      "active": {
+        "whm": {
+          "member": "Tyranids_Art/Data/art/ebps/races/tyranids/Structures/heavyhive.whm",
+          "sha256": "15c208bae921f25bd0d9d03ae606275acf1fcec3af4fbe4369b806f2a4cd0414"
+        },
+        "whe": {
+          "member": "Tyranids_Art/Data/art/ebps/races/tyranids/Structures/heavyhive.whe",
+          "sha256": "37f22531d9580631f09a39255e9b07a8b768740e2a13810fba52bfb4e18785d3"
+        },
+        "rsh": {
+          "member": "Tyranids_Art/Data/art/ebps/races/tyranids/texture_share/heavyhive.rsh",
+          "sha256": "a54c6060ddefb6febbdaed463796ea038f0875eede9a0162838cff78e56a34d1"
+        },
+        "wtp": {
+          "member": "UltimateApocalypse_18955a_hotfix2/data/art/ebps/races/tyranids/texture_share/heavyhive_default.wtp",
+          "sha256": "ca071adab63167eadd5caf9a6ce28fadae100b135e96616a1226d7e51ffac6ac"
+        }
+      }
+    },
+    "BioManipulator": {
+      "id": "ebps/races/tyranids/structures/tyranids_xeno_hive.lua",
+      "animator": "races/tyranids/structures/elitehive",
+      "active": {
+        "whm": {
+          "member": "Tyranids_Art/Data/art/ebps/races/tyranids/Structures/elitehive.whm",
+          "sha256": "73e45fd6b2700850768ba8f0a2c2d22725cefc7732758a3d42cf442384587827"
+        },
+        "whe": {
+          "member": "UltimateApocalypse_18955a_hotfix2/data/art/ebps/races/tyranids/structures/elitehive.whe",
+          "sha256": "cb4051e876272772e17ce282f9362afab3e1a0444524baed5fd326c481d7d36e"
+        },
+        "rsh": {
+          "member": "Tyranids_Art/Data/art/ebps/races/tyranids/texture_share/elitehive.rsh",
+          "sha256": "28088d64f50b1bece501927627dc487af073bf7940b278a57aada7672f1cefe6"
+        },
+        "wtp": {
+          "member": "Tyranids_Art/Data/art/ebps/races/tyranids/texture_share/elitehive_default.wtp",
+          "sha256": "22e4d43503d8f1c5a30e5ced9f733d66fc3eefa9400a437131efbb23d72db3d8"
+        }
+      }
+    },
+    "HiveTyrantParts": {
+      "uses": "HiveTyrant"
+    },
+    "WarriorVenomCannon": {
+      "uses": "Warrior"
+    }
+  }
+}

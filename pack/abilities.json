@@ -1,0 +1,5682 @@
+[
+  {
+    "id": "abilities/all_apocalypse_inhibitor.lua",
+    "source": "abilities/all_apocalypse_inhibitor.rgd",
+    "editor_source": "abilities/all_apocalypse_inhibitor.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_timed.lua",
+    "requirements": [],
+    "refresh_time": 500.0,
+    "duration_time": 15.0,
+    "recharge_time": 20.0,
+    "range": 10.0,
+    "radius": 1500.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_own.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua",
+      "type_armour/tp_building_super.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/ability_recharge_modifier.lua",
+        "value": 0.6000000238418579,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/production_speed_modifier.lua",
+        "value": 2.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_03",
+        "kind": "modifiers/reload_time_weapon_modifier.lua",
+        "value": 0.5,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "life_leech_damage": 0.0,
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "$18211173",
+    "name": null
+  },
+  {
+    "id": "abilities/all_ceizefire.lua",
+    "source": "abilities/all_ceizefire.rgd",
+    "editor_source": "abilities/all_ceizefire.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_toggled.lua",
+    "requirements": [],
+    "refresh_time": 2.0,
+    "duration_time": 1.0,
+    "recharge_time": 0.0,
+    "range": 0.0,
+    "radius": 1.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_own.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua",
+      "type_armour/tp_commander.lua",
+      "type_armour/tp_daemon_low.lua",
+      "type_armour/tp_infantry_heavy_high.lua",
+      "type_armour/tp_infantry_heavy_med.lua",
+      "type_armour/tp_infantry_high.lua",
+      "type_armour/tp_infantry_low.lua",
+      "type_armour/tp_infantry_med.lua",
+      "type_armour/tp_monster_high.lua",
+      "type_armour/tp_monster_med.lua",
+      "type_armour/tp_vehicle_high.lua",
+      "type_armour/tp_vehicle_low.lua",
+      "type_armour/tp_vehicle_med.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/enable_general_combat.lua",
+        "value": -15.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "$18210406",
+    "name": null
+  },
+  {
+    "id": "abilities/all_commander_level1_tyranids.lua",
+    "source": "abilities/all_commander_level1_tyranids.rgd",
+    "editor_source": "abilities/all_commander_level1_tyranids.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_always_on.lua",
+    "requirements": [
+      {
+        "slot": "required_1",
+        "kind": "requirements/required_research.lua",
+        "research_must_not_be_complete": false,
+        "hide_the_button_when_failed": false,
+        "research_name": "research/tyranids_commander_level6_research.lua",
+        "is_display_requirement": false
+      }
+    ],
+    "refresh_time": 1.0,
+    "duration_time": 0.0,
+    "recharge_time": 0.0,
+    "range": 0.0,
+    "radius": 0.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_own.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/health_maximum_modifier.lua",
+        "value": 0.10000000149011612,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_percentage.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/health_regeneration_modifier.lua",
+        "value": 10.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_addition.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_04",
+        "kind": "modifiers/morale_maximum_squad_modifier.lua",
+        "value": 50.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_addition.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_05",
+        "kind": "modifiers/max_damage_weapon_modifier.lua",
+        "value": 1.2000000476837158,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_06",
+        "kind": "modifiers/min_damage_weapon_modifier.lua",
+        "value": 1.2000000476837158,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "life_leech_damage": 0.0,
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "$0",
+    "name": null
+  },
+  {
+    "id": "abilities/all_generator_bonus.lua",
+    "source": "abilities/all_generator_bonus.rgd",
+    "editor_source": "abilities/all_generator_bonus.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_always_on.lua",
+    "requirements": [],
+    "refresh_time": 1.0,
+    "duration_time": 0.0,
+    "recharge_time": 0.0,
+    "range": 0.0,
+    "radius": 14.5,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_allied.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua",
+      "type_armour/tp_building_high.lua",
+      "type_armour/tp_building_low.lua",
+      "type_armour/tp_building_med.lua",
+      "type_armour/tp_building_super.lua",
+      "type_armour/tp_living_metal.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/production_speed_modifier.lua",
+        "value": 0.029999999329447746,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_percentage.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/garrison_requisition_modifier.lua",
+        "value": 0.03500000014901161,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_percentage.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "$91530",
+    "name": null
+  },
+  {
+    "id": "abilities/all_greetings.lua",
+    "source": "abilities/all_greetings.rgd",
+    "editor_source": "abilities/all_greetings.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_always_on.lua",
+    "requirements": [],
+    "refresh_time": 1.0,
+    "duration_time": 20.0,
+    "recharge_time": 70.0,
+    "range": 1000.0,
+    "radius": 2000.0,
+    "remove_on_exit": null,
+    "filter": "type_areafilter/tp_area_filter_enemy.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua",
+      "type_armour/tp_building_super.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/enable_vision_granting.lua",
+        "value": 3.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "$18210439",
+    "name": null
+  },
+  {
+    "id": "abilities/all_lp_rubber_band.lua",
+    "source": "abilities/all_lp_rubber_band.rgd",
+    "editor_source": "abilities/all_lp_rubber_band.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_always_on.lua",
+    "requirements": [],
+    "refresh_time": 1.0,
+    "duration_time": 0.0,
+    "recharge_time": 0.0,
+    "range": 0.0,
+    "radius": 9999.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_own.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua",
+      "type_armour/tp_building_high.lua",
+      "type_armour/tp_building_low.lua",
+      "type_armour/tp_building_med.lua",
+      "type_armour/tp_building_super.lua",
+      "type_armour/tp_living_metal.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/garrison_requisition_modifier.lua",
+        "value": 0.9599999785423279,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "$91530",
+    "name": null
+  },
+  {
+    "id": "abilities/all_run!.lua",
+    "source": "abilities/all_run!.rgd",
+    "editor_source": "abilities/all_run!.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_timed.lua",
+    "requirements": [
+      {
+        "slot": "required_1",
+        "kind": "requirements/required_research.lua",
+        "research_must_not_be_complete": true,
+        "hide_the_button_when_failed": false,
+        "research_name": "research/dark_eldar_fleet_of_foot_research.lua",
+        "is_display_requirement": false
+      }
+    ],
+    "refresh_time": 0.0,
+    "duration_time": 15.0,
+    "recharge_time": 20.0,
+    "range": 0.0,
+    "radius": 0.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_own.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_04",
+        "kind": "modifiers/speed_maximum_modifier.lua",
+        "value": 1.2000000476837158,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_06",
+        "kind": "modifiers/accuracy_ranged_weapon_modifier.lua",
+        "value": 0.5,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "$18210402",
+    "name": null
+  },
+  {
+    "id": "abilities/all_thermo_dump_power.lua",
+    "source": "abilities/all_thermo_dump_power.rgd",
+    "editor_source": "abilities/all_thermo_dump_power.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_timed.lua",
+    "requirements": [],
+    "refresh_time": 500.0,
+    "duration_time": 60.0,
+    "recharge_time": 60.0,
+    "range": 10.0,
+    "radius": 1500.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_own.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/income_power_player_modifier.lua",
+        "value": -1.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_percentage.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_player.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/income_requisition_player_modifier.lua",
+        "value": 2.5,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_percentage.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_player.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "life_leech_damage": 0.0,
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "$18211184",
+    "name": null
+  },
+  {
+    "id": "abilities/all_thermo_dump_requisition.lua",
+    "source": "abilities/all_thermo_dump_requisition.rgd",
+    "editor_source": "abilities/all_thermo_dump_requisition.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_timed.lua",
+    "requirements": [],
+    "refresh_time": 500.0,
+    "duration_time": 60.0,
+    "recharge_time": 60.0,
+    "range": 10.0,
+    "radius": 1500.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_own.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/income_power_player_modifier.lua",
+        "value": 10.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_percentage.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_player.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/income_requisition_player_modifier.lua",
+        "value": -1.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_percentage.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_player.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "life_leech_damage": 0.0,
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "$18211181",
+    "name": null
+  },
+  {
+    "id": "abilities/all_transport_abilityrecharge.lua",
+    "source": "abilities/all_transport_abilityrecharge.rgd",
+    "editor_source": "abilities/all_transport_abilityrecharge.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_timed.lua",
+    "requirements": [
+      {
+        "slot": "required_1",
+        "kind": "requirements/required_research.lua",
+        "research_must_not_be_complete": false,
+        "hide_the_button_when_failed": false,
+        "research_name": "research/dummy_false.lua",
+        "is_display_requirement": true
+      },
+      {
+        "slot": "required_2",
+        "kind": "requirements/required_research.lua",
+        "research_must_not_be_complete": false,
+        "hide_the_button_when_failed": false,
+        "research_name": "research/dummy_false.lua",
+        "is_display_requirement": false
+      }
+    ],
+    "refresh_time": 1.0,
+    "duration_time": 30.0,
+    "recharge_time": 30.0,
+    "range": 10.0,
+    "radius": 20.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_allied.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/ability_recharge_modifier.lua",
+        "value": 0.5,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/enable_abilities.lua",
+        "value": 1.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_03",
+        "kind": "modifiers/enable_squad_morale_damage.lua",
+        "value": -1.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "life_leech_damage": 0.0,
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "$18211261",
+    "name": null
+  },
+  {
+    "id": "abilities/all_transport_reinforce.lua",
+    "source": "abilities/all_transport_reinforce.rgd",
+    "editor_source": "abilities/all_transport_reinforce.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_targeted.lua",
+    "requirements": [
+      {
+        "slot": "required_1",
+        "kind": "requirements/required_research.lua",
+        "research_must_not_be_complete": false,
+        "hide_the_button_when_failed": false,
+        "research_name": "research/dummy_false.lua",
+        "is_display_requirement": true
+      },
+      {
+        "slot": "required_2",
+        "kind": "requirements/required_research.lua",
+        "research_must_not_be_complete": false,
+        "hide_the_button_when_failed": false,
+        "research_name": "research/dummy_false.lua",
+        "is_display_requirement": false
+      }
+    ],
+    "refresh_time": 90.0,
+    "duration_time": 90.0,
+    "recharge_time": 90.0,
+    "range": 25.0,
+    "radius": 0.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_allied.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua",
+      "type_armour/tp_builder.lua",
+      "type_armour/tp_daemon_low.lua",
+      "type_armour/tp_infantry_heavy_med.lua",
+      "type_armour/tp_infantry_high.lua",
+      "type_armour/tp_infantry_low.lua",
+      "type_armour/tp_infantry_med.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/max_troopers_squad_modifier.lua",
+        "value": 2.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": true,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/enable_squad_reinforcement.lua",
+        "value": 10.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "life_leech_damage": 0.0,
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "$18211264",
+    "name": null
+  },
+  {
+    "id": "abilities/titan_turret_mode.lua",
+    "source": "abilities/titan_turret_mode.rgd",
+    "editor_source": "abilities/titan_turret_mode.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_timed.lua",
+    "requirements": [],
+    "refresh_time": 0.5,
+    "duration_time": 10.0,
+    "recharge_time": 12.0,
+    "range": 0.0,
+    "radius": 0.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_own.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/morale_otherdamage_received_modifier.lua",
+        "value": 0.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_03",
+        "kind": "modifiers/enable_general_combat.lua",
+        "value": -1.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_04",
+        "kind": "modifiers/speed_maximum_modifier.lua",
+        "value": 1.600000023841858,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "Titan Stomp Mode",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_bio_bomb.lua",
+    "source": "abilities/tyranids_bio_bomb.rgd",
+    "editor_source": "abilities/tyranids_bio_bomb.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_targeted.lua",
+    "requirements": [
+      {
+        "slot": "required_1",
+        "kind": "requirements/required_research.lua",
+        "research_must_not_be_complete": false,
+        "hide_the_button_when_failed": false,
+        "research_name": "research/tyranids_biobomb_research.lua",
+        "is_display_requirement": false
+      },
+      {
+        "slot": "required_10",
+        "kind": "requirements/required_structure.lua",
+        "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+        "is_display_requirement": true
+      }
+    ],
+    "refresh_time": 1.0,
+    "duration_time": 0.0,
+    "recharge_time": 600.0,
+    "range": 80.0,
+    "radius": 30.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_all.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua"
+    ],
+    "modifiers": [],
+    "damage": {
+      "life_leech_damage": 0.0,
+      "max_damage": 10500.0,
+      "min_damage": 7500.0,
+      "min_damage_value": 0.30000001192092896,
+      "armour_piercing": 0.0,
+      "morale_damage": 9000.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "$15043157",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_bioplasma.lua",
+    "source": "abilities/tyranids_bioplasma.rgd",
+    "editor_source": "abilities/tyranids_bioplasma.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_targeted.lua",
+    "requirements": [],
+    "refresh_time": 10.0,
+    "duration_time": 10.0,
+    "recharge_time": 60.0,
+    "range": 45.0,
+    "radius": 4.0,
+    "remove_on_exit": false,
+    "filter": "type_areafilter/tp_area_filter_all.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/speed_maximum_modifier.lua",
+        "value": 0.5,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": true,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 5.0
+      },
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/enable_death_blossom.lua",
+        "value": 1.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 10.0
+      },
+      {
+        "slot": "modifier_03",
+        "kind": "modifiers/health_degeneration_modifier.lua",
+        "value": 8.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_addition.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 10.0
+      }
+    ],
+    "damage": {
+      "max_damage": 378.0,
+      "min_damage": 245.0,
+      "min_damage_value": 0.30000001192092896,
+      "armour_piercing": 15.0,
+      "morale_damage": 85.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "Bio Plasma",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_bioplasma_trygon.lua",
+    "source": "abilities/tyranids_bioplasma_trygon.rgd",
+    "editor_source": "abilities/tyranids_bioplasma_trygon.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_targeted.lua",
+    "requirements": [
+      {
+        "slot": "required_1",
+        "kind": "requirements/required_research.lua",
+        "research_must_not_be_complete": false,
+        "hide_the_button_when_failed": false,
+        "research_name": "research/tyranids_titan_bioplasma_research.lua",
+        "is_display_requirement": false
+      }
+    ],
+    "refresh_time": 10.0,
+    "duration_time": 10.0,
+    "recharge_time": 28.0,
+    "range": 45.0,
+    "radius": 4.0,
+    "remove_on_exit": false,
+    "filter": "type_areafilter/tp_area_filter_all.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/speed_maximum_modifier.lua",
+        "value": 0.5,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": true,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 5.0
+      },
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/enable_death_blossom.lua",
+        "value": 1.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 10.0
+      },
+      {
+        "slot": "modifier_03",
+        "kind": "modifiers/health_degeneration_modifier.lua",
+        "value": 8.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_addition.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 10.0
+      }
+    ],
+    "damage": {
+      "max_damage": 378.0,
+      "min_damage": 245.0,
+      "min_damage_value": 0.30000001192092896,
+      "armour_piercing": 15.0,
+      "morale_damage": 85.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "Bio Plasma",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_building_adaption.lua",
+    "source": "abilities/tyranids_building_adaption.rgd",
+    "editor_source": "abilities/tyranids_building_adaption.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_always_on.lua",
+    "requirements": [],
+    "refresh_time": 1.0,
+    "duration_time": 0.0,
+    "recharge_time": 0.0,
+    "range": 0.0,
+    "radius": 1500.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_own.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_03",
+        "kind": "modifiers/production_speed_modifier.lua",
+        "value": 0.15000000596046448,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_percentage.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_04",
+        "kind": "modifiers/reinforce_time_player_modifier.lua",
+        "value": 0.8500000238418579,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": true,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_player.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "life_leech_damage": 0.0,
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "tyranids synapse",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_building_depression_aura.lua",
+    "source": "abilities/tyranids_building_depression_aura.rgd",
+    "editor_source": "abilities/tyranids_building_depression_aura.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_always_on.lua",
+    "requirements": [],
+    "refresh_time": 1.0,
+    "duration_time": 0.0,
+    "recharge_time": 0.0,
+    "range": 0.0,
+    "radius": 250.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_enemy.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/morale_maximum_squad_modifier.lua",
+        "value": -150.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": true,
+        "usage": "type_modifierusagetype/tp_mod_usage_addition.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "life_leech_damage": 0.0,
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "tyranids depression",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_building_miasma.lua",
+    "source": "abilities/tyranids_building_miasma.rgd",
+    "editor_source": "abilities/tyranids_building_miasma.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_always_on.lua",
+    "requirements": [],
+    "refresh_time": 1.0,
+    "duration_time": 0.0,
+    "recharge_time": 0.0,
+    "range": 0.0,
+    "radius": 15.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_enemy.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua",
+      "type_armour/tp_builder.lua",
+      "type_armour/tp_building_super.lua",
+      "type_armour/tp_commander.lua",
+      "type_armour/tp_daemon_low.lua",
+      "type_armour/tp_infantry_heavy_high.lua",
+      "type_armour/tp_infantry_heavy_med.lua",
+      "type_armour/tp_infantry_high.lua",
+      "type_armour/tp_infantry_low.lua",
+      "type_armour/tp_infantry_med.lua",
+      "type_armour/tp_living_metal.lua",
+      "type_armour/tp_monster_high.lua",
+      "type_armour/tp_monster_med.lua",
+      "type_armour/tp_titan.lua",
+      "type_armour/tp_vehicle_high.lua",
+      "type_armour/tp_vehicle_low.lua",
+      "type_armour/tp_vehicle_med.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/sight_radius_modifier.lua",
+        "value": 0.8999999761581421,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/keen_sight_radius_modifier.lua",
+        "value": 0.699999988079071,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": true,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_03",
+        "kind": "modifiers/health_degeneration_modifier.lua",
+        "value": 2.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": true,
+        "usage": "type_modifierusagetype/tp_mod_usage_addition.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "life_leech_damage": 0.0,
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "miasma",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_building_miasmax2.lua",
+    "source": "abilities/tyranids_building_miasmax2.rgd",
+    "editor_source": "abilities/tyranids_building_miasmax2.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_always_on.lua",
+    "requirements": [
+      {
+        "slot": "required_1",
+        "kind": "requirements/required_research.lua",
+        "research_must_not_be_complete": false,
+        "hide_the_button_when_failed": false,
+        "research_name": "research/tyranids_building_miasmax2_research.lua",
+        "is_display_requirement": false
+      }
+    ],
+    "refresh_time": 1.0,
+    "duration_time": 0.0,
+    "recharge_time": 0.0,
+    "range": 0.0,
+    "radius": 60.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_enemy.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua",
+      "type_armour/tp_builder.lua",
+      "type_armour/tp_building_super.lua",
+      "type_armour/tp_commander.lua",
+      "type_armour/tp_daemon_low.lua",
+      "type_armour/tp_infantry_heavy_high.lua",
+      "type_armour/tp_infantry_heavy_med.lua",
+      "type_armour/tp_infantry_high.lua",
+      "type_armour/tp_infantry_low.lua",
+      "type_armour/tp_infantry_med.lua",
+      "type_armour/tp_living_metal.lua",
+      "type_armour/tp_monster_high.lua",
+      "type_armour/tp_monster_med.lua",
+      "type_armour/tp_titan.lua",
+      "type_armour/tp_vehicle_high.lua",
+      "type_armour/tp_vehicle_low.lua",
+      "type_armour/tp_vehicle_med.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/sight_radius_modifier.lua",
+        "value": 0.800000011920929,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": true,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/health_meleedamage_received_modifier.lua",
+        "value": 0.8999999761581421,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": true,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_03",
+        "kind": "modifiers/morale_rate_squad_modifier.lua",
+        "value": 0.5,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_04",
+        "kind": "modifiers/health_maximum_modifier.lua",
+        "value": 1.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_06",
+        "kind": "modifiers/health_degeneration_modifier.lua",
+        "value": 2.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": true,
+        "usage": "type_modifierusagetype/tp_mod_usage_addition.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "life_leech_damage": 0.0,
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "miasma2",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_building_production.lua",
+    "source": "abilities/tyranids_building_production.rgd",
+    "editor_source": "abilities/tyranids_building_production.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_always_on.lua",
+    "requirements": [
+      {
+        "slot": "required_1",
+        "kind": "requirements/local_required_addon.lua",
+        "is_display_requirement": false,
+        "replace_when_done": false,
+        "addon_name": "addons/tyranids_structure_production_addon.lua"
+      }
+    ],
+    "refresh_time": 1.0,
+    "duration_time": 0.0,
+    "recharge_time": 0.0,
+    "range": 0.0,
+    "radius": 90.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_own.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua",
+      "type_armour/tp_building_high.lua",
+      "type_armour/tp_building_low.lua",
+      "type_armour/tp_building_med.lua",
+      "type_armour/tp_building_super.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_03",
+        "kind": "modifiers/production_speed_modifier.lua",
+        "value": 0.30000001192092896,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_percentage.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "life_leech_damage": 0.0,
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "tyranids synapse",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_building_regeneration.lua",
+    "source": "abilities/tyranids_building_regeneration.rgd",
+    "editor_source": "abilities/tyranids_building_regeneration.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_always_on.lua",
+    "requirements": [
+      {
+        "slot": "required_1",
+        "kind": "requirements/local_required_addon.lua",
+        "is_display_requirement": false,
+        "replace_when_done": false,
+        "addon_name": "addons/tyranids_structure_regeneration_addon.lua"
+      }
+    ],
+    "refresh_time": 1.0,
+    "duration_time": 0.0,
+    "recharge_time": 0.0,
+    "range": 0.0,
+    "radius": 50.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_own.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua",
+      "type_armour/tp_building_high.lua",
+      "type_armour/tp_building_low.lua",
+      "type_armour/tp_building_med.lua",
+      "type_armour/tp_building_super.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_03",
+        "kind": "modifiers/health_regeneration_modifier.lua",
+        "value": 6.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_addition.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "life_leech_damage": 0.0,
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "tyranids synapse",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_building_shield.lua",
+    "source": "abilities/tyranids_building_shield.rgd",
+    "editor_source": "abilities/tyranids_building_shield.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_always_on.lua",
+    "requirements": [
+      {
+        "slot": "required_1",
+        "kind": "requirements/local_required_addon.lua",
+        "is_display_requirement": false,
+        "replace_when_done": false,
+        "addon_name": "addons/tyranids_structure_shield_addon.lua"
+      }
+    ],
+    "refresh_time": 1.0,
+    "duration_time": 0.0,
+    "recharge_time": 0.0,
+    "range": 0.0,
+    "radius": 25.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_allied.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua",
+      "type_armour/tp_builder.lua",
+      "type_armour/tp_commander.lua",
+      "type_armour/tp_daemon_low.lua",
+      "type_armour/tp_infantry_heavy_high.lua",
+      "type_armour/tp_infantry_heavy_med.lua",
+      "type_armour/tp_infantry_high.lua",
+      "type_armour/tp_infantry_low.lua",
+      "type_armour/tp_infantry_med.lua",
+      "type_armour/tp_monster_high.lua",
+      "type_armour/tp_monster_med.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/ability_aura_event.lua",
+        "value": 0.10000000149011612,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_04",
+        "kind": "modifiers/armour_modifier.lua",
+        "value": 5.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_addition.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_07",
+        "kind": "modifiers/special_attack_physics_mass.lua",
+        "value": 14.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_addition.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "life_leech_damage": 0.0,
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "$0",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_building_synapse_aura.lua",
+    "source": "abilities/tyranids_building_synapse_aura.rgd",
+    "editor_source": "abilities/tyranids_building_synapse_aura.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_always_on.lua",
+    "requirements": [],
+    "refresh_time": 1.0,
+    "duration_time": 0.0,
+    "recharge_time": 0.0,
+    "range": 0.0,
+    "radius": 25.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_own.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/health_regeneration_modifier.lua",
+        "value": 15.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_addition.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/health_regeneration_modifier.lua",
+        "value": 2.0,
+        "target": "",
+        "probability": 0.10000000149011612,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_addition.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 1.0
+      },
+      {
+        "slot": "modifier_03",
+        "kind": "modifiers/health_meleedamage_received_modifier.lua",
+        "value": 0.949999988079071,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": true,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_04",
+        "kind": "modifiers/health_rangedamage_received_1_modifier.lua",
+        "value": 0.949999988079071,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": true,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_05",
+        "kind": "modifiers/health_rangedamage_received_2_modifier.lua",
+        "value": 0.949999988079071,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": true,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_08",
+        "kind": "modifiers/special_attack_physics_mass.lua",
+        "value": 5.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_addition.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "life_leech_damage": 0.0,
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "tyranids synapse",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_building_synapse_aurax2.lua",
+    "source": "abilities/tyranids_building_synapse_aurax2.rgd",
+    "editor_source": "abilities/tyranids_building_synapse_aurax2.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_always_on.lua",
+    "requirements": [
+      {
+        "slot": "required_1",
+        "kind": "requirements/required_research.lua",
+        "research_must_not_be_complete": false,
+        "hide_the_button_when_failed": false,
+        "research_name": "research/tyranids_building_synapse_aurax2_research.lua",
+        "is_display_requirement": false
+      }
+    ],
+    "refresh_time": 1.0,
+    "duration_time": 0.0,
+    "recharge_time": 0.0,
+    "range": 0.0,
+    "radius": 100.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_own.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/health_regeneration_modifier.lua",
+        "value": 15.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_addition.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/health_regeneration_modifier.lua",
+        "value": 2.0,
+        "target": "",
+        "probability": 0.10000000149011612,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_addition.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 1.0
+      },
+      {
+        "slot": "modifier_03",
+        "kind": "modifiers/health_meleedamage_received_modifier.lua",
+        "value": 0.949999988079071,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": true,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_04",
+        "kind": "modifiers/health_rangedamage_received_1_modifier.lua",
+        "value": 0.949999988079071,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": true,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_05",
+        "kind": "modifiers/health_rangedamage_received_2_modifier.lua",
+        "value": 0.949999988079071,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": true,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_08",
+        "kind": "modifiers/special_attack_physics_mass.lua",
+        "value": 5.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_addition.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "life_leech_damage": 0.0,
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "tyranids synapse",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_building_woth_regen_aura.lua",
+    "source": "abilities/tyranids_building_woth_regen_aura.rgd",
+    "editor_source": "abilities/tyranids_building_woth_regen_aura.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_always_on.lua",
+    "requirements": [],
+    "refresh_time": 1.0,
+    "duration_time": 0.0,
+    "recharge_time": 0.0,
+    "range": 0.0,
+    "radius": 40.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_own.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua",
+      "type_armour/tp_daemon_low.lua",
+      "type_armour/tp_infantry_low.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/health_regeneration_modifier.lua",
+        "value": 1.5,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_addition.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "life_leech_damage": 0.0,
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "tyranids woth regen",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_carnifex_scream.lua",
+    "source": "abilities/tyranids_carnifex_scream.rgd",
+    "editor_source": "abilities/tyranids_carnifex_scream.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_timed.lua",
+    "requirements": [],
+    "refresh_time": 2.5,
+    "duration_time": 2.0,
+    "recharge_time": 90.0,
+    "range": 10.0,
+    "radius": 55.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_enemy.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/ability_aura_event.lua",
+        "value": -0.0010000000474974513,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 2.0
+      }
+    ],
+    "damage": {
+      "life_leech_damage": 0.0,
+      "max_damage": 1.0,
+      "min_damage": 1.0,
+      "min_damage_value": 1.0,
+      "armour_piercing": 100.0,
+      "morale_damage": 260.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "$16028250",
+    "name": "Horror Scream"
+  },
+  {
+    "id": "abilities/tyranids_carnifex_toxic_miasma.lua",
+    "source": "abilities/tyranids_carnifex_toxic_miasma.rgd",
+    "editor_source": "abilities/tyranids_carnifex_toxic_miasma.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_always_on.lua",
+    "requirements": [
+      {
+        "slot": "required_1",
+        "kind": "requirements/required_research.lua",
+        "research_must_not_be_complete": false,
+        "hide_the_button_when_failed": false,
+        "research_name": "research/tyranids_carnifex_toxic_miasma_research.lua",
+        "is_display_requirement": false
+      }
+    ],
+    "refresh_time": 1.0,
+    "duration_time": 0.0,
+    "recharge_time": 0.0,
+    "range": 0.0,
+    "radius": 4.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_enemy.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/speed_maximum_modifier.lua",
+        "value": 0.6499999761581421,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": true,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_03",
+        "kind": "modifiers/entity_accuracy_modifier.lua",
+        "value": 0.8500000238418579,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": true,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "life_leech_damage": 0.0,
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "Toxic Miasma",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_commander_production_speed.lua",
+    "source": "abilities/tyranids_commander_production_speed.rgd",
+    "editor_source": "abilities/tyranids_commander_production_speed.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_always_on.lua",
+    "requirements": [
+      {
+        "slot": "required_1",
+        "kind": "requirements/local_required_addon.lua",
+        "is_display_requirement": false,
+        "addon_name": "addons/addon_tyranids_commanders_increase_production.lua"
+      }
+    ],
+    "refresh_time": 1.0,
+    "duration_time": 8.0,
+    "recharge_time": 0.0,
+    "range": 0.0,
+    "radius": 2000.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_own.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua",
+      "type_armour/tp_building_high.lua",
+      "type_armour/tp_building_med.lua",
+      "type_armour/tp_commander.lua",
+      "type_armour/tp_daemon_low.lua",
+      "type_armour/tp_infantry_low.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/production_speed_modifier.lua",
+        "value": 0.20000000298023224,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_percentage.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/repair_rate_modifier.lua",
+        "value": 0.20000000298023224,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_percentage.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_03",
+        "kind": "modifiers/repair_cost_modifier.lua",
+        "value": 0.8999999761581421,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_04",
+        "kind": "modifiers/construction_speed_modifier.lua",
+        "value": 0.30000001192092896,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_percentage.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "life_leech_damage": 0.0,
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "$0",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_commander_production_speed_2.lua",
+    "source": "abilities/tyranids_commander_production_speed_2.rgd",
+    "editor_source": "abilities/tyranids_commander_production_speed_2.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_always_on.lua",
+    "requirements": [
+      {
+        "slot": "required_1",
+        "kind": "requirements/local_required_addon.lua",
+        "is_display_requirement": false,
+        "addon_name": "addons/addon_tyranids_commanders_increase_production_2.lua"
+      }
+    ],
+    "refresh_time": 1.0,
+    "duration_time": 8.0,
+    "recharge_time": 0.0,
+    "range": 0.0,
+    "radius": 2000.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_own.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua",
+      "type_armour/tp_building_high.lua",
+      "type_armour/tp_building_med.lua",
+      "type_armour/tp_commander.lua",
+      "type_armour/tp_daemon_low.lua",
+      "type_armour/tp_infantry_low.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/production_speed_modifier.lua",
+        "value": 0.20000000298023224,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_percentage.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/repair_rate_modifier.lua",
+        "value": 0.20000000298023224,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_percentage.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_03",
+        "kind": "modifiers/repair_cost_modifier.lua",
+        "value": 0.8999999761581421,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_04",
+        "kind": "modifiers/construction_speed_modifier.lua",
+        "value": 0.30000001192092896,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_percentage.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "life_leech_damage": 0.0,
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "$0",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_constant_morale_aura_broodlord_commander.lua",
+    "source": "abilities/tyranids_constant_morale_aura_broodlord_commander.rgd",
+    "editor_source": "abilities/tyranids_constant_morale_aura_broodlord_commander.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_always_on.lua",
+    "requirements": [],
+    "refresh_time": 1.0,
+    "duration_time": 0.0,
+    "recharge_time": 0.0,
+    "range": 0.0,
+    "radius": 30.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_own.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua",
+      "type_armour/tp_daemon_low.lua",
+      "type_armour/tp_infantry_high.lua",
+      "type_armour/tp_infantry_low.lua",
+      "type_armour/tp_infantry_med.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/morale_rate_squad_modifier.lua",
+        "value": 500.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_addition.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_03",
+        "kind": "modifiers/ability_aura_event.lua",
+        "value": 1.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_04",
+        "kind": "modifiers/morale_rangeddamage_received_modifier.lua",
+        "value": 0.8999999761581421,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "$91530",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_constant_morale_aura_building_major.lua",
+    "source": "abilities/tyranids_constant_morale_aura_building_major.rgd",
+    "editor_source": "abilities/tyranids_constant_morale_aura_building_major.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_always_on.lua",
+    "requirements": [],
+    "refresh_time": 1.0,
+    "duration_time": 0.0,
+    "recharge_time": 0.0,
+    "range": 0.0,
+    "radius": 45.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_own.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua",
+      "type_armour/tp_daemon_low.lua",
+      "type_armour/tp_infantry_high.lua",
+      "type_armour/tp_infantry_low.lua",
+      "type_armour/tp_infantry_med.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/morale_rate_squad_modifier.lua",
+        "value": 500.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_addition.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_03",
+        "kind": "modifiers/ability_aura_event.lua",
+        "value": 1.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_04",
+        "kind": "modifiers/morale_rangeddamage_received_modifier.lua",
+        "value": 0.8999999761581421,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "$91530",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_constant_morale_aura_building_minor.lua",
+    "source": "abilities/tyranids_constant_morale_aura_building_minor.rgd",
+    "editor_source": "abilities/tyranids_constant_morale_aura_building_minor.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_always_on.lua",
+    "requirements": [],
+    "refresh_time": 1.0,
+    "duration_time": 0.0,
+    "recharge_time": 0.0,
+    "range": 0.0,
+    "radius": 30.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_own.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua",
+      "type_armour/tp_daemon_low.lua",
+      "type_armour/tp_infantry_high.lua",
+      "type_armour/tp_infantry_low.lua",
+      "type_armour/tp_infantry_med.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/morale_rate_squad_modifier.lua",
+        "value": 500.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_addition.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_03",
+        "kind": "modifiers/ability_aura_event.lua",
+        "value": 1.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_04",
+        "kind": "modifiers/morale_rangeddamage_received_modifier.lua",
+        "value": 0.8999999761581421,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "$91530",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_constant_morale_aura_hive_tyrant.lua",
+    "source": "abilities/tyranids_constant_morale_aura_hive_tyrant.rgd",
+    "editor_source": "abilities/tyranids_constant_morale_aura_hive_tyrant.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_always_on.lua",
+    "requirements": [],
+    "refresh_time": 1.0,
+    "duration_time": 0.0,
+    "recharge_time": 0.0,
+    "range": 0.0,
+    "radius": 45.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_own.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua",
+      "type_armour/tp_daemon_low.lua",
+      "type_armour/tp_infantry_high.lua",
+      "type_armour/tp_infantry_low.lua",
+      "type_armour/tp_infantry_med.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/morale_rate_squad_modifier.lua",
+        "value": 500.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_addition.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_03",
+        "kind": "modifiers/ability_aura_event.lua",
+        "value": 1.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_04",
+        "kind": "modifiers/morale_rangeddamage_received_modifier.lua",
+        "value": 0.8999999761581421,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "$91530",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_constant_morale_aura_neuronthrope_morale_regen_thrall_aura.lua",
+    "source": "abilities/tyranids_constant_morale_aura_neuronthrope_morale_regen_thrall_aura.rgd",
+    "editor_source": "abilities/tyranids_constant_morale_aura_neuronthrope_morale_regen_thrall_aura.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_always_on.lua",
+    "requirements": [],
+    "refresh_time": 1.0,
+    "duration_time": 0.0,
+    "recharge_time": 0.0,
+    "range": 0.0,
+    "radius": 12.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_own.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua",
+      "type_armour/tp_daemon_low.lua",
+      "type_armour/tp_infantry_high.lua",
+      "type_armour/tp_infantry_low.lua",
+      "type_armour/tp_infantry_med.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/morale_rate_squad_modifier.lua",
+        "value": 24.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_addition.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_03",
+        "kind": "modifiers/ability_aura_event.lua",
+        "value": 1.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_04",
+        "kind": "modifiers/morale_rangeddamage_received_modifier.lua",
+        "value": 0.8999999761581421,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_05",
+        "kind": "modifiers/min_damage_weapon_modifier.lua",
+        "value": 1.059999942779541,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_06",
+        "kind": "modifiers/max_damage_weapon_modifier.lua",
+        "value": 1.059999942779541,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "$91530",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_constant_morale_aura_swarmlord.lua",
+    "source": "abilities/tyranids_constant_morale_aura_swarmlord.rgd",
+    "editor_source": "abilities/tyranids_constant_morale_aura_swarmlord.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_always_on.lua",
+    "requirements": [],
+    "refresh_time": 1.0,
+    "duration_time": 0.0,
+    "recharge_time": 0.0,
+    "range": 0.0,
+    "radius": 75.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_own.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua",
+      "type_armour/tp_daemon_low.lua",
+      "type_armour/tp_infantry_high.lua",
+      "type_armour/tp_infantry_low.lua",
+      "type_armour/tp_infantry_med.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/morale_rate_squad_modifier.lua",
+        "value": 500.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_addition.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_03",
+        "kind": "modifiers/ability_aura_event.lua",
+        "value": 1.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_04",
+        "kind": "modifiers/morale_rangeddamage_received_modifier.lua",
+        "value": 0.8999999761581421,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "$91530",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_constant_morale_aura_tervigon.lua",
+    "source": "abilities/tyranids_constant_morale_aura_tervigon.rgd",
+    "editor_source": "abilities/tyranids_constant_morale_aura_tervigon.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_always_on.lua",
+    "requirements": [],
+    "refresh_time": 1.0,
+    "duration_time": 0.0,
+    "recharge_time": 0.0,
+    "range": 0.0,
+    "radius": 30.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_own.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua",
+      "type_armour/tp_daemon_low.lua",
+      "type_armour/tp_infantry_high.lua",
+      "type_armour/tp_infantry_low.lua",
+      "type_armour/tp_infantry_med.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/morale_rate_squad_modifier.lua",
+        "value": 500.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_addition.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_03",
+        "kind": "modifiers/ability_aura_event.lua",
+        "value": 1.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_04",
+        "kind": "modifiers/morale_rangeddamage_received_modifier.lua",
+        "value": 0.8999999761581421,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "$91530",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_constant_morale_aura_warriors_morale_regen_thrall_aura.lua",
+    "source": "abilities/tyranids_constant_morale_aura_warriors_morale_regen_thrall_aura.rgd",
+    "editor_source": "abilities/tyranids_constant_morale_aura_warriors_morale_regen_thrall_aura.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_always_on.lua",
+    "requirements": [],
+    "refresh_time": 1.0,
+    "duration_time": 0.0,
+    "recharge_time": 0.0,
+    "range": 0.0,
+    "radius": 18.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_own.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua",
+      "type_armour/tp_daemon_low.lua",
+      "type_armour/tp_infantry_low.lua",
+      "type_armour/tp_infantry_med.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/health_regeneration_modifier.lua",
+        "value": 2.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_addition.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/morale_rate_squad_modifier.lua",
+        "value": 24.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_addition.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_03",
+        "kind": "modifiers/ability_aura_event.lua",
+        "value": 1.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_04",
+        "kind": "modifiers/morale_rangeddamage_received_modifier.lua",
+        "value": 0.8999999761581421,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_05",
+        "kind": "modifiers/min_damage_weapon_modifier.lua",
+        "value": 1.0199999809265137,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_06",
+        "kind": "modifiers/max_damage_weapon_modifier.lua",
+        "value": 1.0199999809265137,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_07",
+        "kind": "modifiers/health_rangedamage_received_1_modifier.lua",
+        "value": 0.9599999785423279,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_08",
+        "kind": "modifiers/health_rangedamage_received_2_modifier.lua",
+        "value": 0.9599999785423279,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_09",
+        "kind": "modifiers/health_meleedamage_received_modifier.lua",
+        "value": 0.9800000190734863,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": true,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "$91530",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_constant_morale_aura_zoanthrope_morale_regen_thrall_aura.lua",
+    "source": "abilities/tyranids_constant_morale_aura_zoanthrope_morale_regen_thrall_aura.rgd",
+    "editor_source": "abilities/tyranids_constant_morale_aura_zoanthrope_morale_regen_thrall_aura.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_always_on.lua",
+    "requirements": [],
+    "refresh_time": 1.0,
+    "duration_time": 0.0,
+    "recharge_time": 0.0,
+    "range": 0.0,
+    "radius": 30.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_own.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua",
+      "type_armour/tp_daemon_low.lua",
+      "type_armour/tp_infantry_high.lua",
+      "type_armour/tp_infantry_low.lua",
+      "type_armour/tp_infantry_med.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/morale_rate_squad_modifier.lua",
+        "value": 24.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_addition.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_03",
+        "kind": "modifiers/ability_aura_event.lua",
+        "value": 1.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_04",
+        "kind": "modifiers/morale_rangeddamage_received_modifier.lua",
+        "value": 0.8999999761581421,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_05",
+        "kind": "modifiers/min_damage_weapon_modifier.lua",
+        "value": 1.059999942779541,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_06",
+        "kind": "modifiers/max_damage_weapon_modifier.lua",
+        "value": 1.059999942779541,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "$91530",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_generator_boost_1.lua",
+    "source": "abilities/tyranids_generator_boost_1.rgd",
+    "editor_source": "abilities/tyranids_generator_boost_1.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_always_on.lua",
+    "requirements": [
+      {
+        "slot": "required_1",
+        "kind": "requirements/required_research.lua",
+        "research_must_not_be_complete": false,
+        "hide_the_button_when_failed": true,
+        "research_name": "research/tyranids_generator_boost_research_1.lua",
+        "is_display_requirement": false
+      }
+    ],
+    "refresh_time": 1.0,
+    "duration_time": 0.0,
+    "recharge_time": 0.0,
+    "range": 0.0,
+    "radius": 14.5,
+    "remove_on_exit": false,
+    "filter": "type_areafilter/tp_area_filter_allied.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua",
+      "type_armour/tp_building_high.lua",
+      "type_armour/tp_building_low.lua",
+      "type_armour/tp_building_med.lua",
+      "type_armour/tp_building_super.lua",
+      "type_armour/tp_living_metal.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/production_speed_modifier.lua",
+        "value": 0.019999999552965164,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_percentage.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "$91530",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_generator_boost_2.lua",
+    "source": "abilities/tyranids_generator_boost_2.rgd",
+    "editor_source": "abilities/tyranids_generator_boost_2.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_always_on.lua",
+    "requirements": [
+      {
+        "slot": "required_1",
+        "kind": "requirements/required_research.lua",
+        "research_must_not_be_complete": false,
+        "hide_the_button_when_failed": true,
+        "research_name": "research/tyranids_generator_boost_research_2.lua",
+        "is_display_requirement": false
+      }
+    ],
+    "refresh_time": 1.0,
+    "duration_time": 0.0,
+    "recharge_time": 0.0,
+    "range": 0.0,
+    "radius": 14.5,
+    "remove_on_exit": false,
+    "filter": "type_areafilter/tp_area_filter_allied.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua",
+      "type_armour/tp_building_high.lua",
+      "type_armour/tp_building_low.lua",
+      "type_armour/tp_building_med.lua",
+      "type_armour/tp_building_super.lua",
+      "type_armour/tp_living_metal.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/production_speed_modifier.lua",
+        "value": 0.019999999552965164,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_percentage.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "$91530",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_generator_boost_3.lua",
+    "source": "abilities/tyranids_generator_boost_3.rgd",
+    "editor_source": "abilities/tyranids_generator_boost_3.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_always_on.lua",
+    "requirements": [
+      {
+        "slot": "required_1",
+        "kind": "requirements/required_research.lua",
+        "research_must_not_be_complete": false,
+        "hide_the_button_when_failed": true,
+        "research_name": "research/tyranids_generator_boost_research_3.lua",
+        "is_display_requirement": false
+      }
+    ],
+    "refresh_time": 1.0,
+    "duration_time": 0.0,
+    "recharge_time": 0.0,
+    "range": 0.0,
+    "radius": 14.5,
+    "remove_on_exit": false,
+    "filter": "type_areafilter/tp_area_filter_allied.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua",
+      "type_armour/tp_building_high.lua",
+      "type_armour/tp_building_low.lua",
+      "type_armour/tp_building_med.lua",
+      "type_armour/tp_building_super.lua",
+      "type_armour/tp_living_metal.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/production_speed_modifier.lua",
+        "value": 0.029999999329447746,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_percentage.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "$91530",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_generator_boost_4.lua",
+    "source": "abilities/tyranids_generator_boost_4.rgd",
+    "editor_source": "abilities/tyranids_generator_boost_4.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_always_on.lua",
+    "requirements": [
+      {
+        "slot": "required_1",
+        "kind": "requirements/required_research.lua",
+        "research_must_not_be_complete": false,
+        "hide_the_button_when_failed": true,
+        "research_name": "research/tyranids_generator_boost_research_4.lua",
+        "is_display_requirement": false
+      }
+    ],
+    "refresh_time": 1.0,
+    "duration_time": 0.0,
+    "recharge_time": 0.0,
+    "range": 0.0,
+    "radius": 14.5,
+    "remove_on_exit": false,
+    "filter": "type_areafilter/tp_area_filter_allied.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua",
+      "type_armour/tp_building_high.lua",
+      "type_armour/tp_building_low.lua",
+      "type_armour/tp_building_med.lua",
+      "type_armour/tp_building_super.lua",
+      "type_armour/tp_living_metal.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/production_speed_modifier.lua",
+        "value": 0.03999999910593033,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_percentage.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "$91530",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_generator_boost_5.lua",
+    "source": "abilities/tyranids_generator_boost_5.rgd",
+    "editor_source": "abilities/tyranids_generator_boost_5.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_always_on.lua",
+    "requirements": [
+      {
+        "slot": "required_1",
+        "kind": "requirements/required_research.lua",
+        "research_must_not_be_complete": true,
+        "hide_the_button_when_failed": true,
+        "research_name": "research/tyranids_generator_boost_research_5.lua",
+        "is_display_requirement": false
+      }
+    ],
+    "refresh_time": 1.0,
+    "duration_time": 0.0,
+    "recharge_time": 0.0,
+    "range": 0.0,
+    "radius": 14.5,
+    "remove_on_exit": false,
+    "filter": "type_areafilter/tp_area_filter_allied.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua",
+      "type_armour/tp_building_high.lua",
+      "type_armour/tp_building_low.lua",
+      "type_armour/tp_building_med.lua",
+      "type_armour/tp_building_super.lua",
+      "type_armour/tp_living_metal.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/production_speed_modifier.lua",
+        "value": 0.029999999329447746,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_percentage.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "$91530",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_groupswarm.lua",
+    "source": "abilities/tyranids_groupswarm.rgd",
+    "editor_source": "abilities/tyranids_groupswarm.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_always_on.lua",
+    "requirements": [],
+    "refresh_time": 1.0,
+    "duration_time": 0.0,
+    "recharge_time": 0.0,
+    "range": 0.0,
+    "radius": 0.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_own.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_03",
+        "kind": "modifiers/health_regeneration_modifier.lua",
+        "value": 0.10000000149011612,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_addition.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_04",
+        "kind": "modifiers/max_damage_weapon_modifier.lua",
+        "value": 1.0049999952316284,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_05",
+        "kind": "modifiers/min_damage_weapon_modifier.lua",
+        "value": 1.0049999952316284,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_06",
+        "kind": "modifiers/production_speed_modifier.lua",
+        "value": 1.0099999904632568,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "life_leech_damage": 0.0,
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "$92110",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_hierophant_infest.lua",
+    "source": "abilities/tyranids_hierophant_infest.rgd",
+    "editor_source": "abilities/tyranids_hierophant_infest.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_timed.lua",
+    "requirements": [],
+    "refresh_time": 12.0,
+    "duration_time": 12.0,
+    "recharge_time": 20.0,
+    "range": 0.0,
+    "radius": 50.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_enemy.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua",
+      "type_armour/tp_builder.lua",
+      "type_armour/tp_building_high.lua",
+      "type_armour/tp_building_low.lua",
+      "type_armour/tp_building_med.lua",
+      "type_armour/tp_building_super.lua",
+      "type_armour/tp_commander.lua",
+      "type_armour/tp_daemon_low.lua",
+      "type_armour/tp_infantry_heavy_high.lua",
+      "type_armour/tp_infantry_heavy_med.lua",
+      "type_armour/tp_infantry_high.lua",
+      "type_armour/tp_infantry_low.lua",
+      "type_armour/tp_infantry_med.lua",
+      "type_armour/tp_living_metal.lua",
+      "type_armour/tp_monster_high.lua",
+      "type_armour/tp_monster_med.lua",
+      "type_armour/tp_vehicle_high.lua",
+      "type_armour/tp_vehicle_low.lua",
+      "type_armour/tp_vehicle_med.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/production_speed_modifier.lua",
+        "value": 0.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/sight_radius_modifier.lua",
+        "value": 0.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_03",
+        "kind": "modifiers/keen_sight_radius_modifier.lua",
+        "value": 0.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_04",
+        "kind": "modifiers/enable_death_blossom.lua",
+        "value": 1.0,
+        "target": "",
+        "probability": 0.30000001192092896,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 3.0
+      }
+    ],
+    "damage": {
+      "life_leech_damage": 0.0,
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "$16028317",
+    "name": "Miasmic Infestation"
+  },
+  {
+    "id": "abilities/tyranids_hive_tyrant_damage_global_synapse_network.lua",
+    "source": "abilities/tyranids_hive_tyrant_damage_global_synapse_network.rgd",
+    "editor_source": "abilities/tyranids_hive_tyrant_damage_global_synapse_network.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_always_on.lua",
+    "requirements": [],
+    "refresh_time": 1.0,
+    "duration_time": 0.0,
+    "recharge_time": 0.0,
+    "range": 0.0,
+    "radius": 1500.0,
+    "remove_on_exit": null,
+    "filter": "type_areafilter/tp_area_filter_own.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua",
+      "type_armour/tp_daemon_low.lua",
+      "type_armour/tp_infantry_heavy_high.lua",
+      "type_armour/tp_infantry_heavy_med.lua",
+      "type_armour/tp_infantry_high.lua",
+      "type_armour/tp_infantry_low.lua",
+      "type_armour/tp_infantry_med.lua",
+      "type_armour/tp_monster_high.lua",
+      "type_armour/tp_monster_med.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/min_damage_weapon_modifier.lua",
+        "value": 1.149999976158142,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/max_damage_weapon_modifier.lua",
+        "value": 1.149999976158142,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "$92340",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_hive_tyrant_storm.lua",
+    "source": "abilities/tyranids_hive_tyrant_storm.rgd",
+    "editor_source": "abilities/tyranids_hive_tyrant_storm.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_timed.lua",
+    "requirements": [
+      {
+        "slot": "required_1",
+        "kind": "requirements/required_research.lua",
+        "research_name": "research/commander_level8_research.lua",
+        "is_display_requirement": false
+      }
+    ],
+    "refresh_time": 0.5,
+    "duration_time": 15.0,
+    "recharge_time": 60.0,
+    "range": 0.0,
+    "radius": 15.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_enemy.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/enable_production.lua",
+        "value": -1.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/speed_maximum_modifier.lua",
+        "value": 0.800000011920929,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "life_leech_damage": 0.0,
+      "max_damage": 125.0,
+      "min_damage": 100.0,
+      "min_damage_value": 25.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 70.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "Bio-Electric Field",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_hivemind_eatworld.lua",
+    "source": "abilities/tyranids_hivemind_eatworld.rgd",
+    "editor_source": "abilities/tyranids_hivemind_eatworld.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_always_on.lua",
+    "requirements": [
+      {
+        "slot": "required_1",
+        "kind": "requirements/required_research.lua",
+        "research_must_not_be_complete": false,
+        "hide_the_button_when_failed": false,
+        "research_name": "research/tyranids_eatworld_research.lua",
+        "is_display_requirement": false
+      }
+    ],
+    "refresh_time": 3.0,
+    "duration_time": 0.0,
+    "recharge_time": 0.0,
+    "range": 0.0,
+    "radius": 2000.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_enemy.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/speed_maximum_modifier.lua",
+        "value": 1.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": true,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/keen_sight_radius_modifier.lua",
+        "value": 0.5,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": true,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_03",
+        "kind": "modifiers/sight_radius_modifier.lua",
+        "value": 0.800000011920929,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": true,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_04",
+        "kind": "modifiers/morale_rate_squad_modifier.lua",
+        "value": 0.5,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_05",
+        "kind": "modifiers/morale_maximum_squad_modifier.lua",
+        "value": 0.8999999761581421,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_06",
+        "kind": "modifiers/health_maximum_modifier.lua",
+        "value": 0.800000011920929,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_07",
+        "kind": "modifiers/production_speed_modifier.lua",
+        "value": 0.800000011920929,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_08",
+        "kind": "modifiers/enable_infiltration_veil_of_darkness.lua",
+        "value": -3.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_09",
+        "kind": "modifiers/enable_infiltration.lua",
+        "value": -3.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "life_leech_damage": 0.0,
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "miasma",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_hivemind_hivestrike.lua",
+    "source": "abilities/tyranids_hivemind_hivestrike.rgd",
+    "editor_source": "abilities/tyranids_hivemind_hivestrike.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_targeted.lua",
+    "requirements": [
+      {
+        "slot": "required_10",
+        "kind": "requirements/required_structure.lua",
+        "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+        "is_display_requirement": true
+      },
+      {
+        "slot": "required_3",
+        "kind": "requirements/required_structure.lua",
+        "structure_name": "ebps/races/tyranids/structures/tyranids_biomorph_hive.lua",
+        "is_display_requirement": false
+      }
+    ],
+    "refresh_time": 1.0,
+    "duration_time": 0.0,
+    "recharge_time": 30.0,
+    "range": 2000.0,
+    "radius": 1.0,
+    "remove_on_exit": false,
+    "filter": "type_areafilter/tp_area_filter_all.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua"
+    ],
+    "modifiers": [],
+    "damage": {
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "$16028302",
+    "name": "Hive Mind Link: Sporestrike"
+  },
+  {
+    "id": "abilities/tyranids_hivemind_hivestrike_greater.lua",
+    "source": "abilities/tyranids_hivemind_hivestrike_greater.rgd",
+    "editor_source": "abilities/tyranids_hivemind_hivestrike_greater.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_targeted.lua",
+    "requirements": [
+      {
+        "slot": "required_1",
+        "kind": "requirements/required_research.lua",
+        "research_must_not_be_complete": false,
+        "hide_the_button_when_failed": false,
+        "research_name": "research/tyranids_arrival3_research.lua",
+        "is_display_requirement": false
+      },
+      {
+        "slot": "required_10",
+        "kind": "requirements/required_structure.lua",
+        "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+        "is_display_requirement": true
+      },
+      {
+        "slot": "required_3",
+        "kind": "requirements/required_structure.lua",
+        "structure_name": "ebps/races/tyranids/structures/tyranids_xeno_hive.lua",
+        "is_display_requirement": false
+      }
+    ],
+    "refresh_time": 1.0,
+    "duration_time": 0.0,
+    "recharge_time": 300.0,
+    "range": 2000.0,
+    "radius": 1.0,
+    "remove_on_exit": false,
+    "filter": "type_areafilter/tp_area_filter_all.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua"
+    ],
+    "modifiers": [],
+    "damage": {
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "$16028310",
+    "name": "Hive Mind Link: Meteor Strike"
+  },
+  {
+    "id": "abilities/tyranids_hivemind_infest.lua",
+    "source": "abilities/tyranids_hivemind_infest.rgd",
+    "editor_source": "abilities/tyranids_hivemind_infest.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_targeted.lua",
+    "requirements": [
+      {
+        "slot": "required_1",
+        "kind": "requirements/required_structure.lua",
+        "structure_name": "ebps/races/tyranids/structures/tyranids_xeno_hive.lua",
+        "is_display_requirement": false
+      },
+      {
+        "slot": "required_2",
+        "kind": "requirements/required_structure.lua",
+        "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+        "is_display_requirement": true
+      }
+    ],
+    "refresh_time": 10.0,
+    "duration_time": 0.0,
+    "recharge_time": 120.0,
+    "range": 2000.0,
+    "radius": 1.0,
+    "remove_on_exit": false,
+    "filter": "type_areafilter/tp_area_filter_all.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua"
+    ],
+    "modifiers": [],
+    "damage": {
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "$16028296",
+    "name": "Hive Mind Link: Infest Environment"
+  },
+  {
+    "id": "abilities/tyranids_hivemind_reveal.lua",
+    "source": "abilities/tyranids_hivemind_reveal.rgd",
+    "editor_source": "abilities/tyranids_hivemind_reveal.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_targeted.lua",
+    "requirements": [
+      {
+        "slot": "required_1",
+        "kind": "requirements/required_structure.lua",
+        "structure_name": "ebps/races/tyranids/structures/tyranids_xeno_hive.lua",
+        "is_display_requirement": false
+      },
+      {
+        "slot": "required_2",
+        "kind": "requirements/required_structure.lua",
+        "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+        "is_display_requirement": true
+      }
+    ],
+    "refresh_time": 10.0,
+    "duration_time": 0.0,
+    "recharge_time": 180.0,
+    "range": 2000.0,
+    "radius": 1.0,
+    "remove_on_exit": false,
+    "filter": "type_areafilter/tp_area_filter_all.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua"
+    ],
+    "modifiers": [],
+    "damage": {
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "$16028305",
+    "name": "Hive Mind Link: Reveal"
+  },
+  {
+    "id": "abilities/tyranids_hivemind_tyranoform.lua",
+    "source": "abilities/tyranids_hivemind_tyranoform.rgd",
+    "editor_source": "abilities/tyranids_hivemind_tyranoform.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_targeted.lua",
+    "requirements": [
+      {
+        "slot": "required_1",
+        "kind": "requirements/required_structure.lua",
+        "structure_name": "ebps/races/tyranids/structures/tyranids_xeno_hive.lua",
+        "is_display_requirement": false
+      },
+      {
+        "slot": "required_2",
+        "kind": "requirements/required_structure.lua",
+        "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+        "is_display_requirement": true
+      }
+    ],
+    "refresh_time": 10.0,
+    "duration_time": 0.0,
+    "recharge_time": 135.0,
+    "range": 2000.0,
+    "radius": 1.0,
+    "remove_on_exit": false,
+    "filter": "type_areafilter/tp_area_filter_all.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua"
+    ],
+    "modifiers": [],
+    "damage": {
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "$16028307",
+    "name": "Hive Mind Link: Fog of Disaster"
+  },
+  {
+    "id": "abilities/tyranids_hivetyrant_catalyst.lua",
+    "source": "abilities/tyranids_hivetyrant_catalyst.rgd",
+    "editor_source": "abilities/tyranids_hivetyrant_catalyst.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_timed.lua",
+    "requirements": [
+      {
+        "slot": "required_1",
+        "kind": "requirements/required_research.lua",
+        "research_must_not_be_complete": false,
+        "hide_the_button_when_failed": false,
+        "research_name": "research/tyranids_commander_level3_research.lua",
+        "is_display_requirement": false
+      },
+      {
+        "slot": "required_10",
+        "kind": "requirements/required_research.lua",
+        "research_must_not_be_complete": false,
+        "hide_the_button_when_failed": false,
+        "research_name": "research/tyranids_commander_level1_research.lua",
+        "is_display_requirement": true
+      }
+    ],
+    "refresh_time": 1.0,
+    "duration_time": 15.0,
+    "recharge_time": 180.0,
+    "range": 0.0,
+    "radius": 30.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_own.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/health_regeneration_modifier.lua",
+        "value": 50.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": true,
+        "usage": "type_modifierusagetype/tp_mod_usage_addition.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 20.0
+      },
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/ability_fighting_juice_event.lua",
+        "value": 1.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_03",
+        "kind": "modifiers/enable_death.lua",
+        "value": -1.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": true,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+        "lifetime": 15.0
+      }
+    ],
+    "damage": {
+      "life_leech_damage": 0.0,
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "$16028234",
+    "name": "Hive Tyrant Catalyst"
+  },
+  {
+    "id": "abilities/tyranids_hivetyrant_toxic_miasma.lua",
+    "source": "abilities/tyranids_hivetyrant_toxic_miasma.rgd",
+    "editor_source": "abilities/tyranids_hivetyrant_toxic_miasma.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_always_on.lua",
+    "requirements": [
+      {
+        "slot": "required_1",
+        "kind": "requirements/required_research.lua",
+        "research_must_not_be_complete": false,
+        "hide_the_button_when_failed": false,
+        "research_name": "research/tyranids_hivetyrant_toxic_miasma_research.lua",
+        "is_display_requirement": false
+      }
+    ],
+    "refresh_time": 1.0,
+    "duration_time": 0.0,
+    "recharge_time": 0.0,
+    "range": 0.0,
+    "radius": 4.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_enemy.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/speed_maximum_modifier.lua",
+        "value": 0.5,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": true,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/ability_aura_event.lua",
+        "value": 1.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": true,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_03",
+        "kind": "modifiers/entity_accuracy_modifier.lua",
+        "value": 0.8500000238418579,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": true,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "life_leech_damage": 0.0,
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 100.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "Toxic Miasma",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_hivetyrant_warp_field.lua",
+    "source": "abilities/tyranids_hivetyrant_warp_field.rgd",
+    "editor_source": "abilities/tyranids_hivetyrant_warp_field.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_always_on.lua",
+    "requirements": [
+      {
+        "slot": "required_1",
+        "kind": "requirements/required_research.lua",
+        "research_must_not_be_complete": false,
+        "hide_the_button_when_failed": false,
+        "research_name": "research/tyranids_hivetyrant_warp_field_research.lua",
+        "is_display_requirement": false
+      }
+    ],
+    "refresh_time": 0.5,
+    "duration_time": 20.0,
+    "recharge_time": 20.0,
+    "range": 0.0,
+    "radius": 0.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_own.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/health_rangedamage_received_1_modifier.lua",
+        "value": 0.699999988079071,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/health_rangedamage_received_2_modifier.lua",
+        "value": 0.699999988079071,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_03",
+        "kind": "modifiers/ability_tau_shield_event.lua",
+        "value": 1.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "$18210516",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_infiltration.lua",
+    "source": "abilities/tyranids_infiltration.rgd",
+    "editor_source": "abilities/tyranids_infiltration.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_always_on.lua",
+    "requirements": [
+      {
+        "slot": "required_1",
+        "kind": "requirements/required_research.lua",
+        "research_must_not_be_complete": false,
+        "hide_the_button_when_failed": false,
+        "research_name": "research/tyranids_genestealer_bl_infiltration_research.lua",
+        "is_display_requirement": false
+      }
+    ],
+    "refresh_time": 1.0,
+    "duration_time": 0.0,
+    "recharge_time": 45.0,
+    "range": 0.0,
+    "radius": 0.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_own.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/enable_infiltration_veil_of_darkness.lua",
+        "value": 4.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "life_leech_damage": 0.0,
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "$18112097",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_lashwhips.lua",
+    "source": "abilities/tyranids_lashwhips.rgd",
+    "editor_source": "abilities/tyranids_lashwhips.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_always_on.lua",
+    "requirements": [
+      {
+        "slot": "required_1",
+        "kind": "requirements/local_required_addon.lua",
+        "is_display_requirement": false,
+        "replace_when_done": false,
+        "addon_name": "addons/tyranids_ht_bw_addon.lua"
+      }
+    ],
+    "refresh_time": 1.0,
+    "duration_time": 0.0,
+    "recharge_time": 0.0,
+    "range": 0.0,
+    "radius": 6.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_enemy.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/ability_aura_event.lua",
+        "value": -1.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "life_leech_damage": 0.0,
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "lash whip",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_lictor_protection.lua",
+    "source": "abilities/tyranids_lictor_protection.rgd",
+    "editor_source": "abilities/tyranids_lictor_protection.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_always_on.lua",
+    "requirements": [],
+    "refresh_time": 1.0,
+    "duration_time": 0.0,
+    "recharge_time": 0.0,
+    "range": 0.0,
+    "radius": 0.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_own.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/health_rangedamage_received_1_modifier.lua",
+        "value": 0.800000011920929,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/health_rangedamage_received_2_modifier.lua",
+        "value": 0.800000011920929,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "life_leech_damage": 0.0,
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "$0",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_lictor_stealth.lua",
+    "source": "abilities/tyranids_lictor_stealth.rgd",
+    "editor_source": "abilities/tyranids_lictor_stealth.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_always_on.lua",
+    "requirements": [],
+    "refresh_time": 1.0,
+    "duration_time": 0.0,
+    "recharge_time": 0.0,
+    "range": 0.0,
+    "radius": 0.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_own.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_03",
+        "kind": "modifiers/enable_infiltration_veil_of_darkness.lua",
+        "value": 4.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "life_leech_damage": 0.0,
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "$0",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_minelaunch.lua",
+    "source": "abilities/tyranids_minelaunch.rgd",
+    "editor_source": "abilities/tyranids_minelaunch.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_targeted.lua",
+    "requirements": [
+      {
+        "slot": "required_1",
+        "kind": "requirements/local_required_addon.lua",
+        "is_display_requirement": false,
+        "replace_when_done": false,
+        "addon_name": "addons/tyranids_turret_launcher_addon.lua"
+      }
+    ],
+    "refresh_time": 10.0,
+    "duration_time": 10.0,
+    "recharge_time": 300.0,
+    "range": 90.0,
+    "radius": 7.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_enemy.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/speed_maximum_modifier.lua",
+        "value": 0.800000011920929,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": true,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 5.0
+      },
+      {
+        "slot": "modifier_03",
+        "kind": "modifiers/health_degeneration_modifier.lua",
+        "value": 1.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_addition.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 5.0
+      }
+    ],
+    "damage": {
+      "max_damage": 621.0,
+      "min_damage": 324.0,
+      "min_damage_value": 0.6000000238418579,
+      "armour_piercing": 0.0,
+      "morale_damage": 30.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "Spore Barrage",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_minelaunch_greater.lua",
+    "source": "abilities/tyranids_minelaunch_greater.rgd",
+    "editor_source": "abilities/tyranids_minelaunch_greater.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_targeted.lua",
+    "requirements": [
+      {
+        "slot": "required_1",
+        "kind": "requirements/local_required_addon.lua",
+        "is_display_requirement": false,
+        "replace_when_done": false,
+        "addon_name": "addons/tyranids_turret_launcher_addon.lua"
+      }
+    ],
+    "refresh_time": 10.0,
+    "duration_time": 10.0,
+    "recharge_time": 100.0,
+    "range": 150.0,
+    "radius": 7.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_enemy.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/speed_maximum_modifier.lua",
+        "value": 0.800000011920929,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": true,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 5.0
+      },
+      {
+        "slot": "modifier_03",
+        "kind": "modifiers/health_degeneration_modifier.lua",
+        "value": 1.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_addition.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 5.0
+      }
+    ],
+    "damage": {
+      "max_damage": 621.0,
+      "min_damage": 324.0,
+      "min_damage_value": 0.6000000238418579,
+      "armour_piercing": 0.0,
+      "morale_damage": 30.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "Spore Barrage",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_planetary_bombardment.lua",
+    "source": "abilities/tyranids_planetary_bombardment.rgd",
+    "editor_source": "abilities/tyranids_planetary_bombardment.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_targeted.lua",
+    "requirements": [
+      {
+        "slot": "required_10",
+        "kind": "requirements/required_structure.lua",
+        "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+        "is_display_requirement": true
+      }
+    ],
+    "refresh_time": 1.0,
+    "duration_time": 0.0,
+    "recharge_time": 600.0,
+    "range": 1500.0,
+    "radius": 15.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_all.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua"
+    ],
+    "modifiers": [],
+    "damage": {
+      "life_leech_damage": 0.0,
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "$15043151",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_summon_hive_fleet.lua",
+    "source": "abilities/tyranids_summon_hive_fleet.rgd",
+    "editor_source": "abilities/tyranids_summon_hive_fleet.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_targeted.lua",
+    "requirements": [
+      {
+        "slot": "required_1",
+        "kind": "requirements/required_research.lua",
+        "research_must_not_be_complete": false,
+        "hide_the_button_when_failed": false,
+        "research_name": "research/tyranids_hivefleet_research.lua",
+        "is_display_requirement": false
+      },
+      {
+        "slot": "required_9",
+        "kind": "requirements/required_structure.lua",
+        "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+        "is_display_requirement": true
+      }
+    ],
+    "refresh_time": 1.0,
+    "duration_time": 1.0,
+    "recharge_time": 600.0,
+    "range": 1500.0,
+    "radius": 15.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_all.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_08",
+        "kind": "modifiers/speed_maximum_modifier.lua",
+        "value": 0.5,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": true,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+        "lifetime": 8.0
+      }
+    ],
+    "damage": {
+      "life_leech_damage": 0.0,
+      "max_damage": 10000.0,
+      "min_damage": 10000.0,
+      "min_damage_value": 100.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 9000.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "$15043111",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_summon_vein.lua",
+    "source": "abilities/tyranids_summon_vein.rgd",
+    "editor_source": "abilities/tyranids_summon_vein.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_targeted.lua",
+    "requirements": [
+      {
+        "slot": "required_1",
+        "kind": "requirements/required_research.lua",
+        "research_must_not_be_complete": false,
+        "hide_the_button_when_failed": false,
+        "research_name": "research/tyranids_errection_research.lua",
+        "is_display_requirement": false
+      },
+      {
+        "slot": "required_10",
+        "kind": "requirements/required_structure.lua",
+        "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+        "is_display_requirement": true
+      }
+    ],
+    "refresh_time": 1.0,
+    "duration_time": 0.0,
+    "recharge_time": 300.0,
+    "range": 1500.0,
+    "radius": 10.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_enemy.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_08",
+        "kind": "modifiers/speed_maximum_modifier.lua",
+        "value": 0.5,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": true,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+        "lifetime": 8.0
+      }
+    ],
+    "damage": {
+      "life_leech_damage": 0.0,
+      "max_damage": 900.0,
+      "min_damage": 400.0,
+      "min_damage_value": 100.0,
+      "armour_piercing": 100.0,
+      "morale_damage": 600.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "Errect Ground",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_supertoxicmiasma.lua",
+    "source": "abilities/tyranids_supertoxicmiasma.rgd",
+    "editor_source": "abilities/tyranids_supertoxicmiasma.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_always_on.lua",
+    "requirements": [],
+    "refresh_time": 1.0,
+    "duration_time": 0.0,
+    "recharge_time": 0.0,
+    "range": 0.0,
+    "radius": 1.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_own.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua"
+    ],
+    "modifiers": [],
+    "damage": {
+      "life_leech_damage": 0.0,
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "miasma",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_swarmlord_inspiring_aura.lua",
+    "source": "abilities/tyranids_swarmlord_inspiring_aura.rgd",
+    "editor_source": "abilities/tyranids_swarmlord_inspiring_aura.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_always_on.lua",
+    "requirements": [
+      {
+        "slot": "required_1",
+        "kind": "requirements/required_research.lua",
+        "research_must_not_be_complete": false,
+        "hide_the_button_when_failed": false,
+        "research_name": "research/tyranids_swarmlord_abilities_research.lua",
+        "is_display_requirement": false
+      }
+    ],
+    "refresh_time": 1.0,
+    "duration_time": 0.0,
+    "recharge_time": 0.0,
+    "range": 0.0,
+    "radius": 35.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_own.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua",
+      "type_armour/tp_builder.lua",
+      "type_armour/tp_commander.lua",
+      "type_armour/tp_daemon_low.lua",
+      "type_armour/tp_infantry_heavy_high.lua",
+      "type_armour/tp_infantry_heavy_med.lua",
+      "type_armour/tp_infantry_high.lua",
+      "type_armour/tp_infantry_low.lua",
+      "type_armour/tp_infantry_med.lua",
+      "type_armour/tp_monster_high.lua",
+      "type_armour/tp_monster_med.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/ability_aura_event.lua",
+        "value": 0.10000000149011612,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_03",
+        "kind": "modifiers/health_rangedamage_received_1_modifier.lua",
+        "value": 0.5,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_04",
+        "kind": "modifiers/health_regeneration_modifier.lua",
+        "value": 4.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_addition.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_05",
+        "kind": "modifiers/health_rangedamage_received_2_modifier.lua",
+        "value": 0.5,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "life_leech_damage": 0.0,
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "$0",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_swarmlord_planet_siphon_global_synapse_network.lua",
+    "source": "abilities/tyranids_swarmlord_planet_siphon_global_synapse_network.rgd",
+    "editor_source": "abilities/tyranids_swarmlord_planet_siphon_global_synapse_network.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_always_on.lua",
+    "requirements": [],
+    "refresh_time": 1.0,
+    "duration_time": 0.0,
+    "recharge_time": 0.0,
+    "range": 0.0,
+    "radius": 1500.0,
+    "remove_on_exit": null,
+    "filter": "type_areafilter/tp_area_filter_own.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua",
+      "type_armour/tp_daemon_low.lua",
+      "type_armour/tp_infantry_heavy_high.lua",
+      "type_armour/tp_infantry_heavy_med.lua",
+      "type_armour/tp_infantry_high.lua",
+      "type_armour/tp_infantry_low.lua",
+      "type_armour/tp_infantry_med.lua",
+      "type_armour/tp_monster_high.lua",
+      "type_armour/tp_monster_med.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/min_damage_weapon_modifier.lua",
+        "value": 1.2000000476837158,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/max_damage_weapon_modifier.lua",
+        "value": 1.2000000476837158,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_03",
+        "kind": "modifiers/health_rangedamage_received_1_modifier.lua",
+        "value": 0.800000011920929,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_04",
+        "kind": "modifiers/health_rangedamage_received_2_modifier.lua",
+        "value": 0.800000011920929,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_05",
+        "kind": "modifiers/max_squad_cap_player_modifier.lua",
+        "value": 7.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_06",
+        "kind": "modifiers/max_support_cap_player_modifier.lua",
+        "value": 7.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_07",
+        "kind": "modifiers/health_maximum_modifier.lua",
+        "value": 1.2000000476837158,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "$92340",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_swarmlord_scream_aura.lua",
+    "source": "abilities/tyranids_swarmlord_scream_aura.rgd",
+    "editor_source": "abilities/tyranids_swarmlord_scream_aura.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_always_on.lua",
+    "requirements": [
+      {
+        "slot": "required_1",
+        "kind": "requirements/required_research.lua",
+        "research_must_not_be_complete": false,
+        "hide_the_button_when_failed": false,
+        "research_name": "research/tyranids_swarmlord_abilities_research.lua",
+        "is_display_requirement": false
+      }
+    ],
+    "refresh_time": 13.0,
+    "duration_time": 0.0,
+    "recharge_time": 0.0,
+    "range": 0.0,
+    "radius": 35.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_enemy.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua",
+      "type_armour/tp_builder.lua",
+      "type_armour/tp_commander.lua",
+      "type_armour/tp_daemon_low.lua",
+      "type_armour/tp_infantry_heavy_high.lua",
+      "type_armour/tp_infantry_heavy_med.lua",
+      "type_armour/tp_infantry_high.lua",
+      "type_armour/tp_infantry_low.lua",
+      "type_armour/tp_infantry_med.lua",
+      "type_armour/tp_monster_high.lua",
+      "type_armour/tp_monster_med.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/morale_rate_squad_modifier.lua",
+        "value": 0.5,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/keen_sight_radius_modifier.lua",
+        "value": 0.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "life_leech_damage": 0.0,
+      "max_damage": 8.0,
+      "min_damage": 3.0,
+      "min_damage_value": 0.6000000238418579,
+      "armour_piercing": 100.0,
+      "morale_damage": 260.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "$0",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_synapse_aura.lua",
+    "source": "abilities/tyranids_synapse_aura.rgd",
+    "editor_source": "abilities/tyranids_synapse_aura.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_always_on.lua",
+    "requirements": [],
+    "refresh_time": 1.0,
+    "duration_time": 0.0,
+    "recharge_time": 0.0,
+    "range": 0.0,
+    "radius": 35.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_own.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/health_regeneration_modifier.lua",
+        "value": 1.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_addition.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/health_regeneration_modifier.lua",
+        "value": 15.0,
+        "target": "",
+        "probability": 0.10000000149011612,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_addition.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 1.0
+      },
+      {
+        "slot": "modifier_03",
+        "kind": "modifiers/health_meleedamage_received_modifier.lua",
+        "value": 0.949999988079071,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": true,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_04",
+        "kind": "modifiers/health_rangedamage_received_1_modifier.lua",
+        "value": 0.949999988079071,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": true,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_05",
+        "kind": "modifiers/health_rangedamage_received_2_modifier.lua",
+        "value": 0.949999988079071,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": true,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_06",
+        "kind": "modifiers/morale_break_event_ork.lua",
+        "value": 1.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": true,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_08",
+        "kind": "modifiers/special_attack_physics_mass.lua",
+        "value": 5.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_addition.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "life_leech_damage": 0.0,
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "Synapse",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_synapse_aura_hivetyrant.lua",
+    "source": "abilities/tyranids_synapse_aura_hivetyrant.rgd",
+    "editor_source": "abilities/tyranids_synapse_aura_hivetyrant.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_always_on.lua",
+    "requirements": [
+      {
+        "slot": "required_1",
+        "kind": "requirements/required_research.lua",
+        "research_must_not_be_complete": false,
+        "hide_the_button_when_failed": false,
+        "research_name": "research/tyranids_hivetyrant_toxic_miasma_research.lua",
+        "is_display_requirement": false
+      }
+    ],
+    "refresh_time": 1.0,
+    "duration_time": 0.0,
+    "recharge_time": 0.0,
+    "range": 0.0,
+    "radius": 35.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_own.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/health_regeneration_modifier.lua",
+        "value": 3.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_addition.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/health_regeneration_modifier.lua",
+        "value": 15.0,
+        "target": "",
+        "probability": 0.10000000149011612,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_addition.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 1.0
+      },
+      {
+        "slot": "modifier_03",
+        "kind": "modifiers/health_meleedamage_received_modifier.lua",
+        "value": 0.8500000238418579,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": true,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_04",
+        "kind": "modifiers/health_rangedamage_received_1_modifier.lua",
+        "value": 0.949999988079071,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": true,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_05",
+        "kind": "modifiers/health_rangedamage_received_2_modifier.lua",
+        "value": 0.949999988079071,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": true,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_06",
+        "kind": "modifiers/morale_break_event_ork.lua",
+        "value": 1.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": true,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_07",
+        "kind": "modifiers/enable_health_damage.lua",
+        "value": -1.0,
+        "target": "",
+        "probability": 0.10000000149011612,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 1.0
+      },
+      {
+        "slot": "modifier_08",
+        "kind": "modifiers/special_attack_physics_mass.lua",
+        "value": 10.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_addition.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "life_leech_damage": 0.0,
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "Synapse",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_transport_heal.lua",
+    "source": "abilities/tyranids_transport_heal.rgd",
+    "editor_source": "abilities/tyranids_transport_heal.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_timed.lua",
+    "requirements": [],
+    "refresh_time": 1.0,
+    "duration_time": 30.0,
+    "recharge_time": 30.0,
+    "range": 15.0,
+    "radius": 25.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_allied.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua",
+      "type_armour/tp_builder.lua",
+      "type_armour/tp_commander.lua",
+      "type_armour/tp_daemon_low.lua",
+      "type_armour/tp_infantry_heavy_high.lua",
+      "type_armour/tp_infantry_heavy_med.lua",
+      "type_armour/tp_infantry_high.lua",
+      "type_armour/tp_infantry_low.lua",
+      "type_armour/tp_infantry_med.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/health_regeneration_modifier.lua",
+        "value": 1.2999999523162842,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 1.0
+      },
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/health_regeneration_modifier.lua",
+        "value": 27.5,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_addition.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 1.0
+      }
+    ],
+    "damage": {
+      "life_leech_damage": 0.0,
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "$18211258",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_trygon_storm.lua",
+    "source": "abilities/tyranids_trygon_storm.rgd",
+    "editor_source": "abilities/tyranids_trygon_storm.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_timed.lua",
+    "requirements": [],
+    "refresh_time": 1.0,
+    "duration_time": 0.0,
+    "recharge_time": 60.0,
+    "range": 0.0,
+    "radius": 15.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_enemy.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua"
+    ],
+    "modifiers": [],
+    "damage": {
+      "life_leech_damage": 0.0,
+      "max_damage": 387.0,
+      "min_damage": 210.0,
+      "min_damage_value": 25.0,
+      "armour_piercing": 100.0,
+      "morale_damage": 50.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "$16028290",
+    "name": "Trygon Bio-Electric Field"
+  },
+  {
+    "id": "abilities/tyranids_tunnel_spawn.lua",
+    "source": "abilities/tyranids_tunnel_spawn.rgd",
+    "editor_source": "abilities/tyranids_tunnel_spawn.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_targeted.lua",
+    "requirements": [
+      {
+        "slot": "required_1",
+        "kind": "requirements/required_structure_either.lua",
+        "structure_name_either": "ebps/races/tyranids/structures/tyranids_relic_hive.lua",
+        "is_display_requirement": false,
+        "structure_name_or": "ebps/races/tyranids/structures/tyranids_warrior_hive.lua"
+      },
+      {
+        "slot": "required_4",
+        "kind": "requirements/required_structure.lua",
+        "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+        "is_display_requirement": true
+      }
+    ],
+    "refresh_time": 500.0,
+    "duration_time": 0.0,
+    "recharge_time": 35.0,
+    "range": 10.0,
+    "radius": 8.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_all.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua",
+      "type_armour/tp_builder.lua",
+      "type_armour/tp_commander.lua",
+      "type_armour/tp_daemon_low.lua",
+      "type_armour/tp_infantry_heavy_high.lua",
+      "type_armour/tp_infantry_heavy_med.lua",
+      "type_armour/tp_infantry_high.lua",
+      "type_armour/tp_infantry_low.lua",
+      "type_armour/tp_infantry_med.lua",
+      "type_armour/tp_monster_high.lua",
+      "type_armour/tp_monster_med.lua",
+      "type_armour/tp_titan.lua",
+      "type_armour/tp_vehicle_high.lua",
+      "type_armour/tp_vehicle_low.lua",
+      "type_armour/tp_vehicle_med.lua"
+    ],
+    "modifiers": [],
+    "damage": {
+      "life_leech_damage": 0.0,
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "Spawn Tunnel Link",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_tyrant_guard_hive_guard_shell.lua",
+    "source": "abilities/tyranids_tyrant_guard_hive_guard_shell.rgd",
+    "editor_source": "abilities/tyranids_tyrant_guard_hive_guard_shell.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_always_on.lua",
+    "requirements": [
+      {
+        "slot": "required_1",
+        "kind": "requirements/required_research.lua",
+        "research_name": "research/eldar_farseer_ability_research.lua",
+        "is_display_requirement": false
+      }
+    ],
+    "refresh_time": 1.0,
+    "duration_time": 0.0,
+    "recharge_time": 0.0,
+    "range": 0.0,
+    "radius": 0.0,
+    "remove_on_exit": null,
+    "filter": "type_areafilter/tp_area_filter_own.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/health_rangedamage_received_2_modifier.lua",
+        "value": 0.10000000149011612,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/health_rangedamage_received_1_modifier.lua",
+        "value": 0.10000000149011612,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "$92340",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_wargear_broodlord_aura_of_despair.lua",
+    "source": "abilities/tyranids_wargear_broodlord_aura_of_despair.rgd",
+    "editor_source": "abilities/tyranids_wargear_broodlord_aura_of_despair.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_timed.lua",
+    "requirements": [],
+    "refresh_time": 1.899999976158142,
+    "duration_time": 5.0,
+    "recharge_time": 50.0,
+    "range": 0.0,
+    "radius": 20.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_enemy.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/morale_rate_squad_modifier.lua",
+        "value": 0.5,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/armour_modifier.lua",
+        "value": 0.8999999761581421,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_03",
+        "kind": "modifiers/health_degeneration_modifier.lua",
+        "value": 2.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_addition.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "life_leech_damage": 0.0,
+      "max_damage": 12.0,
+      "min_damage": 12.0,
+      "min_damage_value": 12.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 25.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "Aura of Despair",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_wargear_broodlord_chameleon_skin.lua",
+    "source": "abilities/tyranids_wargear_broodlord_chameleon_skin.rgd",
+    "editor_source": "abilities/tyranids_wargear_broodlord_chameleon_skin.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_always_on.lua",
+    "requirements": [
+      {
+        "slot": "required_1",
+        "kind": "requirements/local_required_addon.lua",
+        "is_display_requirement": false,
+        "replace_when_done": false,
+        "addon_name": "addons/tyranids_wargear_broodlord_chameleon_skin.lua"
+      },
+      {
+        "slot": "required_2",
+        "kind": "requirements/required_health.lua",
+        "min_health_fraction": 0.33000001311302185,
+        "is_display_requirement": false
+      }
+    ],
+    "refresh_time": 1.0,
+    "duration_time": 0.0,
+    "recharge_time": 45.0,
+    "range": 0.0,
+    "radius": 0.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_own.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/enable_infiltration_veil_of_darkness.lua",
+        "value": 4.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "life_leech_damage": 0.0,
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "$18112097",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_wargear_broodlord_corrosive_miasma.lua",
+    "source": "abilities/tyranids_wargear_broodlord_corrosive_miasma.rgd",
+    "editor_source": "abilities/tyranids_wargear_broodlord_corrosive_miasma.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_timed.lua",
+    "requirements": [
+      {
+        "slot": "required_1",
+        "kind": "requirements/required_research.lua",
+        "research_must_not_be_complete": false,
+        "hide_the_button_when_failed": false,
+        "research_name": "research/tyranids_wargear_broodlord_corrosive_miasma.lua",
+        "is_display_requirement": false
+      }
+    ],
+    "refresh_time": 1.899999976158142,
+    "duration_time": 10.0,
+    "recharge_time": 120.0,
+    "range": 0.0,
+    "radius": 20.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_enemy.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua",
+      "type_armour/tp_builder.lua",
+      "type_armour/tp_building_low.lua",
+      "type_armour/tp_building_med.lua",
+      "type_armour/tp_daemon_low.lua",
+      "type_armour/tp_infantry_heavy_high.lua",
+      "type_armour/tp_infantry_heavy_med.lua",
+      "type_armour/tp_infantry_high.lua",
+      "type_armour/tp_infantry_low.lua",
+      "type_armour/tp_infantry_med.lua",
+      "type_armour/tp_monster_med.lua",
+      "type_armour/tp_vehicle_low.lua",
+      "type_armour/tp_vehicle_med.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/morale_rate_squad_modifier.lua",
+        "value": 0.75,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/armour_modifier.lua",
+        "value": 0.8500000238418579,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_03",
+        "kind": "modifiers/health_degeneration_modifier.lua",
+        "value": 8.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_addition.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "life_leech_damage": 0.0,
+      "max_damage": 12.0,
+      "min_damage": 12.0,
+      "min_damage_value": 12.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 20.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "Corrosive Miasma",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_wargear_broodlord_hypnotic_gaze.lua",
+    "source": "abilities/tyranids_wargear_broodlord_hypnotic_gaze.rgd",
+    "editor_source": "abilities/tyranids_wargear_broodlord_hypnotic_gaze.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_targeted.lua",
+    "requirements": [],
+    "refresh_time": 12.0,
+    "duration_time": 8.0,
+    "recharge_time": 240.0,
+    "range": 8.0,
+    "radius": 0.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_enemy.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua",
+      "type_armour/tp_builder.lua",
+      "type_armour/tp_commander.lua",
+      "type_armour/tp_daemon_low.lua",
+      "type_armour/tp_infantry_heavy_high.lua",
+      "type_armour/tp_infantry_heavy_med.lua",
+      "type_armour/tp_infantry_high.lua",
+      "type_armour/tp_infantry_low.lua",
+      "type_armour/tp_infantry_med.lua",
+      "type_armour/tp_monster_med.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/lose_control.lua",
+        "value": -1.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/enable_movement.lua",
+        "value": -1.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_03",
+        "kind": "modifiers/enable_general_combat.lua",
+        "value": -1.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "life_leech_damage": 0.0,
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 150.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "Hypnotic Gaze",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_woth_slowdeath.lua",
+    "source": "abilities/tyranids_woth_slowdeath.rgd",
+    "editor_source": "abilities/tyranids_woth_slowdeath.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_always_on.lua",
+    "requirements": [
+      {
+        "slot": "required_1",
+        "kind": "requirements/required_structure_either.lua",
+        "structure_name_either": "ebps/races/tyranids/structures/tyranids_biomorph_hive.lua",
+        "is_display_requirement": false,
+        "structure_name_or": "ebps/races/tyranids/structures/tyranids_xeno_hive.lua"
+      }
+    ],
+    "refresh_time": 1.0,
+    "duration_time": 0.0,
+    "recharge_time": 0.0,
+    "range": 0.0,
+    "radius": 0.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_own.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/health_regeneration_modifier.lua",
+        "value": 5.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_addition.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/enable_health_damage.lua",
+        "value": -1.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "life_leech_damage": 0.0,
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "$0",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_zohan_catalyst.lua",
+    "source": "abilities/tyranids_zohan_catalyst.rgd",
+    "editor_source": "abilities/tyranids_zohan_catalyst.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_timed.lua",
+    "requirements": [],
+    "refresh_time": 25.0,
+    "duration_time": 25.0,
+    "recharge_time": 120.0,
+    "range": 0.0,
+    "radius": 0.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_own.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua",
+      "type_armour/tp_builder.lua",
+      "type_armour/tp_commander.lua",
+      "type_armour/tp_daemon_low.lua",
+      "type_armour/tp_infantry_heavy_med.lua",
+      "type_armour/tp_infantry_high.lua",
+      "type_armour/tp_infantry_low.lua",
+      "type_armour/tp_infantry_med.lua",
+      "type_armour/tp_monster_med.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/enable_death.lua",
+        "value": -1.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": true,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+        "lifetime": 15.0
+      },
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/ability_fighting_juice_event.lua",
+        "value": 1.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_04",
+        "kind": "modifiers/health_regeneration_modifier.lua",
+        "value": 16.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_addition.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "life_leech_damage": 0.0,
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "$16028230",
+    "name": "Zoanthrope Catalyst"
+  },
+  {
+    "id": "abilities/tyranids_zohan_inspiring_aura.lua",
+    "source": "abilities/tyranids_zohan_inspiring_aura.rgd",
+    "editor_source": "abilities/tyranids_zohan_inspiring_aura.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_always_on.lua",
+    "requirements": [],
+    "refresh_time": 1.0,
+    "duration_time": 0.0,
+    "recharge_time": 0.0,
+    "range": 0.0,
+    "radius": 20.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_own.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua",
+      "type_armour/tp_builder.lua",
+      "type_armour/tp_commander.lua",
+      "type_armour/tp_daemon_low.lua",
+      "type_armour/tp_infantry_heavy_high.lua",
+      "type_armour/tp_infantry_heavy_med.lua",
+      "type_armour/tp_infantry_high.lua",
+      "type_armour/tp_infantry_low.lua",
+      "type_armour/tp_infantry_med.lua",
+      "type_armour/tp_monster_high.lua",
+      "type_armour/tp_monster_med.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/ability_aura_event.lua",
+        "value": 0.10000000149011612,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_03",
+        "kind": "modifiers/health_rangedamage_received_1_modifier.lua",
+        "value": -0.2750000059604645,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": true,
+        "usage": "type_modifierusagetype/tp_mod_usage_percentage.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_04",
+        "kind": "modifiers/health_regeneration_modifier.lua",
+        "value": 7.5,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": true,
+        "usage": "type_modifierusagetype/tp_mod_usage_addition.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_05",
+        "kind": "modifiers/health_rangedamage_received_2_modifier.lua",
+        "value": -0.2750000059604645,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": true,
+        "usage": "type_modifierusagetype/tp_mod_usage_percentage.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "life_leech_damage": 0.0,
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "$0",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_zohan_inspiring_aura_ravener.lua",
+    "source": "abilities/tyranids_zohan_inspiring_aura_ravener.rgd",
+    "editor_source": "abilities/tyranids_zohan_inspiring_aura_ravener.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_always_on.lua",
+    "requirements": [],
+    "refresh_time": 1.0,
+    "duration_time": 0.0,
+    "recharge_time": 0.0,
+    "range": 0.0,
+    "radius": 0.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_own.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua",
+      "type_armour/tp_builder.lua",
+      "type_armour/tp_commander.lua",
+      "type_armour/tp_daemon_low.lua",
+      "type_armour/tp_infantry_heavy_high.lua",
+      "type_armour/tp_infantry_heavy_med.lua",
+      "type_armour/tp_infantry_high.lua",
+      "type_armour/tp_infantry_low.lua",
+      "type_armour/tp_infantry_med.lua",
+      "type_armour/tp_monster_high.lua",
+      "type_armour/tp_monster_med.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/ability_aura_event.lua",
+        "value": 0.10000000149011612,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_03",
+        "kind": "modifiers/health_rangedamage_received_1_modifier.lua",
+        "value": 0.8500000238418579,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_05",
+        "kind": "modifiers/health_rangedamage_received_2_modifier.lua",
+        "value": 0.8500000238418579,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "life_leech_damage": 0.0,
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "$0",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_zohan_scream_aura.lua",
+    "source": "abilities/tyranids_zohan_scream_aura.rgd",
+    "editor_source": "abilities/tyranids_zohan_scream_aura.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_always_on.lua",
+    "requirements": [],
+    "refresh_time": 1.0,
+    "duration_time": 0.0,
+    "recharge_time": 0.0,
+    "range": 0.0,
+    "radius": 35.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_enemy.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua",
+      "type_armour/tp_builder.lua",
+      "type_armour/tp_commander.lua",
+      "type_armour/tp_daemon_low.lua",
+      "type_armour/tp_infantry_heavy_high.lua",
+      "type_armour/tp_infantry_heavy_med.lua",
+      "type_armour/tp_infantry_high.lua",
+      "type_armour/tp_infantry_low.lua",
+      "type_armour/tp_infantry_med.lua",
+      "type_armour/tp_monster_high.lua",
+      "type_armour/tp_monster_med.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/morale_rate_squad_modifier.lua",
+        "value": 0.5,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": true,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/keen_sight_radius_modifier.lua",
+        "value": 0.5,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": true,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "life_leech_damage": 0.0,
+      "max_damage": 8.0,
+      "min_damage": 3.0,
+      "min_damage_value": 0.6000000238418579,
+      "armour_piercing": 100.0,
+      "morale_damage": 1.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "$0",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_zohan_toxic_miasma.lua",
+    "source": "abilities/tyranids_zohan_toxic_miasma.rgd",
+    "editor_source": "abilities/tyranids_zohan_toxic_miasma.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_always_on.lua",
+    "requirements": [],
+    "refresh_time": 1.0,
+    "duration_time": 0.0,
+    "recharge_time": 0.0,
+    "range": 0.0,
+    "radius": 4.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_enemy.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/speed_maximum_modifier.lua",
+        "value": 0.699999988079071,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": true,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_squad.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/ability_aura_event.lua",
+        "value": 1.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": true,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_03",
+        "kind": "modifiers/entity_accuracy_modifier.lua",
+        "value": 0.8500000238418579,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": true,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "life_leech_damage": 0.0,
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "Toxic Miasma",
+    "name": null
+  },
+  {
+    "id": "abilities/tyranids_zohan_warp_field.lua",
+    "source": "abilities/tyranids_zohan_warp_field.rgd",
+    "editor_source": "abilities/tyranids_zohan_warp_field.lua",
+    "activation": "type_abilityactivation/tp_ability_activation_always_on.lua",
+    "requirements": [],
+    "refresh_time": 0.5,
+    "duration_time": 20.0,
+    "recharge_time": 20.0,
+    "range": 0.0,
+    "radius": 0.0,
+    "remove_on_exit": true,
+    "filter": "type_areafilter/tp_area_filter_own.lua",
+    "armour_filter": [
+      "type_armour/tp_armour.lua"
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/enable_health_damage.lua",
+        "value": -1.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/ability_energy_field_event.lua",
+        "value": 1.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      },
+      {
+        "slot": "modifier_05",
+        "kind": "modifiers/special_attack_physics_mass.lua",
+        "value": 80.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_addition.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": 0.0
+      }
+    ],
+    "damage": {
+      "max_damage": 0.0,
+      "min_damage": 0.0,
+      "min_damage_value": 0.0,
+      "armour_piercing": 0.0,
+      "morale_damage": 0.0,
+      "damage_reduction_when_moving": 0.0
+    },
+    "name_id": "$18210516",
+    "name": null
+  }
+]

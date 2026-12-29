@@ -1,0 +1,46 @@
+{
+  "schema": "aia.faction-index.1",
+  "id": "tyranids",
+  "name": "Tyranids (AIA preview)",
+  "value": 9,
+  "donor": "SpaceMarine",
+  "version": "0.1.0-council.6",
+  "runtime": {
+    "loader": "DoW4 ModKit",
+    "gameBuilds": [
+      "7153.120364"
+    ],
+    "manifest": "aia-tyranids.modkit.json",
+    "sha256": "2493cc43796a797f7b41299ce7f060c706613c99c7ba52d4691c76fbde8d8f35",
+    "modkit": ">=0.5.0",
+    "companionModKitSHA256": "b2aaf7a11f69d9267a2a1e11303d0e45e8dea6596aba7b1dc4a95a26f6af00d0"
+  },
+  "totals": {
+    "sourceSquads": 28,
+    "sourceBuildings": 18,
+    "models": 16,
+    "definitions": 14,
+    "recruits": 4,
+    "buildings": 7,
+    "stagedBuildings": 2,
+    "takes": 505,
+    "poses": 190179,
+    "portraits": 16
+  },
+  "files": [
+    "units.json",
+    "names.json",
+    "mapping.json",
+    "sources.json",
+    "paint.json",
+    "schemes.json",
+    "voices.json",
+    "race.json",
+    "buildings.json",
+    "weapons.json",
+    "research.json",
+    "addons.json",
+    "abilities.json",
+    "roster.json"
+  ]
+}

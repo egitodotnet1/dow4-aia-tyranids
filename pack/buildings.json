@@ -1,0 +1,1955 @@
+[
+  {
+    "id": "ebps/races/tyranids/structures/tyranids_adv_magma_vent.lua",
+    "source": "ebps/races/tyranids/structures/tyranids_adv_magma_vent.rgd",
+    "editor_source": "ebps/races/tyranids/structures/tyranids_adv_magma_vent.lua",
+    "squads": [],
+    "source_slots": {},
+    "hitpoints": 2500.0,
+    "armour_type": "type_armour/tp_building_med.lua",
+    "armour": 100.0,
+    "regeneration_rate": 5.0,
+    "abilities": {
+      "ability_03": "abilities/tyranids_building_shield.lua",
+      "ability_04": "abilities/all_apocalypse_inhibitor.lua",
+      "ability_05": "abilities/all_thermo_dump_requisition.lua",
+      "ability_06": "abilities/all_thermo_dump_power.lua",
+      "ability_07": "abilities/all_generator_bonus.lua",
+      "ability_08": "abilities/tyranids_generator_boost_1.lua",
+      "ability_09": "abilities/tyranids_generator_boost_2.lua",
+      "ability_10": "abilities/tyranids_generator_boost_3.lua",
+      "ability_11": "abilities/tyranids_generator_boost_4.lua",
+      "ability_12": "abilities/tyranids_generator_boost_5.lua",
+      "ability_15": "abilities/tyranids_constant_morale_aura_building_major.lua"
+    },
+    "tech_slots": {
+      "research_01": "research/tyranids_building_miasmax2_research.lua",
+      "research_02": "research/tyranids_building_synapse_aurax2_research.lua",
+      "research_03": "research/tyranids_power_research.lua",
+      "research_04": "research/tyranids_power_research_2.lua",
+      "research_05": "research/tyranids_power_research_3.lua",
+      "research_06": "research/tyranids_power_research_4.lua",
+      "research_07": "research/tyranids_power_research_5.lua",
+      "research_09": "research/tyranids_ripper_leaping_research.lua",
+      "research_10": "research/tyranids_ripper_toxin_sacs_research.lua",
+      "addon_04": "addons/tyranids_structure_shield_addon.lua"
+    },
+    "cost": {
+      "requisition": 275.0,
+      "power": 0.0
+    },
+    "build_time": 60.0,
+    "requirements": [
+      {
+        "slot": "required_1",
+        "kind": "requirements/global_required_addon.lua",
+        "global_addon_name": "addons/tyranids_hq_addon_1.lua",
+        "is_display_requirement": false
+      },
+      {
+        "slot": "required_10",
+        "kind": "requirements/required_structure.lua",
+        "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+        "is_display_requirement": true
+      }
+    ],
+    "income": {
+      "decay_green_event": "",
+      "requisition_per_second": 0.0,
+      "decay_lower_limit_percentage": 0.0,
+      "faith_per_second": 0.0,
+      "decay_to_lower_limit_time": 0.0,
+      "decay_red_event": "",
+      "decay_delay_time": 0.0,
+      "power_per_second": 3.0,
+      "decay_enabled": false,
+      "decay_amber_event": ""
+    },
+    "mounts": [
+      {
+        "hardpoint": "hardpoint_01",
+        "slot": "weapon_01",
+        "id": "weapon/all_generator_dummy_weapon.lua"
+      }
+    ],
+    "build": {
+      "power_gift": 0.0,
+      "requisition_gift": 100.0,
+      "build_menu_priority": 0.0,
+      "return_requisition_unbuilt_percent": 1.0,
+      "return_power_unbuilt_percent": 1.0,
+      "advanced_build_option": false,
+      "return_power_percent": 0.5,
+      "return_requisition_percent": 0.5
+    },
+    "site": {
+      "control_structure_radius": 30.0,
+      "orientation": 0.0,
+      "control_structure_use": false,
+      "extra_no_build_buffer": 0.0,
+      "control_structure_is": true,
+      "snap_height_map": true,
+      "control_structure_use_allied": false,
+      "attach": "type_environment/tp_slag.lua"
+    },
+    "name_id": "$16025060",
+    "name": "Magma Vent",
+    "immediate": [],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/enable_infiltration.lua",
+        "value": -1.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": null
+      },
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/cost_requisition_modifier.lua",
+        "value": -1200.0,
+        "target": "tyranids_capillary_tower",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_addition.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity_type.lua",
+        "lifetime": null
+      }
+    ]
+  },
+  {
+    "id": "ebps/races/tyranids/structures/tyranids_biomorph_hive.lua",
+    "source": "ebps/races/tyranids/structures/tyranids_biomorph_hive.rgd",
+    "editor_source": "ebps/races/tyranids/structures/tyranids_biomorph_hive.lua",
+    "squads": [
+      "sbps/races/tyranids/tyranids_squad_woth.lua"
+    ],
+    "source_slots": {
+      "squad_02": "sbps/races/tyranids/tyranids_squad_woth.lua"
+    },
+    "hitpoints": 2500.0,
+    "armour_type": "type_armour/tp_building_med.lua",
+    "armour": 100.0,
+    "regeneration_rate": 5.0,
+    "abilities": {
+      "ability_05": "abilities/tyranids_constant_morale_aura_building_minor.lua"
+    },
+    "tech_slots": {
+      "0xD4B92019": "research/tyranids_warrior_ext_carapace_research.lua",
+      "research_01": "research/tyranids_gaunt_upgrade_research_1.lua",
+      "research_02": "research/tyranids_gaunt_upgrade_research_2.lua",
+      "research_03": "research/tyranids_gaunt_upgrade_research_3.lua",
+      "research_04": "research/tyranids_genestealer_upgrade_research_1.lua",
+      "research_05": "research/tyranids_genestealer_upgrade_research_2.lua",
+      "research_06": "research/tyranids_genestealer_upgrade_research_3.lua",
+      "research_07": "research/tyranids_lictor_upgrade_research_1.lua",
+      "research_08": "research/tyranids_lictor_upgrade_research_2.lua",
+      "research_09": "research/tyranids_lictor_upgrade_research_3.lua",
+      "research_10": "research/tyranids_warrior_weapons_research.lua",
+      "research_11": "research/tyranids_genestealer_senses_research.lua",
+      "research_12": "research/tyranids_genestealer_implant_research.lua",
+      "research_13": "research/tyranids_gaunt_devourer_research.lua",
+      "research_14": "research/tyranids_hormagaunt_adrenal_glands_research.lua",
+      "research_15": "research/tyranids_genestealer_tendrils_research.lua",
+      "research_16": "research/tyranids_genestealer_scyth_research.lua",
+      "research_17": "research/tyranids_warrior_leaping_research.lua",
+      "research_18": "research/tyranids_warrior_adrenal_glands_research.lua",
+      "research_19": "research/tyranids_genestealer_bl_infiltration_research.lua",
+      "research_20": "research/tyranids_warrior_adrenal_glands_research_2.lua"
+    },
+    "cost": {
+      "requisition": 150.0,
+      "power": 0.0
+    },
+    "build_time": 60.0,
+    "requirements": [
+      {
+        "slot": "required_10",
+        "kind": "requirements/required_structure.lua",
+        "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+        "is_display_requirement": true
+      }
+    ],
+    "income": {},
+    "mounts": [],
+    "build": {
+      "power_gift": 0.0,
+      "requisition_gift": 100.0,
+      "build_menu_priority": 0.0,
+      "return_requisition_unbuilt_percent": 1.0,
+      "return_power_unbuilt_percent": 1.0,
+      "advanced_build_option": false,
+      "return_power_percent": 0.5,
+      "return_requisition_percent": 0.5
+    },
+    "site": {
+      "control_structure_radius": 25.0,
+      "orientation": 0.0,
+      "control_structure_use": true,
+      "extra_no_build_buffer": 0.0,
+      "control_structure_is": true,
+      "snap_height_map": true,
+      "control_structure_use_allied": false,
+      "attach": null
+    },
+    "name_id": "$16025120",
+    "name": "Gestation Pod",
+    "immediate": [],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/enable_infiltration.lua",
+        "value": -1.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": null
+      }
+    ]
+  },
+  {
+    "id": "ebps/races/tyranids/structures/tyranids_biotitan_hive.lua",
+    "source": "ebps/races/tyranids/structures/tyranids_biotitan_hive.rgd",
+    "editor_source": "ebps/races/tyranids/structures/tyranids_biotitan_hive.lua",
+    "squads": [
+      "sbps/races/tyranids/tyranids_squad_hierophant.lua"
+    ],
+    "source_slots": {
+      "squad_03": "sbps/races/tyranids/tyranids_squad_hierophant.lua"
+    },
+    "hitpoints": 10000.0,
+    "armour_type": "type_armour/tp_building_high.lua",
+    "armour": 100.0,
+    "regeneration_rate": 8.0,
+    "abilities": {
+      "ability_05": "abilities/tyranids_constant_morale_aura_building_major.lua"
+    },
+    "tech_slots": {
+      "research_01": "research/tyranids_titan_regen_research.lua",
+      "research_02": "research/tyranids_titan_melee_research.lua",
+      "research_03": "research/tyranids_titan_bioplasma_research.lua",
+      "research_04": "research/tyranids_titan_armor_research.lua",
+      "research_05": "research/tyranids_titan_armor2_research.lua",
+      "addon_06": "addons/tyranids_titanchamber_addon_1.lua",
+      "addon_07": "addons/tyranids_titanchamber_addon_2.lua"
+    },
+    "cost": {
+      "requisition": 1200.0,
+      "power": 0.0
+    },
+    "build_time": 200.0,
+    "requirements": [
+      {
+        "slot": "required_1",
+        "kind": "requirements/required_research.lua",
+        "research_must_not_be_complete": false,
+        "hide_the_button_when_failed": false,
+        "research_name": "research/tyranids_assimilation_research.lua",
+        "is_display_requirement": false
+      },
+      {
+        "slot": "required_10",
+        "kind": "requirements/required_structure.lua",
+        "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+        "is_display_requirement": true
+      },
+      {
+        "slot": "required_2",
+        "kind": "requirements/global_required_addon.lua",
+        "global_addon_name": "addons/tyranids_hq_addon_2.lua",
+        "is_display_requirement": false
+      }
+    ],
+    "income": {},
+    "mounts": [],
+    "build": {
+      "power_gift": 0.0,
+      "requisition_gift": 100.0,
+      "build_menu_priority": 0.0,
+      "return_requisition_unbuilt_percent": 1.0,
+      "return_power_unbuilt_percent": 1.0,
+      "advanced_build_option": false,
+      "return_power_percent": 0.5,
+      "return_requisition_percent": 0.5
+    },
+    "site": {
+      "control_structure_radius": 40.0,
+      "orientation": 0.0,
+      "control_structure_use": true,
+      "extra_no_build_buffer": 0.0,
+      "control_structure_is": true,
+      "snap_height_map": true,
+      "control_structure_use_allied": false,
+      "attach": null
+    },
+    "name_id": "$16025400",
+    "name": "Assimilation Chamber",
+    "immediate": [],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/enable_infiltration.lua",
+        "value": -1.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": null
+      }
+    ]
+  },
+  {
+    "id": "ebps/races/tyranids/structures/tyranids_capillary_tower.lua",
+    "source": "ebps/races/tyranids/structures/tyranids_capillary_tower.rgd",
+    "editor_source": "ebps/races/tyranids/structures/tyranids_capillary_tower.lua",
+    "squads": [],
+    "source_slots": {},
+    "hitpoints": 4000.0,
+    "armour_type": "type_armour/tp_building_super.lua",
+    "armour": 100.0,
+    "regeneration_rate": 5.0,
+    "abilities": {
+      "ability_05": "abilities/tyranids_supertoxicmiasma.lua",
+      "ability_06": "abilities/tyranids_building_depression_aura.lua",
+      "ability_07": "abilities/tyranids_constant_morale_aura_building_major.lua",
+      "ability_09": "abilities/tyranids_planetary_bombardment.lua",
+      "ability_10": "abilities/tyranids_summon_hive_fleet.lua",
+      "ability_11": "abilities/tyranids_summon_vein.lua"
+    },
+    "tech_slots": {
+      "addon_01": "addons/addon_superweapon.lua"
+    },
+    "cost": {
+      "requisition": 3000.0,
+      "power": 0.0
+    },
+    "build_time": 180.0,
+    "requirements": [
+      {
+        "slot": "required_1",
+        "kind": "requirements/required_research.lua",
+        "research_must_not_be_complete": false,
+        "hide_the_button_when_failed": false,
+        "research_name": "research/tyranids_assimilation_research.lua",
+        "is_display_requirement": false
+      },
+      {
+        "slot": "required_2",
+        "kind": "requirements/global_required_addon.lua",
+        "global_addon_name": "addons/tyranids_hq_addon_2.lua",
+        "is_display_requirement": false
+      },
+      {
+        "slot": "required_3",
+        "kind": "requirements/required_structure.lua",
+        "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+        "is_display_requirement": true
+      }
+    ],
+    "income": {
+      "decay_green_event": "",
+      "requisition_per_second": 1.0,
+      "decay_lower_limit_percentage": 0.0,
+      "faith_per_second": 0.0,
+      "decay_to_lower_limit_time": 0.0,
+      "decay_red_event": "",
+      "decay_delay_time": 0.0,
+      "power_per_second": 0.0,
+      "decay_enabled": false,
+      "decay_amber_event": ""
+    },
+    "mounts": [],
+    "build": {
+      "power_gift": 0.0,
+      "requisition_gift": 0.0,
+      "build_menu_priority": 0.0,
+      "return_requisition_unbuilt_percent": 1.0,
+      "return_power_unbuilt_percent": 1.0,
+      "advanced_build_option": false,
+      "return_power_percent": 0.5,
+      "return_requisition_percent": 0.5
+    },
+    "site": {
+      "control_structure_radius": 200.0,
+      "orientation": 0.0,
+      "control_structure_use": false,
+      "extra_no_build_buffer": 0.0,
+      "control_structure_is": true,
+      "snap_height_map": true,
+      "control_structure_use_allied": false,
+      "attach": null
+    },
+    "name_id": "$16025040",
+    "name": "Capillary Tower",
+    "immediate": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/cost_requisition_modifier.lua",
+        "value": 3500.0,
+        "target": "tyranids_capillary_tower",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_addition.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity_type.lua",
+        "lifetime": null
+      }
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/enable_infiltration.lua",
+        "value": -1.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": null
+      },
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/income_cap_requisition_player_modifier.lua",
+        "value": 1.100000023841858,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_player.lua",
+        "lifetime": null
+      },
+      {
+        "slot": "modifier_03",
+        "kind": "modifiers/support_cap_player_modifier.lua",
+        "value": 5.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_addition.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_player.lua",
+        "lifetime": null
+      },
+      {
+        "slot": "modifier_04",
+        "kind": "modifiers/squad_cap_player_modifier.lua",
+        "value": 5.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_addition.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_player.lua",
+        "lifetime": null
+      },
+      {
+        "slot": "modifier_05",
+        "kind": "modifiers/production_speed_modifier.lua",
+        "value": 0.5,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": null
+      },
+      {
+        "slot": "modifier_06",
+        "kind": "modifiers/enable_abilities.lua",
+        "value": -1.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": null
+      }
+    ]
+  },
+  {
+    "id": "ebps/races/tyranids/structures/tyranids_capillary_vein.lua",
+    "source": "ebps/races/tyranids/structures/tyranids_capillary_vein.rgd",
+    "editor_source": "ebps/races/tyranids/structures/tyranids_capillary_vein.lua",
+    "squads": [],
+    "source_slots": {},
+    "hitpoints": 3000.0,
+    "armour_type": "type_armour/tp_building_med.lua",
+    "armour": 100.0,
+    "regeneration_rate": 5.0,
+    "abilities": {
+      "ability_03": "abilities/tyranids_building_regeneration.lua",
+      "ability_04": "abilities/tyranids_building_adaption.lua",
+      "ability_05": "abilities/tyranids_building_production.lua",
+      "ability_06": "abilities/tyranids_building_shield.lua",
+      "ability_09": "abilities/tyranids_constant_morale_aura_building_minor.lua"
+    },
+    "tech_slots": {
+      "research_01": "research/tyranids_requisition_research_1.lua",
+      "research_02": "research/tyranids_requisition_research_2.lua",
+      "research_03": "research/tyranids_requisition_research_3.lua",
+      "research_04": "research/tyranids_requisition_research_4.lua",
+      "research_05": "research/tyranids_requisition_research_5.lua",
+      "addon_01": "addons/tyranids_structure_sight_addon.lua",
+      "addon_02": "addons/tyranids_structure_regeneration_addon.lua",
+      "addon_03": "addons/tyranids_structure_production_addon.lua",
+      "addon_04": "addons/tyranids_structure_shield_addon.lua"
+    },
+    "cost": {
+      "requisition": 100.0,
+      "power": 300.0
+    },
+    "build_time": 190.0,
+    "requirements": [
+      {
+        "slot": "required_4",
+        "kind": "requirements/global_required_addon.lua",
+        "global_addon_name": "addons/tyranids_hq_addon_2.lua",
+        "is_display_requirement": false
+      },
+      {
+        "slot": "required_5",
+        "kind": "requirements/required_structure.lua",
+        "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+        "is_display_requirement": true
+      }
+    ],
+    "income": {
+      "decay_green_event": "",
+      "requisition_per_second": 1.5,
+      "decay_lower_limit_percentage": 0.0,
+      "faith_per_second": 0.0,
+      "decay_to_lower_limit_time": 0.0,
+      "decay_red_event": "",
+      "decay_delay_time": 0.0,
+      "power_per_second": 0.0,
+      "decay_enabled": false,
+      "decay_amber_event": ""
+    },
+    "mounts": [
+      {
+        "hardpoint": "hardpoint_01",
+        "slot": "weapon_01",
+        "id": "weapon/all_generator_dummy_weapon4.lua"
+      }
+    ],
+    "build": {
+      "power_gift": 0.0,
+      "requisition_gift": 100.0,
+      "build_menu_priority": 0.0,
+      "return_requisition_unbuilt_percent": 1.0,
+      "return_power_unbuilt_percent": 1.0,
+      "advanced_build_option": false,
+      "return_power_percent": 0.5,
+      "return_requisition_percent": 0.5
+    },
+    "site": {
+      "control_structure_radius": 15.0,
+      "orientation": 0.0,
+      "control_structure_use": false,
+      "extra_no_build_buffer": 0.0,
+      "control_structure_is": true,
+      "snap_height_map": true,
+      "control_structure_use_allied": false,
+      "attach": null
+    },
+    "name_id": "$16025025",
+    "name": "Capillary Vein",
+    "immediate": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/cost_time_modifier.lua",
+        "value": 30.0,
+        "target": "tyranids_capillary_vein",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_addition.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity_type.lua",
+        "lifetime": null
+      },
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/cost_power_modifier.lua",
+        "value": 300.0,
+        "target": "tyranids_capillary_vein",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_addition.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity_type.lua",
+        "lifetime": null
+      }
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/enable_infiltration.lua",
+        "value": -1.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": null
+      },
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/cost_requisition_modifier.lua",
+        "value": -50.0,
+        "target": "tyranids_capillary_tower",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_addition.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity_type.lua",
+        "lifetime": null
+      }
+    ]
+  },
+  {
+    "id": "ebps/races/tyranids/structures/tyranids_carnifex_hive.lua",
+    "source": "ebps/races/tyranids/structures/tyranids_carnifex_hive.rgd",
+    "editor_source": "ebps/races/tyranids/structures/tyranids_carnifex_hive.lua",
+    "squads": [
+      "sbps/races/tyranids/tyranids_squad_carnifex_khazi.lua",
+      "sbps/races/tyranids/tyranids_squad_carnifex_skiller.lua",
+      "sbps/races/tyranids/tyranids_squad_carnifex.lua",
+      "sbps/races/tyranids/tyranids_squad_tyrant_guard.lua"
+    ],
+    "source_slots": {
+      "squad_01": "sbps/races/tyranids/tyranids_squad_carnifex_khazi.lua",
+      "squad_02": "sbps/races/tyranids/tyranids_squad_carnifex_skiller.lua",
+      "squad_03": "sbps/races/tyranids/tyranids_squad_carnifex.lua",
+      "squad_06": "sbps/races/tyranids/tyranids_squad_tyrant_guard.lua"
+    },
+    "hitpoints": 4000.0,
+    "armour_type": "type_armour/tp_building_med.lua",
+    "armour": 100.0,
+    "regeneration_rate": 5.0,
+    "abilities": {
+      "ability_05": "abilities/tyranids_constant_morale_aura_building_minor.lua"
+    },
+    "tech_slots": {
+      "research_01": "research/tyranids_carnifex_ext_carapace_research.lua",
+      "research_02": "research/tyranids_carnifex_thorned_carapace_research.lua",
+      "research_03": "research/tyranids_carnifex_toxic_miasma_research.lua",
+      "research_04": "research/tyranids_carnifex_implant_research.lua",
+      "research_05": "research/tyranids_carnifex_regeneration_research.lua"
+    },
+    "cost": {
+      "requisition": 400.0,
+      "power": 0.0
+    },
+    "build_time": 40.0,
+    "requirements": [
+      {
+        "slot": "required_1",
+        "kind": "requirements/global_required_addon.lua",
+        "global_addon_name": "addons/tyranids_hq_addon_1.lua",
+        "is_display_requirement": false
+      },
+      {
+        "slot": "required_10",
+        "kind": "requirements/required_structure.lua",
+        "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+        "is_display_requirement": true
+      }
+    ],
+    "income": {
+      "decay_green_event": "",
+      "requisition_per_second": 0.0,
+      "decay_lower_limit_percentage": 0.0,
+      "faith_per_second": 0.0,
+      "decay_to_lower_limit_time": 0.0,
+      "decay_red_event": "",
+      "decay_delay_time": 0.0,
+      "power_per_second": 0.0,
+      "decay_enabled": false,
+      "decay_amber_event": ""
+    },
+    "mounts": [],
+    "build": {
+      "power_gift": 0.0,
+      "requisition_gift": 100.0,
+      "build_menu_priority": 0.0,
+      "return_requisition_unbuilt_percent": 1.0,
+      "return_power_unbuilt_percent": 1.0,
+      "advanced_build_option": false,
+      "return_power_percent": 0.5,
+      "return_requisition_percent": 0.5
+    },
+    "site": {
+      "control_structure_radius": 25.0,
+      "orientation": 0.0,
+      "control_structure_use": true,
+      "extra_no_build_buffer": 0.0,
+      "control_structure_is": true,
+      "snap_height_map": true,
+      "control_structure_use_allied": false,
+      "attach": null
+    },
+    "name_id": "$16025110",
+    "name": "Carnifex Chamber",
+    "immediate": [],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/enable_infiltration.lua",
+        "value": -1.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": null
+      },
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/support_cap_player_modifier.lua",
+        "value": 7.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_addition.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_player.lua",
+        "lifetime": null
+      }
+    ]
+  },
+  {
+    "id": "ebps/races/tyranids/structures/tyranids_digest_pool.lua",
+    "source": "ebps/races/tyranids/structures/tyranids_digest_pool.rgd",
+    "editor_source": "ebps/races/tyranids/structures/tyranids_digest_pool.lua",
+    "squads": [],
+    "source_slots": {},
+    "hitpoints": 1000.0,
+    "armour_type": "type_armour/tp_building_low.lua",
+    "armour": 100.0,
+    "regeneration_rate": 5.0,
+    "abilities": {
+      "ability_03": "abilities/all_generator_bonus.lua",
+      "ability_04": "abilities/tyranids_generator_boost_1.lua",
+      "ability_05": "abilities/tyranids_generator_boost_2.lua",
+      "ability_06": "abilities/tyranids_generator_boost_3.lua",
+      "ability_07": "abilities/tyranids_generator_boost_4.lua",
+      "ability_08": "abilities/tyranids_generator_boost_5.lua",
+      "ability_11": "abilities/tyranids_constant_morale_aura_building_minor.lua"
+    },
+    "tech_slots": {
+      "research_01": "research/tyranids_building_miasmax2_research.lua",
+      "research_02": "research/tyranids_building_synapse_aurax2_research.lua",
+      "research_03": "research/tyranids_power_research.lua",
+      "research_04": "research/tyranids_power_research_2.lua",
+      "research_05": "research/tyranids_power_research_3.lua",
+      "research_06": "research/tyranids_power_research_4.lua",
+      "research_07": "research/tyranids_power_research_5.lua",
+      "research_09": "research/tyranids_ripper_leaping_research.lua",
+      "research_10": "research/tyranids_ripper_toxin_sacs_research.lua",
+      "research_12": "research/tyranids_generator_boost_research_1.lua",
+      "research_13": "research/tyranids_generator_boost_research_2.lua",
+      "research_14": "research/tyranids_generator_boost_research_3.lua",
+      "research_15": "research/tyranids_generator_boost_research_4.lua",
+      "research_16": "research/tyranids_generator_boost_research_5.lua"
+    },
+    "cost": {
+      "requisition": 150.0,
+      "power": 0.0
+    },
+    "build_time": 50.0,
+    "requirements": [
+      {
+        "slot": "required_2",
+        "kind": "requirements/required_structure.lua",
+        "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+        "is_display_requirement": true
+      },
+      {
+        "slot": "required_9",
+        "kind": "requirements/required_structure_ratio.lua",
+        "required_structure_count": 1.0,
+        "required_structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+        "is_display_requirement": false,
+        "this_structure_count": 6.0
+      }
+    ],
+    "income": {
+      "decay_green_event": "",
+      "requisition_per_second": 0.0,
+      "decay_lower_limit_percentage": 0.0,
+      "faith_per_second": 0.0,
+      "decay_to_lower_limit_time": 0.0,
+      "decay_red_event": "",
+      "decay_delay_time": 0.0,
+      "power_per_second": 1.0,
+      "decay_enabled": false,
+      "decay_amber_event": ""
+    },
+    "mounts": [
+      {
+        "hardpoint": "hardpoint_01",
+        "slot": "weapon_01",
+        "id": "weapon/all_generator_dummy_weapon.lua"
+      }
+    ],
+    "build": {
+      "power_gift": 50.0,
+      "requisition_gift": 0.0,
+      "build_menu_priority": 0.0,
+      "return_requisition_unbuilt_percent": 1.0,
+      "return_power_unbuilt_percent": 1.0,
+      "advanced_build_option": false,
+      "return_power_percent": 0.5,
+      "return_requisition_percent": 0.5
+    },
+    "site": {
+      "control_structure_radius": 15.0,
+      "orientation": 0.0,
+      "control_structure_use": true,
+      "extra_no_build_buffer": 0.0,
+      "control_structure_is": true,
+      "snap_height_map": true,
+      "control_structure_use_allied": false,
+      "attach": null
+    },
+    "name_id": "$16025018",
+    "name": "Reclamation Pool",
+    "immediate": [],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/enable_infiltration.lua",
+        "value": -1.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": null
+      },
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/cost_requisition_modifier.lua",
+        "value": -100.0,
+        "target": "tyranids_capillary_tower",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_addition.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity_type.lua",
+        "lifetime": null
+      }
+    ]
+  },
+  {
+    "id": "ebps/races/tyranids/structures/tyranids_gaunt_hive.lua",
+    "source": "ebps/races/tyranids/structures/tyranids_gaunt_hive.rgd",
+    "editor_source": "ebps/races/tyranids/structures/tyranids_gaunt_hive.lua",
+    "squads": [
+      "sbps/races/tyranids/tyranids_squad_spinegaunt.lua",
+      "sbps/races/tyranids/tyranids_squad_termagant.lua",
+      "sbps/races/tyranids/tyranids_squad_hormagaunt.lua",
+      "sbps/races/tyranids/tyranids_squad_spore_cluster.lua",
+      "sbps/races/tyranids/tyranids_squad_gargoyle.lua"
+    ],
+    "source_slots": {
+      "squad_01": "sbps/races/tyranids/tyranids_squad_spinegaunt.lua",
+      "squad_02": "sbps/races/tyranids/tyranids_squad_termagant.lua",
+      "squad_03": "sbps/races/tyranids/tyranids_squad_hormagaunt.lua",
+      "squad_04": "sbps/races/tyranids/tyranids_squad_spore_cluster.lua",
+      "squad_05": "sbps/races/tyranids/tyranids_squad_gargoyle.lua"
+    },
+    "hitpoints": 2500.0,
+    "armour_type": "type_armour/tp_building_med.lua",
+    "armour": 100.0,
+    "regeneration_rate": 5.0,
+    "abilities": {
+      "ability_05": "abilities/tyranids_constant_morale_aura_building_minor.lua"
+    },
+    "tech_slots": {},
+    "cost": {
+      "requisition": 170.0,
+      "power": 0.0
+    },
+    "build_time": 70.0,
+    "requirements": [],
+    "income": {},
+    "mounts": [],
+    "build": {
+      "power_gift": 0.0,
+      "requisition_gift": 100.0,
+      "build_menu_priority": 0.0,
+      "return_requisition_unbuilt_percent": 1.0,
+      "return_power_unbuilt_percent": 1.0,
+      "advanced_build_option": false,
+      "return_power_percent": 0.5,
+      "return_requisition_percent": 0.5
+    },
+    "site": {
+      "control_structure_radius": 25.0,
+      "orientation": 0.0,
+      "control_structure_use": true,
+      "extra_no_build_buffer": 0.0,
+      "control_structure_is": true,
+      "snap_height_map": true,
+      "control_structure_use_allied": false,
+      "attach": null
+    },
+    "name_id": "$16025070",
+    "name": "Gaunt Hive",
+    "immediate": [],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/enable_infiltration.lua",
+        "value": -1.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": null
+      }
+    ]
+  },
+  {
+    "id": "ebps/races/tyranids/structures/tyranids_hq.lua",
+    "source": "ebps/races/tyranids/structures/tyranids_hq.rgd",
+    "editor_source": "ebps/races/tyranids/structures/tyranids_hq.lua",
+    "squads": [
+      "sbps/races/tyranids/tyranids_squad_spinegaunt.lua",
+      "sbps/races/tyranids/tyranids_squad_broodlord_commander.lua",
+      "sbps/races/tyranids/tyranids_squad_ripperswarm.lua",
+      "sbps/races/tyranids/tyranids_squad_hive_tyrant.lua",
+      "sbps/races/tyranids/tyranids_squad_neuranthropes.lua",
+      "sbps/races/tyranids/tyranids_squad_swarmlord.lua"
+    ],
+    "source_slots": {
+      "squad_01": "sbps/races/tyranids/tyranids_squad_spinegaunt.lua",
+      "squad_03": "sbps/races/tyranids/tyranids_squad_broodlord_commander.lua",
+      "squad_04": "sbps/races/tyranids/tyranids_squad_ripperswarm.lua",
+      "squad_05": "sbps/races/tyranids/tyranids_squad_hive_tyrant.lua",
+      "squad_06": "sbps/races/tyranids/tyranids_squad_neuranthropes.lua",
+      "squad_07": "sbps/races/tyranids/tyranids_squad_swarmlord.lua"
+    },
+    "hitpoints": 5000.0,
+    "armour_type": "type_armour/tp_building_high.lua",
+    "armour": 100.0,
+    "regeneration_rate": 5.0,
+    "abilities": {
+      "ability_01": "abilities/tyranids_building_synapse_aura.lua",
+      "ability_02": "abilities/tyranids_building_miasma.lua",
+      "ability_03": "abilities/tyranids_building_synapse_aurax2.lua",
+      "ability_04": "abilities/tyranids_building_miasmax2.lua",
+      "ability_05": "abilities/tyranids_constant_morale_aura_building_major.lua",
+      "ability_10": "abilities/all_greetings.lua"
+    },
+    "tech_slots": {
+      "research_01": "research/tyranids_relic_research_1.lua",
+      "research_02": "research/tyranids_relic_research_2.lua",
+      "research_04": "research/tyranids_arrival3_research.lua",
+      "research_05": "research/tyranids_assimilation_research.lua",
+      "research_06": "research/tyranids_apocalypse_research.lua",
+      "research_12": "research/tyranids_caps_research.lua",
+      "research_13": "research/tyranids_caps_research_1.lua",
+      "research_14": "research/tyranids_caps_research_2.lua",
+      "research_15": "research/tyranids_caps_research_3.lua",
+      "research_16": "research/tyranids_caps_research_4.lua",
+      "addon_06": "addons/tyranids_hq_addon_1.lua",
+      "addon_07": "addons/tyranids_hq_addon_2.lua"
+    },
+    "cost": {
+      "requisition": 450.0,
+      "power": 0.0
+    },
+    "build_time": 150.0,
+    "requirements": [
+      {
+        "slot": "required_10",
+        "kind": "requirements/required_structure.lua",
+        "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+        "is_display_requirement": true
+      }
+    ],
+    "income": {
+      "decay_green_event": "",
+      "requisition_per_second": 2.0,
+      "decay_lower_limit_percentage": 0.0,
+      "faith_per_second": 0.0,
+      "decay_to_lower_limit_time": 0.0,
+      "decay_red_event": "",
+      "decay_delay_time": 0.0,
+      "power_per_second": 0.0,
+      "decay_enabled": false,
+      "decay_amber_event": ""
+    },
+    "mounts": [],
+    "build": {
+      "power_gift": 0.0,
+      "requisition_gift": 0.0,
+      "build_menu_priority": 0.0,
+      "return_requisition_unbuilt_percent": 1.0,
+      "return_power_unbuilt_percent": 1.0,
+      "advanced_build_option": false,
+      "return_power_percent": 0.5,
+      "return_requisition_percent": 0.5
+    },
+    "site": {
+      "control_structure_radius": 50.0,
+      "orientation": 0.0,
+      "control_structure_use": false,
+      "extra_no_build_buffer": 1.0,
+      "control_structure_is": true,
+      "snap_height_map": true,
+      "control_structure_use_allied": false,
+      "attach": null
+    },
+    "name_id": "$16025010",
+    "name": "Hive Spire",
+    "immediate": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/cost_requisition_modifier.lua",
+        "value": 400.0,
+        "target": "tyranids_hq",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_addition.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity_type.lua",
+        "lifetime": null
+      }
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/enable_infiltration.lua",
+        "value": -1.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": null
+      },
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/cost_time_modifier.lua",
+        "value": 120.0,
+        "target": "tyranids_swarmlord",
+        "probability": 1.0,
+        "exclusive": true,
+        "usage": "type_modifierusagetype/tp_mod_usage_addition.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity_type.lua",
+        "lifetime": null
+      }
+    ]
+  },
+  {
+    "id": "ebps/races/tyranids/structures/tyranids_mines.lua",
+    "source": "ebps/races/tyranids/structures/tyranids_mines.rgd",
+    "editor_source": "ebps/races/tyranids/structures/tyranids_mines.lua",
+    "squads": [],
+    "source_slots": {},
+    "hitpoints": 113.0,
+    "armour_type": "type_armour/tp_building_low.lua",
+    "armour": 100.0,
+    "regeneration_rate": 1.0,
+    "abilities": {},
+    "tech_slots": {},
+    "cost": {
+      "requisition": 25.0,
+      "power": 0.0
+    },
+    "build_time": 1.0,
+    "requirements": [],
+    "income": {},
+    "mounts": [],
+    "build": {
+      "power_gift": 0.0,
+      "requisition_gift": 0.0,
+      "build_menu_priority": 5.0,
+      "return_requisition_unbuilt_percent": 1.0,
+      "return_power_unbuilt_percent": 1.0,
+      "advanced_build_option": false,
+      "return_power_percent": 0.5,
+      "return_requisition_percent": 0.5
+    },
+    "site": {
+      "control_structure_radius": 0.0,
+      "orientation": 0.0,
+      "control_structure_use": false,
+      "extra_no_build_buffer": 0.0,
+      "control_structure_is": false,
+      "control_structure_use_allied": false,
+      "attach": null
+    },
+    "name_id": "$16025105",
+    "name": "Frag Spore Mines",
+    "immediate": [],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/enable_infiltration.lua",
+        "value": -1.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": null
+      },
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/enable_infiltration.lua",
+        "value": 1.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": null
+      }
+    ]
+  },
+  {
+    "id": "ebps/races/tyranids/structures/tyranids_relic_hive.lua",
+    "source": "ebps/races/tyranids/structures/tyranids_relic_hive.rgd",
+    "editor_source": "ebps/races/tyranids/structures/tyranids_relic_hive.lua",
+    "squads": [
+      "sbps/races/tyranids/tyranids_squad_trygon.lua",
+      "sbps/races/tyranids/tyranids_squad_carnifex_uber.lua",
+      "sbps/races/tyranids/tyranids_squad_carnifex_tervigon.lua"
+    ],
+    "source_slots": {
+      "squad_01": "sbps/races/tyranids/tyranids_squad_trygon.lua",
+      "squad_02": "sbps/races/tyranids/tyranids_squad_carnifex_uber.lua",
+      "squad_03": "sbps/races/tyranids/tyranids_squad_carnifex_tervigon.lua"
+    },
+    "hitpoints": 5000.0,
+    "armour_type": "type_armour/tp_building_med.lua",
+    "armour": 100.0,
+    "regeneration_rate": 5.0,
+    "abilities": {
+      "ability_05": "abilities/tyranids_constant_morale_aura_building_major.lua"
+    },
+    "tech_slots": {},
+    "cost": {
+      "requisition": 635.0,
+      "power": 0.0
+    },
+    "build_time": 120.0,
+    "requirements": [
+      {
+        "slot": "required_1",
+        "kind": "requirements/required_research.lua",
+        "research_must_not_be_complete": false,
+        "hide_the_button_when_failed": false,
+        "research_name": "research/tyranids_arrival3_research.lua",
+        "is_display_requirement": false
+      },
+      {
+        "slot": "required_10",
+        "kind": "requirements/required_structure.lua",
+        "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+        "is_display_requirement": true
+      },
+      {
+        "slot": "required_2",
+        "kind": "requirements/global_required_addon.lua",
+        "global_addon_name": "addons/tyranids_hq_addon_2.lua",
+        "is_display_requirement": false
+      }
+    ],
+    "income": {},
+    "mounts": [],
+    "build": {
+      "power_gift": 0.0,
+      "requisition_gift": 100.0,
+      "build_menu_priority": 0.0,
+      "return_requisition_unbuilt_percent": 1.0,
+      "return_power_unbuilt_percent": 1.0,
+      "advanced_build_option": false,
+      "return_power_percent": 0.5,
+      "return_requisition_percent": 0.5
+    },
+    "site": {
+      "control_structure_radius": 35.0,
+      "orientation": 0.0,
+      "control_structure_use": true,
+      "extra_no_build_buffer": 0.0,
+      "control_structure_is": true,
+      "snap_height_map": true,
+      "control_structure_use_allied": false,
+      "attach": null
+    },
+    "name_id": "$16025390",
+    "name": "Tunnel Warrens",
+    "immediate": [],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/enable_infiltration.lua",
+        "value": -1.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": null
+      }
+    ]
+  },
+  {
+    "id": "ebps/races/tyranids/structures/tyranids_spore_chimney.lua",
+    "source": "ebps/races/tyranids/structures/tyranids_spore_chimney.rgd",
+    "editor_source": "ebps/races/tyranids/structures/tyranids_spore_chimney.lua",
+    "squads": [],
+    "source_slots": {},
+    "hitpoints": 3200.0,
+    "armour_type": "type_armour/tp_building_low.lua",
+    "armour": 100.0,
+    "regeneration_rate": 12.0,
+    "abilities": {
+      "ability_03": "abilities/all_lp_rubber_band.lua",
+      "ability_06": "abilities/tyranids_constant_morale_aura_building_minor.lua"
+    },
+    "tech_slots": {
+      "research_01": "research/tyranids_requisition_research_1.lua",
+      "research_02": "research/tyranids_requisition_research_2.lua",
+      "research_03": "research/tyranids_requisition_research_3.lua",
+      "research_04": "research/tyranids_requisition_research_4.lua",
+      "research_05": "research/tyranids_requisition_research_5.lua",
+      "addon_06": "addons/tyranids_list_post_addon_1.lua",
+      "addon_07": "addons/tyranids_list_post_addon_2.lua"
+    },
+    "cost": {
+      "requisition": 90.0,
+      "power": 0.0
+    },
+    "build_time": 30.0,
+    "requirements": [],
+    "income": {
+      "decay_green_event": "",
+      "requisition_per_second": 0.0,
+      "decay_lower_limit_percentage": 0.0,
+      "faith_per_second": 0.0,
+      "decay_to_lower_limit_time": 0.0,
+      "decay_red_event": "",
+      "decay_delay_time": 0.0,
+      "power_per_second": 0.0,
+      "decay_enabled": false,
+      "decay_amber_event": ""
+    },
+    "mounts": [],
+    "build": {
+      "power_gift": 0.0,
+      "requisition_gift": 50.0,
+      "build_menu_priority": 0.0,
+      "return_requisition_unbuilt_percent": 1.0,
+      "return_power_unbuilt_percent": 1.0,
+      "advanced_build_option": false,
+      "return_power_percent": 0.5,
+      "return_requisition_percent": 0.5
+    },
+    "site": {
+      "control_structure_radius": 25.0,
+      "orientation": 0.0,
+      "control_structure_use": false,
+      "extra_no_build_buffer": 1.0,
+      "control_structure_is": true,
+      "snap_height_map": true,
+      "control_structure_use_allied": false,
+      "attach": "type_environment/tp_strategic_point_struct.lua"
+    },
+    "name_id": "$16025030",
+    "name": "Spore Chimney",
+    "immediate": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/cost_time_modifier.lua",
+        "value": 1.0,
+        "target": "tyranids_spore_chimney",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity_type.lua",
+        "lifetime": null
+      },
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/cost_requisition_modifier.lua",
+        "value": 1.0,
+        "target": "tyranids_spore_chimney",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity_type.lua",
+        "lifetime": null
+      }
+    ],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/enable_infiltration.lua",
+        "value": -1.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": null
+      },
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/cost_requisition_modifier.lua",
+        "value": -10.0,
+        "target": "tyranids_digest_pool",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_addition.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity_type.lua",
+        "lifetime": null
+      }
+    ]
+  },
+  {
+    "id": "ebps/races/tyranids/structures/tyranids_turret.lua",
+    "source": "ebps/races/tyranids/structures/tyranids_turret.rgd",
+    "editor_source": "ebps/races/tyranids/structures/tyranids_turret.lua",
+    "squads": [
+      "sbps/races/tyranids/tyranids_squad_spore_cluster_spam.lua"
+    ],
+    "source_slots": {
+      "squad_01": "sbps/races/tyranids/tyranids_squad_spore_cluster_spam.lua"
+    },
+    "hitpoints": 1500.0,
+    "armour_type": "type_armour/tp_building_low.lua",
+    "armour": 100.0,
+    "regeneration_rate": 5.0,
+    "abilities": {
+      "ability_02": "abilities/tyranids_zohan_toxic_miasma.lua",
+      "ability_03": "abilities/tyranids_minelaunch.lua",
+      "ability_09": "abilities/all_ceizefire.lua"
+    },
+    "tech_slots": {
+      "addon_01": "addons/tyranids_turret_bioacid_addon.lua",
+      "addon_02": "addons/tyranids_turret_launcher_addon.lua",
+      "addon_03": "addons/tyranids_turret_production_addon.lua"
+    },
+    "cost": {
+      "requisition": 60.0,
+      "power": 90.0
+    },
+    "build_time": 38.0,
+    "requirements": [
+      {
+        "slot": "required_1",
+        "kind": "requirements/required_structure_either.lua",
+        "structure_name_either": "ebps/races/tyranids/structures/tyranids_warrior_hive.lua",
+        "is_display_requirement": false,
+        "structure_name_or": "ebps/races/tyranids/structures/tyranids_biomorph_hive.lua"
+      },
+      {
+        "slot": "required_4",
+        "kind": "requirements/required_structure.lua",
+        "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+        "is_display_requirement": true
+      }
+    ],
+    "income": {},
+    "mounts": [
+      {
+        "hardpoint": "hardpoint_01",
+        "slot": "weapon_01",
+        "id": "weapon/tyranids_turret_mine_launcher.lua"
+      },
+      {
+        "hardpoint": "hardpoint_01",
+        "slot": "weapon_02",
+        "id": "weapon/tyranids_turret_mine_launcher_bioacid.lua"
+      }
+    ],
+    "build": {
+      "power_gift": 0.0,
+      "requisition_gift": 0.0,
+      "build_menu_priority": 5.0,
+      "return_requisition_unbuilt_percent": 1.0,
+      "return_power_unbuilt_percent": 1.0,
+      "advanced_build_option": false,
+      "return_power_percent": 0.5,
+      "return_requisition_percent": 0.5
+    },
+    "site": {
+      "control_structure_radius": 0.0,
+      "orientation": 0.0,
+      "control_structure_use": true,
+      "extra_no_build_buffer": 0.0,
+      "control_structure_is": false,
+      "control_structure_use_allied": false,
+      "attach": null
+    },
+    "name_id": "Bio Plasma Turret",
+    "name": null,
+    "immediate": [],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/enable_infiltration.lua",
+        "value": -1.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": null
+      }
+    ]
+  },
+  {
+    "id": "ebps/races/tyranids/structures/tyranids_turret_bioacid.lua",
+    "source": "ebps/races/tyranids/structures/tyranids_turret_bioacid.rgd",
+    "editor_source": "ebps/races/tyranids/structures/tyranids_turret_bioacid.lua",
+    "squads": [
+      "sbps/races/tyranids/tyranids_squad_spore_cluster_spam.lua"
+    ],
+    "source_slots": {
+      "squad_01": "sbps/races/tyranids/tyranids_squad_spore_cluster_spam.lua"
+    },
+    "hitpoints": 7400.0,
+    "armour_type": "type_armour/tp_building_low.lua",
+    "armour": 100.0,
+    "regeneration_rate": 6.0,
+    "abilities": {
+      "ability_01": "abilities/tyranids_constant_morale_aura_building_major.lua",
+      "ability_02": "abilities/tyranids_zohan_toxic_miasma.lua",
+      "ability_03": "abilities/tyranids_minelaunch_greater.lua",
+      "ability_09": "abilities/all_ceizefire.lua"
+    },
+    "tech_slots": {
+      "addon_02": "addons/tyranids_turret_launcher_addon.lua",
+      "addon_03": "addons/tyranids_turret_production_addon.lua"
+    },
+    "cost": {
+      "requisition": 140.0,
+      "power": 660.0
+    },
+    "build_time": 190.0,
+    "requirements": [
+      {
+        "slot": "required_1",
+        "kind": "requirements/required_research.lua",
+        "research_must_not_be_complete": false,
+        "hide_the_button_when_failed": false,
+        "research_name": "research/tyranids_arrival3_research.lua",
+        "is_display_requirement": false
+      },
+      {
+        "slot": "required_10",
+        "kind": "requirements/required_structure.lua",
+        "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+        "is_display_requirement": true
+      },
+      {
+        "slot": "required_2",
+        "kind": "requirements/required_structure_either.lua",
+        "structure_name_either": "ebps/races/tyranids/structures/tyranids_gaunt_hive.lua",
+        "is_display_requirement": false,
+        "structure_name_or": "ebps/races/tyranids/structures/tyranids_biomorph_hive.lua"
+      }
+    ],
+    "income": {},
+    "mounts": [
+      {
+        "hardpoint": "hardpoint_01",
+        "slot": "weapon_01",
+        "id": "weapon/tyranids_turret_mine_launcher_bioacid_improved.lua"
+      },
+      {
+        "hardpoint": "hardpoint_02",
+        "slot": "weapon_01",
+        "id": "weapon/tyranids_turret_mine_launcher_pivot.lua"
+      },
+      {
+        "hardpoint": "hardpoint_03",
+        "slot": "weapon_01",
+        "id": "weapon/tyranids_turret_mine_launcher_pivot.lua"
+      },
+      {
+        "hardpoint": "hardpoint_04",
+        "slot": "weapon_01",
+        "id": "weapon/tyranids_turret_mine_launcher_pivot.lua"
+      },
+      {
+        "hardpoint": "hardpoint_05",
+        "slot": "weapon_01",
+        "id": "weapon/tyranids_turret_mine_launcher_pivot.lua"
+      }
+    ],
+    "build": {
+      "power_gift": 0.0,
+      "requisition_gift": 0.0,
+      "build_menu_priority": 5.0,
+      "return_requisition_unbuilt_percent": 1.0,
+      "return_power_unbuilt_percent": 1.0,
+      "advanced_build_option": false,
+      "return_power_percent": 0.5,
+      "return_requisition_percent": 0.5
+    },
+    "site": {
+      "control_structure_radius": 24.0,
+      "orientation": 0.0,
+      "control_structure_use": true,
+      "extra_no_build_buffer": 0.0,
+      "control_structure_is": true,
+      "control_structure_use_allied": true,
+      "attach": null
+    },
+    "name_id": "$16025099",
+    "name": "Bio Acid Hive Node",
+    "immediate": [],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/enable_infiltration.lua",
+        "value": -1.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": null
+      },
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/production_speed_modifier.lua",
+        "value": 3.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": null
+      }
+    ]
+  },
+  {
+    "id": "ebps/races/tyranids/structures/tyranids_turret_bioacid_cap.lua",
+    "source": "ebps/races/tyranids/structures/tyranids_turret_bioacid_cap.rgd",
+    "editor_source": "ebps/races/tyranids/structures/tyranids_turret_bioacid_cap.lua",
+    "squads": [
+      "sbps/races/tyranids/tyranids_squad_spore_cluster_spam.lua"
+    ],
+    "source_slots": {
+      "squad_01": "sbps/races/tyranids/tyranids_squad_spore_cluster_spam.lua"
+    },
+    "hitpoints": 7400.0,
+    "armour_type": "type_armour/tp_building_low.lua",
+    "armour": 100.0,
+    "regeneration_rate": 6.0,
+    "abilities": {
+      "ability_02": "abilities/tyranids_zohan_toxic_miasma.lua",
+      "ability_03": "abilities/tyranids_minelaunch_greater.lua",
+      "ability_09": "abilities/all_ceizefire.lua"
+    },
+    "tech_slots": {
+      "addon_02": "addons/tyranids_turret_launcher_addon.lua",
+      "addon_03": "addons/tyranids_turret_production_addon.lua"
+    },
+    "cost": {
+      "requisition": 140.0,
+      "power": 660.0
+    },
+    "build_time": 190.0,
+    "requirements": [
+      {
+        "slot": "required_1",
+        "kind": "requirements/required_research.lua",
+        "research_must_not_be_complete": false,
+        "hide_the_button_when_failed": false,
+        "research_name": "research/tyranids_arrival3_research.lua",
+        "is_display_requirement": false
+      },
+      {
+        "slot": "required_10",
+        "kind": "requirements/required_structure.lua",
+        "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+        "is_display_requirement": true
+      },
+      {
+        "slot": "required_2",
+        "kind": "requirements/required_structure_either.lua",
+        "structure_name_either": "ebps/races/tyranids/structures/tyranids_gaunt_hive.lua",
+        "is_display_requirement": false,
+        "structure_name_or": "ebps/races/tyranids/structures/tyranids_biomorph_hive.lua"
+      },
+      {
+        "slot": "required_3",
+        "kind": "requirements/required_structure_ratio.lua",
+        "required_structure_count": 1.0,
+        "required_structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+        "is_display_requirement": false,
+        "this_structure_count": 3.0
+      }
+    ],
+    "income": {},
+    "mounts": [
+      {
+        "hardpoint": "hardpoint_01",
+        "slot": "weapon_01",
+        "id": "weapon/tyranids_turret_mine_launcher_bioacid_improved.lua"
+      },
+      {
+        "hardpoint": "hardpoint_02",
+        "slot": "weapon_01",
+        "id": "weapon/tyranids_turret_mine_launcher_pivot.lua"
+      },
+      {
+        "hardpoint": "hardpoint_03",
+        "slot": "weapon_01",
+        "id": "weapon/tyranids_turret_mine_launcher_pivot.lua"
+      },
+      {
+        "hardpoint": "hardpoint_04",
+        "slot": "weapon_01",
+        "id": "weapon/tyranids_turret_mine_launcher_pivot.lua"
+      },
+      {
+        "hardpoint": "hardpoint_05",
+        "slot": "weapon_01",
+        "id": "weapon/tyranids_turret_mine_launcher_pivot.lua"
+      }
+    ],
+    "build": {
+      "power_gift": 0.0,
+      "requisition_gift": 0.0,
+      "build_menu_priority": 5.0,
+      "return_requisition_unbuilt_percent": 1.0,
+      "return_power_unbuilt_percent": 1.0,
+      "advanced_build_option": false,
+      "return_power_percent": 0.5,
+      "return_requisition_percent": 0.5
+    },
+    "site": {
+      "control_structure_radius": 24.0,
+      "orientation": 0.0,
+      "control_structure_use": true,
+      "extra_no_build_buffer": 0.0,
+      "control_structure_is": true,
+      "control_structure_use_allied": true,
+      "attach": null
+    },
+    "name_id": "$16025099",
+    "name": "Bio Acid Hive Node",
+    "immediate": [],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/enable_infiltration.lua",
+        "value": -1.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": null
+      },
+      {
+        "slot": "modifier_02",
+        "kind": "modifiers/production_speed_modifier.lua",
+        "value": 3.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_multiplication.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": null
+      }
+    ]
+  },
+  {
+    "id": "ebps/races/tyranids/structures/tyranids_turret_cap.lua",
+    "source": "ebps/races/tyranids/structures/tyranids_turret_cap.rgd",
+    "editor_source": "ebps/races/tyranids/structures/tyranids_turret_cap.lua",
+    "squads": [
+      "sbps/races/tyranids/tyranids_squad_spore_cluster_spam.lua"
+    ],
+    "source_slots": {
+      "squad_01": "sbps/races/tyranids/tyranids_squad_spore_cluster_spam.lua"
+    },
+    "hitpoints": 1500.0,
+    "armour_type": "type_armour/tp_building_low.lua",
+    "armour": 100.0,
+    "regeneration_rate": 5.0,
+    "abilities": {
+      "ability_02": "abilities/tyranids_zohan_toxic_miasma.lua",
+      "ability_03": "abilities/tyranids_minelaunch.lua",
+      "ability_09": "abilities/all_ceizefire.lua"
+    },
+    "tech_slots": {
+      "addon_01": "addons/tyranids_turret_bioacid_addon.lua",
+      "addon_02": "addons/tyranids_turret_launcher_addon.lua",
+      "addon_03": "addons/tyranids_turret_production_addon.lua"
+    },
+    "cost": {
+      "requisition": 60.0,
+      "power": 90.0
+    },
+    "build_time": 38.0,
+    "requirements": [
+      {
+        "slot": "required_1",
+        "kind": "requirements/required_structure_either.lua",
+        "structure_name_either": "ebps/races/tyranids/structures/tyranids_warrior_hive.lua",
+        "is_display_requirement": false,
+        "structure_name_or": "ebps/races/tyranids/structures/tyranids_biomorph_hive.lua"
+      },
+      {
+        "slot": "required_2",
+        "kind": "requirements/required_structure_ratio.lua",
+        "required_structure_count": 1.0,
+        "required_structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+        "is_display_requirement": false,
+        "this_structure_count": 6.0
+      },
+      {
+        "slot": "required_4",
+        "kind": "requirements/required_structure.lua",
+        "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+        "is_display_requirement": true
+      }
+    ],
+    "income": {},
+    "mounts": [
+      {
+        "hardpoint": "hardpoint_01",
+        "slot": "weapon_01",
+        "id": "weapon/tyranids_turret_mine_launcher.lua"
+      },
+      {
+        "hardpoint": "hardpoint_01",
+        "slot": "weapon_02",
+        "id": "weapon/tyranids_turret_mine_launcher_bioacid.lua"
+      }
+    ],
+    "build": {
+      "power_gift": 0.0,
+      "requisition_gift": 0.0,
+      "build_menu_priority": 5.0,
+      "return_requisition_unbuilt_percent": 1.0,
+      "return_power_unbuilt_percent": 1.0,
+      "advanced_build_option": false,
+      "return_power_percent": 0.5,
+      "return_requisition_percent": 0.5
+    },
+    "site": {
+      "control_structure_radius": 0.0,
+      "orientation": 0.0,
+      "control_structure_use": true,
+      "extra_no_build_buffer": 0.0,
+      "control_structure_is": false,
+      "control_structure_use_allied": false,
+      "attach": null
+    },
+    "name_id": "Bio Plasma Turret",
+    "name": null,
+    "immediate": [],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/enable_infiltration.lua",
+        "value": -1.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": null
+      }
+    ]
+  },
+  {
+    "id": "ebps/races/tyranids/structures/tyranids_warrior_hive.lua",
+    "source": "ebps/races/tyranids/structures/tyranids_warrior_hive.rgd",
+    "editor_source": "ebps/races/tyranids/structures/tyranids_warrior_hive.lua",
+    "squads": [
+      "sbps/races/tyranids/tyranids_squad_lictor.lua",
+      "sbps/races/tyranids/tyranids_squad_ravener.lua",
+      "sbps/races/tyranids/tyranids_squad_warrior.lua",
+      "sbps/races/tyranids/tyranids_squad_biovores.lua",
+      "sbps/races/tyranids/tyranids_squad_genestealer.lua",
+      "sbps/races/tyranids/tyranids_squad_zoanthropes.lua",
+      "sbps/races/tyranids/tyranids_squad_broodlord.lua",
+      "sbps/races/tyranids/tyranids_squad_lictor_alpha.lua"
+    ],
+    "source_slots": {
+      "squad_01": "sbps/races/tyranids/tyranids_squad_lictor.lua",
+      "squad_02": "sbps/races/tyranids/tyranids_squad_ravener.lua",
+      "squad_03": "sbps/races/tyranids/tyranids_squad_warrior.lua",
+      "squad_04": "sbps/races/tyranids/tyranids_squad_biovores.lua",
+      "squad_05": "sbps/races/tyranids/tyranids_squad_genestealer.lua",
+      "squad_06": "sbps/races/tyranids/tyranids_squad_zoanthropes.lua",
+      "squad_07": "sbps/races/tyranids/tyranids_squad_broodlord.lua",
+      "squad_08": "sbps/races/tyranids/tyranids_squad_lictor_alpha.lua"
+    },
+    "hitpoints": 2500.0,
+    "armour_type": "type_armour/tp_building_med.lua",
+    "armour": 100.0,
+    "regeneration_rate": 5.0,
+    "abilities": {
+      "ability_05": "abilities/tyranids_constant_morale_aura_building_minor.lua"
+    },
+    "tech_slots": {},
+    "cost": {
+      "requisition": 180.0,
+      "power": 0.0
+    },
+    "build_time": 35.0,
+    "requirements": [
+      {
+        "slot": "required_10",
+        "kind": "requirements/required_structure.lua",
+        "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+        "is_display_requirement": true
+      }
+    ],
+    "income": {
+      "decay_green_event": "",
+      "requisition_per_second": 0.0,
+      "decay_lower_limit_percentage": 0.0,
+      "faith_per_second": 0.0,
+      "decay_to_lower_limit_time": 0.0,
+      "decay_red_event": "",
+      "decay_delay_time": 0.0,
+      "power_per_second": 0.0,
+      "decay_enabled": false,
+      "decay_amber_event": ""
+    },
+    "mounts": [],
+    "build": {
+      "power_gift": 0.0,
+      "requisition_gift": 100.0,
+      "build_menu_priority": 0.0,
+      "return_requisition_unbuilt_percent": 1.0,
+      "return_power_unbuilt_percent": 1.0,
+      "advanced_build_option": false,
+      "return_power_percent": 0.5,
+      "return_requisition_percent": 0.5
+    },
+    "site": {
+      "control_structure_radius": 25.0,
+      "orientation": 0.0,
+      "control_structure_use": true,
+      "extra_no_build_buffer": 0.0,
+      "control_structure_is": true,
+      "snap_height_map": true,
+      "control_structure_use_allied": false,
+      "attach": null
+    },
+    "name_id": "$16025080",
+    "name": "Brood Hive",
+    "immediate": [],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/enable_infiltration.lua",
+        "value": -1.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": null
+      }
+    ]
+  },
+  {
+    "id": "ebps/races/tyranids/structures/tyranids_xeno_hive.lua",
+    "source": "ebps/races/tyranids/structures/tyranids_xeno_hive.rgd",
+    "editor_source": "ebps/races/tyranids/structures/tyranids_xeno_hive.lua",
+    "squads": [
+      "sbps/races/tyranids/tyranids_squad_woth.lua"
+    ],
+    "source_slots": {
+      "squad_02": "sbps/races/tyranids/tyranids_squad_woth.lua"
+    },
+    "hitpoints": 2500.0,
+    "armour_type": "type_armour/tp_building_med.lua",
+    "armour": 100.0,
+    "regeneration_rate": 5.0,
+    "abilities": {
+      "ability_05": "abilities/tyranids_constant_morale_aura_building_minor.lua"
+    },
+    "tech_slots": {
+      "research_02": "research/tyranids_biobomb_research.lua",
+      "research_03": "research/tyranids_hivefleet_research.lua",
+      "research_04": "research/tyranids_errection_research.lua",
+      "research_05": "research/tyranids_eatworld_research.lua"
+    },
+    "cost": {
+      "requisition": 290.0,
+      "power": 0.0
+    },
+    "build_time": 60.0,
+    "requirements": [
+      {
+        "slot": "required_4",
+        "kind": "requirements/global_required_addon.lua",
+        "global_addon_name": "addons/tyranids_hq_addon_2.lua",
+        "is_display_requirement": false
+      },
+      {
+        "slot": "required_5",
+        "kind": "requirements/required_structure.lua",
+        "structure_name": "ebps/races/tyranids/structures/tyranids_hq.lua",
+        "is_display_requirement": true
+      }
+    ],
+    "income": {
+      "decay_green_event": "",
+      "requisition_per_second": 0.0,
+      "decay_lower_limit_percentage": 0.0,
+      "faith_per_second": 0.0,
+      "decay_to_lower_limit_time": 0.0,
+      "decay_red_event": "",
+      "decay_delay_time": 0.0,
+      "power_per_second": 0.0,
+      "decay_enabled": false,
+      "decay_amber_event": ""
+    },
+    "mounts": [],
+    "build": {
+      "power_gift": 0.0,
+      "requisition_gift": 0.0,
+      "build_menu_priority": 0.0,
+      "return_requisition_unbuilt_percent": 1.0,
+      "return_power_unbuilt_percent": 1.0,
+      "advanced_build_option": false,
+      "return_power_percent": 0.5,
+      "return_requisition_percent": 0.5
+    },
+    "site": {
+      "control_structure_radius": 25.0,
+      "orientation": 0.0,
+      "control_structure_use": true,
+      "extra_no_build_buffer": 0.0,
+      "control_structure_is": true,
+      "snap_height_map": true,
+      "control_structure_use_allied": false,
+      "attach": null
+    },
+    "name_id": "$16025090",
+    "name": "Manipulator Hive",
+    "immediate": [],
+    "modifiers": [
+      {
+        "slot": "modifier_01",
+        "kind": "modifiers/enable_infiltration.lua",
+        "value": -1.0,
+        "target": "",
+        "probability": 1.0,
+        "exclusive": false,
+        "usage": "type_modifierusagetype/tp_mod_usage_enable.lua",
+        "application": "type_modifierapplicationtype/tp_mod_apply_to_entity.lua",
+        "lifetime": null
+      }
+    ]
+  }
+]

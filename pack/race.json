@@ -1,0 +1,43 @@
+{
+  "id": "racebps/tyranids_race.lua",
+  "source": "racebps/tyranids_race.rgd",
+  "editor_source": "racebps/tyranids_race.lua",
+  "starting_squads": [
+    "sbps/races/tyranids/tyranids_squad_ripperswarm.lua"
+  ],
+  "starting_buildings": [
+    "ebps/races/tyranids/structures/tyranids_hq.lua"
+  ],
+  "starting_res_normal": {
+    "power": 100.0,
+    "faith": 0.0,
+    "population": 400.0,
+    "requisition": 1200.0,
+    "souls": 0.0
+  },
+  "starting_res_quickstart": {
+    "power": 20000.0,
+    "faith": 0.0,
+    "population": 400.0,
+    "requisition": 20000.0,
+    "souls": 0.0
+  },
+  "race_squad_cap_table": {
+    "max_squad_cap": 40.0,
+    "max_support_cap": 40.0,
+    "base_squad_cap": 10.0,
+    "base_support_cap": 5.0
+  },
+  "income_cap": {
+    "power": 120.0,
+    "pop": 10.0,
+    "faith": 0.0,
+    "requisition": 100.0,
+    "souls": 0.0
+  },
+  "race_pop": {
+    "pop_growth_rate": 1.0,
+    "base_pop_cap": 400.0,
+    "max_pop_cap": 100000.0
+  }
+}

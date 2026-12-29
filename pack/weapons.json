@@ -1,0 +1,7449 @@
+[
+  {
+    "id": "weapon/all_generator_dummy_weapon.lua",
+    "source": "weapon/all_generator_dummy_weapon.rgd",
+    "editor_source": "weapon/all_generator_dummy_weapon.lua",
+    "melee_weapon": false,
+    "accuracy": 0.0,
+    "accuracy_reduction_when_moving": 0.0,
+    "reload_time": 500.0,
+    "max_range": 14.5,
+    "min_range": 0.0,
+    "setup_time": 0.0,
+    "can_attack_air_units": false,
+    "can_attack_ground_units": false,
+    "life_leech_damage": 0.0,
+    "max_damage": 0.0,
+    "min_damage": 0.0,
+    "min_damage_value": 0.0,
+    "armour_piercing": 0.0,
+    "morale_damage": 0.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 46.66600036621094
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 61.72800064086914
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 51.85200119018555
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 53.33300018310547
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 52.28799819946289
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 18.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 51.85200119018555
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 7.5
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 7.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 5.0
+      },
+      {
+        "type": "type_armour/tp_air_med.lua",
+        "value": 0.0
+      }
+    ],
+    "requirements": [],
+    "cost": {
+      "requisition": 0.0,
+      "power": 0.0
+    },
+    "build_time": 0.0,
+    "name_id": "$4400033",
+    "name": null
+  },
+  {
+    "id": "weapon/all_generator_dummy_weapon4.lua",
+    "source": "weapon/all_generator_dummy_weapon4.rgd",
+    "editor_source": "weapon/all_generator_dummy_weapon4.lua",
+    "melee_weapon": false,
+    "accuracy": 0.0,
+    "accuracy_reduction_when_moving": 0.0,
+    "reload_time": 500.0,
+    "max_range": 90.0,
+    "min_range": 0.0,
+    "setup_time": 0.0,
+    "can_attack_air_units": false,
+    "can_attack_ground_units": false,
+    "life_leech_damage": 0.0,
+    "max_damage": 0.0,
+    "min_damage": 0.0,
+    "min_damage_value": 0.0,
+    "armour_piercing": 0.0,
+    "morale_damage": 0.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 46.66600036621094
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 61.72800064086914
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 51.85200119018555
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 53.33300018310547
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 52.28799819946289
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 18.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 51.85200119018555
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 7.5
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 7.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 5.0
+      },
+      {
+        "type": "type_armour/tp_air_med.lua",
+        "value": 0.0
+      }
+    ],
+    "requirements": [],
+    "cost": {
+      "requisition": 0.0,
+      "power": 0.0
+    },
+    "build_time": 0.0,
+    "name_id": "$4400033",
+    "name": null
+  },
+  {
+    "id": "weapon/chaos_marine_dummy_weapon.lua",
+    "source": "weapon/chaos_marine_dummy_weapon.rgd",
+    "editor_source": "weapon/chaos_marine_dummy_weapon.lua",
+    "melee_weapon": false,
+    "accuracy": 0.6499999761581421,
+    "accuracy_reduction_when_moving": 0.5,
+    "reload_time": 0.0,
+    "max_range": 0.0,
+    "min_range": 0.0,
+    "setup_time": 0.0,
+    "can_attack_air_units": true,
+    "can_attack_ground_units": true,
+    "life_leech_damage": 0.0,
+    "max_damage": 0.0,
+    "min_damage": 0.0,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 0.0,
+    "morale_damage": 0.05000000074505806,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 7.5
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 8.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_air_med.lua",
+        "value": 0.0
+      }
+    ],
+    "requirements": [],
+    "cost": {
+      "requisition": 0.0,
+      "power": 0.0
+    },
+    "build_time": 0.0,
+    "name_id": "$0",
+    "name": null
+  },
+  {
+    "id": "weapon/space_marine_dummy_weapon.lua",
+    "source": "weapon/space_marine_dummy_weapon.rgd",
+    "editor_source": "weapon/space_marine_dummy_weapon.lua",
+    "melee_weapon": false,
+    "accuracy": 0.6499999761581421,
+    "accuracy_reduction_when_moving": 0.5,
+    "reload_time": 0.0,
+    "max_range": 0.0,
+    "min_range": 0.0,
+    "setup_time": 0.0,
+    "can_attack_air_units": true,
+    "can_attack_ground_units": true,
+    "life_leech_damage": 0.0,
+    "max_damage": 0.0,
+    "min_damage": 0.0,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 0.0,
+    "morale_damage": 0.05000000074505806,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 7.5
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 8.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_air_med.lua",
+        "value": 0.0
+      }
+    ],
+    "requirements": [],
+    "cost": {
+      "requisition": 0.0,
+      "power": 0.0
+    },
+    "build_time": 0.0,
+    "name_id": "$0",
+    "name": null
+  },
+  {
+    "id": "weapon/tyranids_barbed_strangler_carnifex.lua",
+    "source": "weapon/tyranids_barbed_strangler_carnifex.rgd",
+    "editor_source": "weapon/tyranids_barbed_strangler_carnifex.lua",
+    "melee_weapon": false,
+    "accuracy": 1.0,
+    "accuracy_reduction_when_moving": 0.3499999940395355,
+    "reload_time": 1.5,
+    "max_range": 40.0,
+    "min_range": 0.0,
+    "setup_time": 0.0,
+    "can_attack_air_units": true,
+    "can_attack_ground_units": true,
+    "life_leech_damage": 0.0,
+    "max_damage": 658.0,
+    "min_damage": 498.0,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 0.0,
+    "morale_damage": 62.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 35.0
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 80.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 48.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 50.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 40.0
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 18.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 20.0
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 7.5
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 25.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 5.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 18.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 9.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 5.0
+      },
+      {
+        "type": "type_armour/tp_air_med.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 55.79999923706055
+      }
+    ],
+    "requirements": [],
+    "cost": {
+      "requisition": 120.0,
+      "power": 0.0
+    },
+    "build_time": 3.0,
+    "name_id": "$16027025",
+    "name": "Barbed Strangler"
+  },
+  {
+    "id": "weapon/tyranids_barbed_strangler_hivetyrant.lua",
+    "source": "weapon/tyranids_barbed_strangler_hivetyrant.rgd",
+    "editor_source": "weapon/tyranids_barbed_strangler_hivetyrant.lua",
+    "melee_weapon": false,
+    "accuracy": 0.75,
+    "accuracy_reduction_when_moving": 0.3499999940395355,
+    "reload_time": 1.0,
+    "max_range": 40.0,
+    "min_range": 0.0,
+    "setup_time": 0.0,
+    "can_attack_air_units": true,
+    "can_attack_ground_units": true,
+    "life_leech_damage": 0.0,
+    "max_damage": 550.0,
+    "min_damage": 425.0,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 0.0,
+    "morale_damage": 45.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 35.0
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 80.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 48.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 50.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 40.0
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 40.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 33.79999923706055
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 7.5
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 50.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 45.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 25.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 18.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 9.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 5.0
+      },
+      {
+        "type": "type_armour/tp_air_med.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 55.79999923706055
+      }
+    ],
+    "requirements": [],
+    "cost": {
+      "requisition": 30.0,
+      "power": 0.0
+    },
+    "build_time": 12.0,
+    "name_id": "$16027025",
+    "name": "Barbed Strangler"
+  },
+  {
+    "id": "weapon/tyranids_bioplasma_carnifex.lua",
+    "source": "weapon/tyranids_bioplasma_carnifex.rgd",
+    "editor_source": "weapon/tyranids_bioplasma_carnifex.lua",
+    "melee_weapon": false,
+    "accuracy": 1.0,
+    "accuracy_reduction_when_moving": 0.6499999761581421,
+    "reload_time": 3.0,
+    "max_range": 30.0,
+    "min_range": 0.0,
+    "setup_time": 0.0,
+    "can_attack_air_units": true,
+    "can_attack_ground_units": true,
+    "life_leech_damage": 0.0,
+    "max_damage": 800.0,
+    "min_damage": 650.0,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 10.0,
+    "morale_damage": 90.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 20.0
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 14.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 80.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 25.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 43.099998474121094
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 25.0
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 12.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 45.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 25.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 20.0
+      },
+      {
+        "type": "type_armour/tp_air_med.lua",
+        "value": 50.0
+      },
+      {
+        "type": "type_armour/tp_living_metal.lua",
+        "value": 20.299999237060547
+      },
+      {
+        "type": "type_armour/tp_titan.lua",
+        "value": 16.799999237060547
+      },
+      {
+        "type": "type_armour/tp_building_super.lua",
+        "value": 17.600000381469727
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 22.5
+      }
+    ],
+    "requirements": [
+      {
+        "slot": "required_2",
+        "kind": "requirements/required_research.lua",
+        "research_must_not_be_complete": false,
+        "hide_the_button_when_failed": false,
+        "research_name": "research/tyranids_arrival3_research.lua",
+        "is_display_requirement": false
+      }
+    ],
+    "cost": {
+      "requisition": 120.0,
+      "power": 0.0
+    },
+    "build_time": 4.0,
+    "name_id": "Biomorph - Bio Plasma",
+    "name": null
+  },
+  {
+    "id": "weapon/tyranids_bioplasma_hierophant.lua",
+    "source": "weapon/tyranids_bioplasma_hierophant.rgd",
+    "editor_source": "weapon/tyranids_bioplasma_hierophant.lua",
+    "melee_weapon": false,
+    "accuracy": 1.0,
+    "accuracy_reduction_when_moving": 0.6499999761581421,
+    "reload_time": 2.0,
+    "max_range": 50.0,
+    "min_range": 0.0,
+    "setup_time": 0.0,
+    "can_attack_air_units": true,
+    "can_attack_ground_units": true,
+    "life_leech_damage": 0.0,
+    "max_damage": 1003.0,
+    "min_damage": 845.0,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 10.0,
+    "morale_damage": 90.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 45.0
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 12.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 80.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 40.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 43.099998474121094
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 25.0
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 12.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 45.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 25.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 20.0
+      },
+      {
+        "type": "type_armour/tp_air_med.lua",
+        "value": 50.0
+      },
+      {
+        "type": "type_armour/tp_living_metal.lua",
+        "value": 28.0
+      },
+      {
+        "type": "type_armour/tp_titan.lua",
+        "value": 16.799999237060547
+      },
+      {
+        "type": "type_armour/tp_building_super.lua",
+        "value": 17.600000381469727
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 22.5
+      }
+    ],
+    "requirements": [],
+    "cost": {
+      "requisition": 250.0,
+      "power": 0.0
+    },
+    "build_time": 9.0,
+    "name_id": "Bio Plasma (Head)",
+    "name": null
+  },
+  {
+    "id": "weapon/tyranids_bioplasma_ravener.lua",
+    "source": "weapon/tyranids_bioplasma_ravener.rgd",
+    "editor_source": "weapon/tyranids_bioplasma_ravener.lua",
+    "melee_weapon": false,
+    "accuracy": 1.0,
+    "accuracy_reduction_when_moving": 0.6499999761581421,
+    "reload_time": 4.0,
+    "max_range": 30.0,
+    "min_range": 0.0,
+    "setup_time": 0.0,
+    "can_attack_air_units": true,
+    "can_attack_ground_units": true,
+    "life_leech_damage": 0.0,
+    "max_damage": 552.0,
+    "min_damage": 485.0,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 10.0,
+    "morale_damage": 60.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 20.0
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 14.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 80.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 40.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 43.099998474121094
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 25.0
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 12.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 45.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 25.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 20.0
+      },
+      {
+        "type": "type_armour/tp_air_med.lua",
+        "value": 50.0
+      },
+      {
+        "type": "type_armour/tp_living_metal.lua",
+        "value": 28.0
+      },
+      {
+        "type": "type_armour/tp_titan.lua",
+        "value": 16.799999237060547
+      },
+      {
+        "type": "type_armour/tp_building_super.lua",
+        "value": 17.600000381469727
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 22.5
+      }
+    ],
+    "requirements": [
+      {
+        "slot": "required_2",
+        "kind": "requirements/required_research.lua",
+        "research_must_not_be_complete": false,
+        "hide_the_button_when_failed": false,
+        "research_name": "research/tyranids_arrival3_research.lua",
+        "is_display_requirement": false
+      },
+      {
+        "slot": "required_3",
+        "kind": "requirements/required_structure.lua",
+        "structure_name": "ebps/races/tyranids/structures/tyranids_biomorph_hive.lua",
+        "is_display_requirement": false
+      }
+    ],
+    "cost": {
+      "requisition": 85.0,
+      "power": 0.0
+    },
+    "build_time": 4.0,
+    "name_id": "Bio Plasma",
+    "name": null
+  },
+  {
+    "id": "weapon/tyranids_bioplasma_uberfex.lua",
+    "source": "weapon/tyranids_bioplasma_uberfex.rgd",
+    "editor_source": "weapon/tyranids_bioplasma_uberfex.lua",
+    "melee_weapon": false,
+    "accuracy": 1.0,
+    "accuracy_reduction_when_moving": 0.6499999761581421,
+    "reload_time": 3.0,
+    "max_range": 45.0,
+    "min_range": 0.0,
+    "setup_time": 0.0,
+    "can_attack_air_units": true,
+    "can_attack_ground_units": true,
+    "life_leech_damage": 0.0,
+    "max_damage": 1200.0,
+    "min_damage": 900.0,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 10.0,
+    "morale_damage": 90.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 70.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 46.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 50.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 40.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 20.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 19.799999237060547
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 18.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 5.0
+      },
+      {
+        "type": "type_armour/tp_air_med.lua",
+        "value": 50.0
+      },
+      {
+        "type": "type_armour/tp_living_metal.lua",
+        "value": 7.400000095367432
+      },
+      {
+        "type": "type_armour/tp_titan.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_building_super.lua",
+        "value": 4.400000095367432
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 48.79999923706055
+      }
+    ],
+    "requirements": [
+      {
+        "slot": "required_2",
+        "kind": "requirements/required_research.lua",
+        "research_must_not_be_complete": false,
+        "hide_the_button_when_failed": false,
+        "research_name": "research/tyranids_arrival3_research.lua",
+        "is_display_requirement": false
+      }
+    ],
+    "cost": {
+      "requisition": 250.0,
+      "power": 0.0
+    },
+    "build_time": 10.0,
+    "name_id": "Biomorph - Bio Plasma",
+    "name": null
+  },
+  {
+    "id": "weapon/tyranids_bioplasma_warrior.lua",
+    "source": "weapon/tyranids_bioplasma_warrior.rgd",
+    "editor_source": "weapon/tyranids_bioplasma_warrior.lua",
+    "melee_weapon": false,
+    "accuracy": 1.0,
+    "accuracy_reduction_when_moving": 0.6499999761581421,
+    "reload_time": 4.0,
+    "max_range": 35.0,
+    "min_range": 0.0,
+    "setup_time": 0.0,
+    "can_attack_air_units": true,
+    "can_attack_ground_units": true,
+    "life_leech_damage": 0.0,
+    "max_damage": 634.0,
+    "min_damage": 557.0,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 10.0,
+    "morale_damage": 25.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 20.0
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 14.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 45.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 38.70000076293945
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 25.0
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 25.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 40.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 30.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_air_med.lua",
+        "value": 16.799999237060547
+      },
+      {
+        "type": "type_armour/tp_living_metal.lua",
+        "value": 28.0
+      },
+      {
+        "type": "type_armour/tp_titan.lua",
+        "value": 30.0
+      },
+      {
+        "type": "type_armour/tp_building_super.lua",
+        "value": 13.199999809265137
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 21.299999237060547
+      }
+    ],
+    "requirements": [
+      {
+        "slot": "required_2",
+        "kind": "requirements/required_research.lua",
+        "research_must_not_be_complete": false,
+        "hide_the_button_when_failed": false,
+        "research_name": "research/tyranids_arrival3_research.lua",
+        "is_display_requirement": false
+      },
+      {
+        "slot": "required_3",
+        "kind": "requirements/required_structure.lua",
+        "structure_name": "ebps/races/tyranids/structures/tyranids_biomorph_hive.lua",
+        "is_display_requirement": false
+      }
+    ],
+    "cost": {
+      "requisition": 85.0,
+      "power": 0.0
+    },
+    "build_time": 4.0,
+    "name_id": "$16029540",
+    "name": "Biomorph - Warrior Bio-Plasma"
+  },
+  {
+    "id": "weapon/tyranids_biovores_spores2_actu_toxin.lua",
+    "source": "weapon/tyranids_biovores_spores2_actu_toxin.rgd",
+    "editor_source": "weapon/tyranids_biovores_spores2_actu_toxin.lua",
+    "melee_weapon": false,
+    "accuracy": 1.0,
+    "accuracy_reduction_when_moving": 0.5,
+    "reload_time": 5.5,
+    "max_range": 100.0,
+    "min_range": 10.0,
+    "setup_time": 1.0,
+    "can_attack_air_units": false,
+    "can_attack_ground_units": true,
+    "life_leech_damage": 0.0,
+    "max_damage": 400.0,
+    "min_damage": 300.0,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 0.0,
+    "morale_damage": 50.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 28.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 30.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 25.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 16.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 6.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 3.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 13.800000190734863
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 11.0
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 18.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 20.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 5.0
+      },
+      {
+        "type": "type_armour/tp_air_med.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_living_metal.lua",
+        "value": 5.0
+      },
+      {
+        "type": "type_armour/tp_titan.lua",
+        "value": 3.0
+      },
+      {
+        "type": "type_armour/tp_building_super.lua",
+        "value": 4.400000095367432
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 37.5
+      }
+    ],
+    "requirements": [
+      {
+        "slot": "required_2",
+        "kind": "requirements/global_required_addon.lua",
+        "is_display_requirement": false
+      },
+      {
+        "slot": "required_3",
+        "kind": "requirements/required_structure.lua",
+        "structure_name": "ebps/races/tyranids/structures/tyranids_biomorph_hive.lua",
+        "is_display_requirement": false
+      }
+    ],
+    "cost": {
+      "requisition": 0.0,
+      "power": 0.0
+    },
+    "build_time": 0.0,
+    "name_id": "$16027105",
+    "name": "Toxin Spore Mine"
+  },
+  {
+    "id": "weapon/tyranids_biovores_spores_frag.lua",
+    "source": "weapon/tyranids_biovores_spores_frag.rgd",
+    "editor_source": "weapon/tyranids_biovores_spores_frag.lua",
+    "melee_weapon": false,
+    "accuracy": 1.0,
+    "accuracy_reduction_when_moving": 1.0,
+    "reload_time": 5.5,
+    "max_range": 110.0,
+    "min_range": 0.0,
+    "setup_time": 1.0,
+    "can_attack_air_units": true,
+    "can_attack_ground_units": false,
+    "life_leech_damage": 0.0,
+    "max_damage": 800.0,
+    "min_damage": 600.0,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 0.0,
+    "morale_damage": 160.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 20.0
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 50.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 20.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 50.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 12.300000190734863
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 7.5
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 9.600000381469727
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_air_med.lua",
+        "value": 80.0
+      },
+      {
+        "type": "type_armour/tp_titan.lua",
+        "value": 50.0
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 30.0
+      }
+    ],
+    "requirements": [
+      {
+        "slot": "required_1",
+        "kind": "requirements/required_research.lua",
+        "research_must_not_be_complete": false,
+        "hide_the_button_when_failed": false,
+        "research_name": "research/tyranids_arrival3_research.lua",
+        "is_display_requirement": false
+      },
+      {
+        "slot": "required_2",
+        "kind": "requirements/global_required_addon.lua",
+        "global_addon_name": "addons/tyranids_hq_addon_2.lua",
+        "is_display_requirement": false
+      },
+      {
+        "slot": "required_3",
+        "kind": "requirements/required_structure.lua",
+        "structure_name": "ebps/races/tyranids/structures/tyranids_biomorph_hive.lua",
+        "is_display_requirement": false
+      }
+    ],
+    "cost": {
+      "requisition": 40.0,
+      "power": 100.0
+    },
+    "build_time": 2.0,
+    "name_id": "Death Launcher",
+    "name": null
+  },
+  {
+    "id": "weapon/tyranids_biovores_spores_toxin_actu_bioacid.lua",
+    "source": "weapon/tyranids_biovores_spores_toxin_actu_bioacid.rgd",
+    "editor_source": "weapon/tyranids_biovores_spores_toxin_actu_bioacid.lua",
+    "melee_weapon": false,
+    "accuracy": 1.0,
+    "accuracy_reduction_when_moving": 0.5,
+    "reload_time": 5.5,
+    "max_range": 100.0,
+    "min_range": 10.0,
+    "setup_time": 1.0,
+    "can_attack_air_units": false,
+    "can_attack_ground_units": true,
+    "life_leech_damage": 0.0,
+    "max_damage": 350.0,
+    "min_damage": 250.0,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 0.0,
+    "morale_damage": 90.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 14.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 75.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 50.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 44.70000076293945
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 50.0
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 24.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 50.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 40.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 20.0
+      },
+      {
+        "type": "type_armour/tp_air_med.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_living_metal.lua",
+        "value": 32.0
+      },
+      {
+        "type": "type_armour/tp_titan.lua",
+        "value": 50.0
+      },
+      {
+        "type": "type_armour/tp_building_super.lua",
+        "value": 17.600000381469727
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 23.799999237060547
+      }
+    ],
+    "requirements": [
+      {
+        "slot": "required_2",
+        "kind": "requirements/global_required_addon.lua",
+        "global_addon_name": "addons/tyranids_hq_addon_2.lua",
+        "is_display_requirement": false
+      },
+      {
+        "slot": "required_3",
+        "kind": "requirements/required_structure.lua",
+        "structure_name": "ebps/races/tyranids/structures/tyranids_biomorph_hive.lua",
+        "is_display_requirement": false
+      }
+    ],
+    "cost": {
+      "requisition": 20.0,
+      "power": 70.0
+    },
+    "build_time": 1.600000023841858,
+    "name_id": "$16027105",
+    "name": "Toxin Spore Mine"
+  },
+  {
+    "id": "weapon/tyranids_claw_genestealer.lua",
+    "source": "weapon/tyranids_claw_genestealer.rgd",
+    "editor_source": "weapon/tyranids_claw_genestealer.lua",
+    "melee_weapon": true,
+    "accuracy": 1.0,
+    "accuracy_reduction_when_moving": 0.0,
+    "reload_time": 1.0,
+    "setup_time": 0.0,
+    "life_leech_damage": 0.0,
+    "max_damage": 78.0,
+    "min_damage": 62.0,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 0.0,
+    "morale_damage": 8.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 50.0
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 32.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 35.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 25.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 5.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 11.899999618530273
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 11.0
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 18.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 12.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_armour.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 39.29999923706055
+      }
+    ],
+    "requirements": [],
+    "cost": {
+      "requisition": 0.0,
+      "power": 0.0
+    },
+    "build_time": 0.0,
+    "name_id": "$0",
+    "name": null
+  },
+  {
+    "id": "weapon/tyranids_deathspitter_khazi_carnifex.lua",
+    "source": "weapon/tyranids_deathspitter_khazi_carnifex.rgd",
+    "editor_source": "weapon/tyranids_deathspitter_khazi_carnifex.lua",
+    "melee_weapon": false,
+    "accuracy": 0.550000011920929,
+    "accuracy_reduction_when_moving": 0.4000000059604645,
+    "reload_time": 5.0,
+    "max_range": 35.0,
+    "min_range": 0.0,
+    "setup_time": 0.0,
+    "can_attack_air_units": true,
+    "can_attack_ground_units": true,
+    "life_leech_damage": 0.0,
+    "max_damage": 450.0,
+    "min_damage": 320.0,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 2.0,
+    "morale_damage": 30.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 58.29999923706055
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 63.79999923706055
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 37.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 40.20000076293945
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 25.100000381469727
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 20.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 24.100000381469727
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 35.0
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 18.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 45.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 30.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 12.0
+      },
+      {
+        "type": "type_armour/tp_air_med.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 54.79999923706055
+      }
+    ],
+    "requirements": [],
+    "cost": {
+      "requisition": 70.0,
+      "power": 0.0
+    },
+    "build_time": 2.0,
+    "name_id": "$16027045",
+    "name": "Deathspitter"
+  },
+  {
+    "id": "weapon/tyranids_deathspitter_ravener.lua",
+    "source": "weapon/tyranids_deathspitter_ravener.rgd",
+    "editor_source": "weapon/tyranids_deathspitter_ravener.lua",
+    "melee_weapon": false,
+    "accuracy": 0.550000011920929,
+    "accuracy_reduction_when_moving": 0.4000000059604645,
+    "reload_time": 4.0,
+    "max_range": 35.0,
+    "min_range": 0.0,
+    "setup_time": 0.0,
+    "can_attack_air_units": true,
+    "can_attack_ground_units": true,
+    "life_leech_damage": 0.0,
+    "max_damage": 100.0,
+    "min_damage": 60.0,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 2.0,
+    "morale_damage": 5.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 58.29999923706055
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 63.79999923706055
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 37.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 40.20000076293945
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 25.100000381469727
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 10.300000190734863
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 18.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_air_med.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 43.79999923706055
+      }
+    ],
+    "requirements": [
+      {
+        "slot": "required_2",
+        "kind": "requirements/global_required_addon.lua",
+        "global_addon_name": "addons/tyranids_hq_addon_1.lua",
+        "is_display_requirement": false
+      },
+      {
+        "slot": "required_3",
+        "kind": "requirements/required_structure.lua",
+        "structure_name": "ebps/races/tyranids/structures/tyranids_biomorph_hive.lua",
+        "is_display_requirement": false
+      }
+    ],
+    "cost": {
+      "requisition": 35.0,
+      "power": 0.0
+    },
+    "build_time": 2.0,
+    "name_id": "$16027025",
+    "name": "Barbed Strangler"
+  },
+  {
+    "id": "weapon/tyranids_deathspitter_warrior.lua",
+    "source": "weapon/tyranids_deathspitter_warrior.rgd",
+    "editor_source": "weapon/tyranids_deathspitter_warrior.lua",
+    "melee_weapon": false,
+    "accuracy": 1.0,
+    "accuracy_reduction_when_moving": 1.0,
+    "reload_time": 5.0,
+    "max_range": 40.0,
+    "min_range": 0.0,
+    "setup_time": 0.0,
+    "can_attack_air_units": true,
+    "can_attack_ground_units": true,
+    "life_leech_damage": 0.0,
+    "max_damage": 225.0,
+    "min_damage": 145.0,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 2.0,
+    "morale_damage": 18.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 40.0
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 40.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 35.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 40.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 24.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 10.300000190734863
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 7.5
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 5.5
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_air_med.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 31.299999237060547
+      }
+    ],
+    "requirements": [
+      {
+        "slot": "required_2",
+        "kind": "requirements/global_required_addon.lua",
+        "global_addon_name": "addons/tyranids_hq_addon_1.lua",
+        "is_display_requirement": false
+      },
+      {
+        "slot": "required_3",
+        "kind": "requirements/required_structure.lua",
+        "structure_name": "ebps/races/tyranids/structures/tyranids_biomorph_hive.lua",
+        "is_display_requirement": false
+      }
+    ],
+    "cost": {
+      "requisition": 20.0,
+      "power": 0.0
+    },
+    "build_time": 2.0,
+    "name_id": "$16027045",
+    "name": "Deathspitter"
+  },
+  {
+    "id": "weapon/tyranids_devourer_gaunt.lua",
+    "source": "weapon/tyranids_devourer_gaunt.rgd",
+    "editor_source": "weapon/tyranids_devourer_gaunt.lua",
+    "melee_weapon": false,
+    "accuracy": 0.6200000047683716,
+    "accuracy_reduction_when_moving": 0.3499999940395355,
+    "reload_time": 0.30000001192092896,
+    "max_range": 28.0,
+    "min_range": 0.0,
+    "setup_time": 0.0,
+    "can_attack_air_units": true,
+    "can_attack_ground_units": true,
+    "life_leech_damage": 0.0,
+    "max_damage": 17.0,
+    "min_damage": 12.5,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 0.0,
+    "morale_damage": 2.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 40.0
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 50.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 41.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 45.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 35.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 20.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 5.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 16.5
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 8.5
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 18.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 5.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 1.0
+      },
+      {
+        "type": "type_armour/tp_air_med.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 40.0
+      }
+    ],
+    "requirements": [
+      {
+        "slot": "required_1",
+        "kind": "requirements/required_research.lua",
+        "research_must_not_be_complete": false,
+        "hide_the_button_when_failed": false,
+        "research_name": "research/tyranids_gaunt_devourer_research.lua",
+        "is_display_requirement": false
+      }
+    ],
+    "cost": {
+      "requisition": 10.0,
+      "power": 0.0
+    },
+    "build_time": 1.0,
+    "name_id": "$16027015",
+    "name": "Devourer"
+  },
+  {
+    "id": "weapon/tyranids_devourer_hivetyrant.lua",
+    "source": "weapon/tyranids_devourer_hivetyrant.rgd",
+    "editor_source": "weapon/tyranids_devourer_hivetyrant.lua",
+    "melee_weapon": false,
+    "accuracy": 0.6499999761581421,
+    "accuracy_reduction_when_moving": 0.5,
+    "reload_time": 0.4000000059604645,
+    "max_range": 28.0,
+    "min_range": 0.0,
+    "setup_time": 0.0,
+    "can_attack_air_units": true,
+    "can_attack_ground_units": true,
+    "life_leech_damage": 0.0,
+    "max_damage": 112.0,
+    "min_damage": 82.0,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 0.0,
+    "morale_damage": 10.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 40.0
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 50.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 28.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 30.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 20.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 12.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 17.0
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 11.100000381469727
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 22.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 25.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 12.5
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 5.0
+      },
+      {
+        "type": "type_armour/tp_air_med.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 36.29999923706055
+      }
+    ],
+    "requirements": [],
+    "cost": {
+      "requisition": 25.0,
+      "power": 0.0
+    },
+    "build_time": 2.4000000953674316,
+    "name_id": "$16027015",
+    "name": "Devourer"
+  },
+  {
+    "id": "weapon/tyranids_devourer_khazi_carnifex.lua",
+    "source": "weapon/tyranids_devourer_khazi_carnifex.rgd",
+    "editor_source": "weapon/tyranids_devourer_khazi_carnifex.lua",
+    "melee_weapon": false,
+    "accuracy": 0.75,
+    "accuracy_reduction_when_moving": 0.44999998807907104,
+    "reload_time": 0.30000001192092896,
+    "max_range": 28.0,
+    "min_range": 0.0,
+    "setup_time": 0.0,
+    "can_attack_air_units": true,
+    "can_attack_ground_units": true,
+    "life_leech_damage": 0.0,
+    "max_damage": 35.0,
+    "min_damage": 28.0,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 0.0,
+    "morale_damage": 5.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 40.0
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 50.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 41.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 45.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 25.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 40.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 25.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 28.299999237060547
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 25.0
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 18.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 25.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 20.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_air_med.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 45.0
+      }
+    ],
+    "requirements": [],
+    "cost": {
+      "requisition": 25.0,
+      "power": 0.0
+    },
+    "build_time": 1.399999976158142,
+    "name_id": "$16027015",
+    "name": "Devourer"
+  },
+  {
+    "id": "weapon/tyranids_devourer_warrior.lua",
+    "source": "weapon/tyranids_devourer_warrior.rgd",
+    "editor_source": "weapon/tyranids_devourer_warrior.lua",
+    "melee_weapon": false,
+    "accuracy": 0.6000000238418579,
+    "accuracy_reduction_when_moving": 0.25,
+    "reload_time": 0.4000000059604645,
+    "max_range": 27.5,
+    "min_range": 0.0,
+    "setup_time": 0.0,
+    "can_attack_air_units": true,
+    "can_attack_ground_units": true,
+    "life_leech_damage": 0.0,
+    "max_damage": 52.0,
+    "min_damage": 42.0,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 0.0,
+    "morale_damage": 5.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 50.0
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 55.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 45.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 50.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 30.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 12.800000190734863
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 7.5
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 7.5
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 1.5
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_air_med.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 43.0
+      }
+    ],
+    "requirements": [
+      {
+        "slot": "required_2",
+        "kind": "requirements/global_required_addon.lua",
+        "global_addon_name": "addons/tyranids_hq_addon_1.lua",
+        "is_display_requirement": false
+      },
+      {
+        "slot": "required_3",
+        "kind": "requirements/required_structure.lua",
+        "structure_name": "ebps/races/tyranids/structures/tyranids_biomorph_hive.lua",
+        "is_display_requirement": false
+      }
+    ],
+    "cost": {
+      "requisition": 25.0,
+      "power": 0.0
+    },
+    "build_time": 1.399999976158142,
+    "name_id": "$16027015",
+    "name": "Devourer"
+  },
+  {
+    "id": "weapon/tyranids_fleshborer_gargoyle.lua",
+    "source": "weapon/tyranids_fleshborer_gargoyle.rgd",
+    "editor_source": "weapon/tyranids_fleshborer_gargoyle.lua",
+    "melee_weapon": false,
+    "accuracy": 0.6200000047683716,
+    "accuracy_reduction_when_moving": 0.3499999940395355,
+    "reload_time": 0.30000001192092896,
+    "max_range": 28.0,
+    "min_range": 0.0,
+    "setup_time": 0.0,
+    "can_attack_air_units": true,
+    "can_attack_ground_units": true,
+    "life_leech_damage": 0.0,
+    "max_damage": 17.0,
+    "min_damage": 12.5,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 0.0,
+    "morale_damage": 2.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 20.0
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 23.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 19.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 23.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 21.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 8.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 3.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 1.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 10.600000381469727
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 2.299999952316284
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 8.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 3.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 2.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 1.0
+      },
+      {
+        "type": "type_armour/tp_air_med.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 40.0
+      }
+    ],
+    "requirements": [
+      {
+        "slot": "required_1",
+        "kind": "requirements/required_research.lua",
+        "research_must_not_be_complete": false,
+        "hide_the_button_when_failed": false,
+        "research_name": "research/tyranids_gaunt_devourer_research.lua",
+        "is_display_requirement": false
+      }
+    ],
+    "cost": {
+      "requisition": 10.0,
+      "power": 0.0
+    },
+    "build_time": 1.0,
+    "name_id": "$16027015",
+    "name": "Devourer"
+  },
+  {
+    "id": "weapon/tyranids_fleshborer_gaunt.lua",
+    "source": "weapon/tyranids_fleshborer_gaunt.rgd",
+    "editor_source": "weapon/tyranids_fleshborer_gaunt.lua",
+    "melee_weapon": false,
+    "accuracy": 0.6000000238418579,
+    "accuracy_reduction_when_moving": 0.3499999940395355,
+    "reload_time": 0.4000000059604645,
+    "max_range": 25.0,
+    "min_range": 0.0,
+    "setup_time": 0.0,
+    "can_attack_air_units": true,
+    "can_attack_ground_units": true,
+    "life_leech_damage": 0.0,
+    "max_damage": 11.0,
+    "min_damage": 9.0,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 2.0,
+    "morale_damage": 1.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 55.0
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 75.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 51.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 55.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 38.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 14.600000381469727
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 7.5
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 18.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_armour.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 54.29999923706055
+      }
+    ],
+    "requirements": [],
+    "cost": {
+      "requisition": 0.0,
+      "power": 0.0
+    },
+    "build_time": 0.0,
+    "name_id": "$16027010",
+    "name": "Fleshborer"
+  },
+  {
+    "id": "weapon/tyranids_melee_broodlord.lua",
+    "source": "weapon/tyranids_melee_broodlord.rgd",
+    "editor_source": "weapon/tyranids_melee_broodlord.lua",
+    "melee_weapon": true,
+    "accuracy": 1.0,
+    "accuracy_reduction_when_moving": 0.0,
+    "reload_time": 1.0,
+    "setup_time": 0.0,
+    "life_leech_damage": 0.0,
+    "max_damage": 480.0,
+    "min_damage": 369.0,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 0.0,
+    "morale_damage": 30.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 50.0
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 52.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 55.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 40.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 20.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 18.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 30.100000381469727
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 20.0
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 35.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 5.0
+      },
+      {
+        "type": "type_armour/tp_armour.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_living_metal.lua",
+        "value": 9.600000381469727
+      },
+      {
+        "type": "type_armour/tp_titan.lua",
+        "value": 8.0
+      },
+      {
+        "type": "type_armour/tp_building_super.lua",
+        "value": 4.400000095367432
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 53.79999923706055
+      }
+    ],
+    "requirements": [],
+    "cost": {
+      "requisition": 0.0,
+      "power": 0.0
+    },
+    "build_time": 0.0,
+    "name_id": "$0",
+    "name": null
+  },
+  {
+    "id": "weapon/tyranids_melee_carnifex.lua",
+    "source": "weapon/tyranids_melee_carnifex.rgd",
+    "editor_source": "weapon/tyranids_melee_carnifex.lua",
+    "melee_weapon": true,
+    "accuracy": 1.0,
+    "accuracy_reduction_when_moving": 0.0,
+    "reload_time": 1.0,
+    "setup_time": 0.0,
+    "life_leech_damage": 0.0,
+    "max_damage": 162.39999389648438,
+    "min_damage": 134.39999389648438,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 10.0,
+    "morale_damage": 60.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 52.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 50.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 45.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 25.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 37.70000076293945
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 12.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 28.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 17.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 8.0
+      },
+      {
+        "type": "type_armour/tp_armour.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_living_metal.lua",
+        "value": 15.5
+      },
+      {
+        "type": "type_armour/tp_titan.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_building_super.lua",
+        "value": 7.0
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 52.0
+      }
+    ],
+    "requirements": [],
+    "cost": {
+      "requisition": 0.0,
+      "power": 0.0
+    },
+    "build_time": 0.0,
+    "name_id": "$0",
+    "name": null
+  },
+  {
+    "id": "weapon/tyranids_melee_carnifex_crushclaw.lua",
+    "source": "weapon/tyranids_melee_carnifex_crushclaw.rgd",
+    "editor_source": "weapon/tyranids_melee_carnifex_crushclaw.lua",
+    "melee_weapon": true,
+    "accuracy": 1.0,
+    "accuracy_reduction_when_moving": 0.0,
+    "reload_time": 1.0,
+    "setup_time": 0.0,
+    "life_leech_damage": 0.0,
+    "max_damage": 240.60000610351562,
+    "min_damage": 189.60000610351562,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 12.0,
+    "morale_damage": 90.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 80.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 63.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 70.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 65.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 65.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 30.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 52.29999923706055
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 30.0
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 35.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_armour.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_living_metal.lua",
+        "value": 19.200000762939453
+      },
+      {
+        "type": "type_armour/tp_titan.lua",
+        "value": 16.799999237060547
+      },
+      {
+        "type": "type_armour/tp_building_super.lua",
+        "value": 13.199999809265137
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 70.0
+      }
+    ],
+    "requirements": [],
+    "cost": {
+      "requisition": 100.0,
+      "power": 0.0
+    },
+    "build_time": 2.0,
+    "name_id": "Crush Claw",
+    "name": null
+  },
+  {
+    "id": "weapon/tyranids_melee_hiero.lua",
+    "source": "weapon/tyranids_melee_hiero.rgd",
+    "editor_source": "weapon/tyranids_melee_hiero.lua",
+    "melee_weapon": true,
+    "accuracy": 1.0,
+    "accuracy_reduction_when_moving": 0.0,
+    "reload_time": 3.0,
+    "setup_time": 0.0,
+    "life_leech_damage": 0.0,
+    "max_damage": 2378.0,
+    "min_damage": 1898.0,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 14.0,
+    "morale_damage": 300.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 52.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 80.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 40.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 56.20000076293945
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 40.0
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 18.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 75.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 40.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 20.0
+      },
+      {
+        "type": "type_armour/tp_armour.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_living_metal.lua",
+        "value": 36.0
+      },
+      {
+        "type": "type_armour/tp_titan.lua",
+        "value": 40.0
+      },
+      {
+        "type": "type_armour/tp_building_super.lua",
+        "value": 17.600000381469727
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 63.79999923706055
+      }
+    ],
+    "requirements": [],
+    "cost": {
+      "requisition": 0.0,
+      "power": 0.0
+    },
+    "build_time": 0.0,
+    "name_id": "$0",
+    "name": null
+  },
+  {
+    "id": "weapon/tyranids_melee_hiero_improved.lua",
+    "source": "weapon/tyranids_melee_hiero_improved.rgd",
+    "editor_source": "weapon/tyranids_melee_hiero_improved.lua",
+    "melee_weapon": true,
+    "accuracy": 1.0,
+    "accuracy_reduction_when_moving": 0.0,
+    "reload_time": 3.0,
+    "setup_time": 0.0,
+    "life_leech_damage": 0.0,
+    "max_damage": 3091.0,
+    "min_damage": 2372.0,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 18.0,
+    "morale_damage": 400.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 52.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 80.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 40.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 56.20000076293945
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 40.0
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 18.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 75.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 40.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 20.0
+      },
+      {
+        "type": "type_armour/tp_armour.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_living_metal.lua",
+        "value": 36.0
+      },
+      {
+        "type": "type_armour/tp_titan.lua",
+        "value": 40.0
+      },
+      {
+        "type": "type_armour/tp_building_super.lua",
+        "value": 17.600000381469727
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 63.79999923706055
+      }
+    ],
+    "requirements": [],
+    "cost": {
+      "requisition": 200.0,
+      "power": 0.0
+    },
+    "build_time": 15.0,
+    "name_id": "Tyrant Scyth Blade (Right)",
+    "name": null
+  },
+  {
+    "id": "weapon/tyranids_melee_hiero_improved_left.lua",
+    "source": "weapon/tyranids_melee_hiero_improved_left.rgd",
+    "editor_source": "weapon/tyranids_melee_hiero_improved_left.lua",
+    "melee_weapon": true,
+    "accuracy": 1.0,
+    "accuracy_reduction_when_moving": 0.0,
+    "reload_time": 3.0,
+    "setup_time": 0.0,
+    "life_leech_damage": 0.0,
+    "max_damage": 3091.0,
+    "min_damage": 2372.0,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 18.0,
+    "morale_damage": 400.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 52.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 80.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 40.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 56.20000076293945
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 40.0
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 18.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 75.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 40.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 20.0
+      },
+      {
+        "type": "type_armour/tp_armour.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_living_metal.lua",
+        "value": 36.0
+      },
+      {
+        "type": "type_armour/tp_titan.lua",
+        "value": 40.0
+      },
+      {
+        "type": "type_armour/tp_building_super.lua",
+        "value": 17.600000381469727
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 63.79999923706055
+      }
+    ],
+    "requirements": [],
+    "cost": {
+      "requisition": 200.0,
+      "power": 0.0
+    },
+    "build_time": 15.0,
+    "name_id": "Tyrant Scyth Blade (Left)",
+    "name": null
+  },
+  {
+    "id": "weapon/tyranids_melee_hivetyrant.lua",
+    "source": "weapon/tyranids_melee_hivetyrant.rgd",
+    "editor_source": "weapon/tyranids_melee_hivetyrant.lua",
+    "melee_weapon": true,
+    "accuracy": 1.0,
+    "accuracy_reduction_when_moving": 0.0,
+    "reload_time": 1.0,
+    "setup_time": 0.0,
+    "life_leech_damage": 0.0,
+    "max_damage": 255.0,
+    "min_damage": 186.0,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 0.0,
+    "morale_damage": 30.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 50.0
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 52.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 45.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 20.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 2.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 20.899999618530273
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 11.0
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 36.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 20.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 5.0
+      },
+      {
+        "type": "type_armour/tp_armour.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_living_metal.lua",
+        "value": 5.400000095367432
+      },
+      {
+        "type": "type_armour/tp_titan.lua",
+        "value": 7.5
+      },
+      {
+        "type": "type_armour/tp_building_super.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 50.0
+      }
+    ],
+    "requirements": [],
+    "cost": {
+      "requisition": 0.0,
+      "power": 0.0
+    },
+    "build_time": 0.0,
+    "name_id": "$0",
+    "name": null
+  },
+  {
+    "id": "weapon/tyranids_melee_hormagaunt.lua",
+    "source": "weapon/tyranids_melee_hormagaunt.rgd",
+    "editor_source": "weapon/tyranids_melee_hormagaunt.lua",
+    "melee_weapon": true,
+    "accuracy": 1.0,
+    "accuracy_reduction_when_moving": 0.0,
+    "reload_time": 0.6000000238418579,
+    "setup_time": 0.0,
+    "life_leech_damage": 0.0,
+    "max_damage": 14.800000190734863,
+    "min_damage": 11.699999809265137,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 0.0,
+    "morale_damage": 4.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 40.79999923706055
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 65.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 41.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 45.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 30.899999618530273
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 18.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 1.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 14.0
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 11.0
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 18.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 18.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_armour.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 45.79999923706055
+      }
+    ],
+    "requirements": [],
+    "cost": {
+      "requisition": 0.0,
+      "power": 0.0
+    },
+    "build_time": 0.0,
+    "name_id": "$0",
+    "name": null
+  },
+  {
+    "id": "weapon/tyranids_melee_lictor.lua",
+    "source": "weapon/tyranids_melee_lictor.rgd",
+    "editor_source": "weapon/tyranids_melee_lictor.lua",
+    "melee_weapon": true,
+    "accuracy": 1.0,
+    "accuracy_reduction_when_moving": 0.0,
+    "reload_time": 1.0,
+    "setup_time": 0.0,
+    "life_leech_damage": 0.0,
+    "max_damage": 94.5,
+    "min_damage": 71.0999984741211,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 6.0,
+    "morale_damage": 30.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 40.0
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 50.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 52.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 45.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 7.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 13.800000190734863
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 20.0
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 8.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 6.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 3.0
+      },
+      {
+        "type": "type_armour/tp_armour.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 47.0
+      }
+    ],
+    "requirements": [],
+    "cost": {
+      "requisition": 0.0,
+      "power": 0.0
+    },
+    "build_time": 0.0,
+    "name_id": "$0",
+    "name": null
+  },
+  {
+    "id": "weapon/tyranids_melee_lictor_alpha.lua",
+    "source": "weapon/tyranids_melee_lictor_alpha.rgd",
+    "editor_source": "weapon/tyranids_melee_lictor_alpha.lua",
+    "melee_weapon": true,
+    "accuracy": 1.0,
+    "accuracy_reduction_when_moving": 0.0,
+    "reload_time": 0.6000000238418579,
+    "setup_time": 0.0,
+    "life_leech_damage": 0.0,
+    "max_damage": 100.0,
+    "min_damage": 80.0,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 0.0,
+    "morale_damage": 30.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 40.0
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 50.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 50.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 55.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 35.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 20.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 5.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 2.5
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 16.700000762939453
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 45.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 7.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 4.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_armour.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 43.0
+      }
+    ],
+    "requirements": [],
+    "cost": {
+      "requisition": 0.0,
+      "power": 0.0
+    },
+    "build_time": 0.0,
+    "name_id": "$0",
+    "name": null
+  },
+  {
+    "id": "weapon/tyranids_melee_ravener.lua",
+    "source": "weapon/tyranids_melee_ravener.rgd",
+    "editor_source": "weapon/tyranids_melee_ravener.lua",
+    "melee_weapon": true,
+    "accuracy": 1.0,
+    "accuracy_reduction_when_moving": 0.0,
+    "reload_time": 0.6000000238418579,
+    "setup_time": 0.0,
+    "life_leech_damage": 0.0,
+    "max_damage": 15.199999809265137,
+    "min_damage": 12.0,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 0.0,
+    "morale_damage": 4.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 51.29999923706055
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 67.9000015258789
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 48.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 53.900001525878906
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 38.5
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 30.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 5.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 19.600000381469727
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 11.0
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 18.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 18.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 2.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_armour.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 49.20000076293945
+      }
+    ],
+    "requirements": [],
+    "cost": {
+      "requisition": 0.0,
+      "power": 0.0
+    },
+    "build_time": 0.0,
+    "name_id": "$0",
+    "name": null
+  },
+  {
+    "id": "weapon/tyranids_melee_ravener_rend.lua",
+    "source": "weapon/tyranids_melee_ravener_rend.rgd",
+    "editor_source": "weapon/tyranids_melee_ravener_rend.lua",
+    "melee_weapon": true,
+    "accuracy": 1.0,
+    "accuracy_reduction_when_moving": 0.0,
+    "reload_time": 1.0,
+    "setup_time": 0.0,
+    "life_leech_damage": 0.0,
+    "max_damage": 71.19999694824219,
+    "min_damage": 53.599998474121094,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 0.0,
+    "morale_damage": 19.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 50.0
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 75.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 67.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 75.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 55.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 25.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 43.79999923706055
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 30.0
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 18.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 20.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 5.0
+      },
+      {
+        "type": "type_armour/tp_armour.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_living_metal.lua",
+        "value": 15.399999618530273
+      },
+      {
+        "type": "type_armour/tp_titan.lua",
+        "value": 16.0
+      },
+      {
+        "type": "type_armour/tp_building_super.lua",
+        "value": 4.400000095367432
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 61.29999923706055
+      }
+    ],
+    "requirements": [
+      {
+        "slot": "required_2",
+        "kind": "requirements/global_required_addon.lua",
+        "global_addon_name": "addons/tyranids_hq_addon_1.lua",
+        "is_display_requirement": false
+      }
+    ],
+    "cost": {
+      "requisition": 20.0,
+      "power": 0.0
+    },
+    "build_time": 2.0,
+    "name_id": "$16027090",
+    "name": "Rending Claws"
+  },
+  {
+    "id": "weapon/tyranids_melee_ripperswarm.lua",
+    "source": "weapon/tyranids_melee_ripperswarm.rgd",
+    "editor_source": "weapon/tyranids_melee_ripperswarm.lua",
+    "melee_weapon": true,
+    "accuracy": 1.0,
+    "accuracy_reduction_when_moving": 0.0,
+    "reload_time": 0.5,
+    "setup_time": 0.0,
+    "life_leech_damage": 0.0,
+    "max_damage": 6.0,
+    "min_damage": 2.0,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 0.0,
+    "morale_damage": 6.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 30.799999237060547
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 50.70000076293945
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 43.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 45.900001525878906
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 30.899999618530273
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 25.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 25.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 25.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 34.5
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 30.0
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 18.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 75.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 50.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 25.0
+      },
+      {
+        "type": "type_armour/tp_armour.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_living_metal.lua",
+        "value": 19.299999237060547
+      },
+      {
+        "type": "type_armour/tp_titan.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_building_super.lua",
+        "value": 22.0
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 54.900001525878906
+      }
+    ],
+    "requirements": [],
+    "cost": {
+      "requisition": 0.0,
+      "power": 0.0
+    },
+    "build_time": 0.0,
+    "name_id": "$0",
+    "name": null
+  },
+  {
+    "id": "weapon/tyranids_melee_spinegaunt.lua",
+    "source": "weapon/tyranids_melee_spinegaunt.rgd",
+    "editor_source": "weapon/tyranids_melee_spinegaunt.lua",
+    "melee_weapon": true,
+    "accuracy": 1.0,
+    "accuracy_reduction_when_moving": 0.0,
+    "reload_time": 1.0,
+    "setup_time": 0.0,
+    "life_leech_damage": 0.0,
+    "max_damage": 23.0,
+    "min_damage": 14.0,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 0.0,
+    "morale_damage": 4.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 40.79999923706055
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 50.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 41.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 45.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 30.899999618530273
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 11.199999809265137
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 7.5
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 18.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_armour.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 38.099998474121094
+      }
+    ],
+    "requirements": [],
+    "cost": {
+      "requisition": 0.0,
+      "power": 0.0
+    },
+    "build_time": 0.0,
+    "name_id": "$0",
+    "name": null
+  },
+  {
+    "id": "weapon/tyranids_melee_swarmlord.lua",
+    "source": "weapon/tyranids_melee_swarmlord.rgd",
+    "editor_source": "weapon/tyranids_melee_swarmlord.lua",
+    "melee_weapon": true,
+    "accuracy": 1.0,
+    "accuracy_reduction_when_moving": 0.0,
+    "reload_time": 1.0,
+    "setup_time": 0.0,
+    "life_leech_damage": 0.0,
+    "max_damage": 472.5,
+    "min_damage": 307.5,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 6.0,
+    "morale_damage": 80.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 75.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 67.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 75.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 55.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 35.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 58.099998474121094
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 50.0
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 50.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 80.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 70.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 25.0
+      },
+      {
+        "type": "type_armour/tp_armour.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_living_metal.lua",
+        "value": 44.0
+      },
+      {
+        "type": "type_armour/tp_titan.lua",
+        "value": 50.0
+      },
+      {
+        "type": "type_armour/tp_building_super.lua",
+        "value": 22.0
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 70.0
+      }
+    ],
+    "requirements": [],
+    "cost": {
+      "requisition": 0.0,
+      "power": 0.0
+    },
+    "build_time": 0.0,
+    "name_id": "$0",
+    "name": null
+  },
+  {
+    "id": "weapon/tyranids_melee_termagant.lua",
+    "source": "weapon/tyranids_melee_termagant.rgd",
+    "editor_source": "weapon/tyranids_melee_termagant.lua",
+    "melee_weapon": true,
+    "accuracy": 1.0,
+    "accuracy_reduction_when_moving": 0.0,
+    "reload_time": 1.0,
+    "setup_time": 0.0,
+    "life_leech_damage": 0.0,
+    "max_damage": 13.0,
+    "min_damage": 7.0,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 0.0,
+    "morale_damage": 7.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 40.79999923706055
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 50.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 41.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 45.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 30.899999618530273
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 11.199999809265137
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 11.0
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 18.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_armour.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 38.099998474121094
+      }
+    ],
+    "requirements": [],
+    "cost": {
+      "requisition": 0.0,
+      "power": 0.0
+    },
+    "build_time": 0.0,
+    "name_id": "$0",
+    "name": null
+  },
+  {
+    "id": "weapon/tyranids_melee_trygon.lua",
+    "source": "weapon/tyranids_melee_trygon.rgd",
+    "editor_source": "weapon/tyranids_melee_trygon.lua",
+    "melee_weapon": true,
+    "accuracy": 1.0,
+    "accuracy_reduction_when_moving": 0.0,
+    "reload_time": 1.0,
+    "setup_time": 0.0,
+    "life_leech_damage": 0.0,
+    "max_damage": 149.5,
+    "min_damage": 123.5,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 10.0,
+    "morale_damage": 40.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 52.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 50.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 30.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 43.70000076293945
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 35.0
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 12.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 50.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 19.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 5.0
+      },
+      {
+        "type": "type_armour/tp_armour.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_living_metal.lua",
+        "value": 16.899999618530273
+      },
+      {
+        "type": "type_armour/tp_titan.lua",
+        "value": 16.5
+      },
+      {
+        "type": "type_armour/tp_building_super.lua",
+        "value": 4.400000095367432
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 57.5
+      }
+    ],
+    "requirements": [],
+    "cost": {
+      "requisition": 0.0,
+      "power": 0.0
+    },
+    "build_time": 0.0,
+    "name_id": "$0",
+    "name": null
+  },
+  {
+    "id": "weapon/tyranids_melee_trygon_crushclaw.lua",
+    "source": "weapon/tyranids_melee_trygon_crushclaw.rgd",
+    "editor_source": "weapon/tyranids_melee_trygon_crushclaw.lua",
+    "melee_weapon": true,
+    "accuracy": 1.0,
+    "accuracy_reduction_when_moving": 0.0,
+    "reload_time": 1.0,
+    "setup_time": 0.0,
+    "life_leech_damage": 0.0,
+    "max_damage": 188.5,
+    "min_damage": 146.89999389648438,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 10.0,
+    "morale_damage": 60.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 52.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 50.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 30.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 46.599998474121094
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 35.0
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 18.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 70.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 25.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_armour.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_living_metal.lua",
+        "value": 20.100000381469727
+      },
+      {
+        "type": "type_armour/tp_titan.lua",
+        "value": 18.600000381469727
+      },
+      {
+        "type": "type_armour/tp_building_super.lua",
+        "value": 13.199999809265137
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 62.5
+      }
+    ],
+    "requirements": [
+      {
+        "slot": "required_2",
+        "kind": "requirements/required_research.lua",
+        "research_must_not_be_complete": false,
+        "hide_the_button_when_failed": false,
+        "research_name": "research/tyranids_assimilation_research.lua",
+        "is_display_requirement": false
+      }
+    ],
+    "cost": {
+      "requisition": 100.0,
+      "power": 0.0
+    },
+    "build_time": 6.0,
+    "name_id": "Crush Claw",
+    "name": null
+  },
+  {
+    "id": "weapon/tyranids_melee_tyrant_guard.lua",
+    "source": "weapon/tyranids_melee_tyrant_guard.rgd",
+    "editor_source": "weapon/tyranids_melee_tyrant_guard.lua",
+    "melee_weapon": true,
+    "accuracy": 1.0,
+    "accuracy_reduction_when_moving": 0.0,
+    "reload_time": 1.0,
+    "setup_time": 0.0,
+    "max_damage": 435.0,
+    "min_damage": 335.0,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 0.0,
+    "morale_damage": 45.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 45.0
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 45.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 35.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 40.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 25.0
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 44.20000076293945
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 20.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 40.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 25.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 20.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 20.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 8.0
+      },
+      {
+        "type": "type_armour/tp_armour.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_living_metal.lua",
+        "value": 10.5
+      },
+      {
+        "type": "type_armour/tp_titan.lua",
+        "value": 7.5
+      },
+      {
+        "type": "type_armour/tp_building_super.lua",
+        "value": 7.0
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 40.0
+      }
+    ],
+    "requirements": [],
+    "cost": {
+      "requisition": 0.0,
+      "power": 0.0
+    },
+    "build_time": 0.0,
+    "name_id": "$98130",
+    "name": null
+  },
+  {
+    "id": "weapon/tyranids_melee_tyrant_guard_crushclaw.lua",
+    "source": "weapon/tyranids_melee_tyrant_guard_crushclaw.rgd",
+    "editor_source": "weapon/tyranids_melee_tyrant_guard_crushclaw.lua",
+    "melee_weapon": true,
+    "accuracy": 0.8500000238418579,
+    "accuracy_reduction_when_moving": 0.0,
+    "reload_time": 1.0,
+    "setup_time": 0.0,
+    "max_damage": 535.0,
+    "min_damage": 375.0,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 4.0,
+    "morale_damage": 65.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 45.0
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 65.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 35.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 40.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 25.0
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 56.20000076293945
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 20.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 45.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 35.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 25.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 20.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_armour.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_living_metal.lua",
+        "value": 10.5
+      },
+      {
+        "type": "type_armour/tp_titan.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_building_super.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 40.0
+      }
+    ],
+    "requirements": [
+      {
+        "slot": "required_2",
+        "kind": "requirements/global_required_addon.lua",
+        "global_addon_name": "addons/tyranids_hq_addon_2.lua",
+        "is_display_requirement": false
+      }
+    ],
+    "cost": {
+      "requisition": 100.0,
+      "power": 0.0
+    },
+    "build_time": 2.0,
+    "name_id": "Crush Claw",
+    "name": null
+  },
+  {
+    "id": "weapon/tyranids_melee_uberfex.lua",
+    "source": "weapon/tyranids_melee_uberfex.rgd",
+    "editor_source": "weapon/tyranids_melee_uberfex.lua",
+    "melee_weapon": true,
+    "accuracy": 1.0,
+    "accuracy_reduction_when_moving": 0.0,
+    "reload_time": 2.0,
+    "setup_time": 0.0,
+    "life_leech_damage": 0.0,
+    "max_damage": 765.0,
+    "min_damage": 637.5,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 8.0,
+    "morale_damage": 150.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 80.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 63.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 70.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 65.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 65.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 30.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 52.29999923706055
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 45.0
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 35.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_armour.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_living_metal.lua",
+        "value": 19.200000762939453
+      },
+      {
+        "type": "type_armour/tp_titan.lua",
+        "value": 16.799999237060547
+      },
+      {
+        "type": "type_armour/tp_building_super.lua",
+        "value": 13.199999809265137
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 70.0
+      }
+    ],
+    "requirements": [],
+    "cost": {
+      "requisition": 100.0,
+      "power": 0.0
+    },
+    "build_time": 2.0,
+    "name_id": "$0",
+    "name": null
+  },
+  {
+    "id": "weapon/tyranids_melee_uberfex_crushclaw.lua",
+    "source": "weapon/tyranids_melee_uberfex_crushclaw.rgd",
+    "editor_source": "weapon/tyranids_melee_uberfex_crushclaw.lua",
+    "melee_weapon": true,
+    "accuracy": 1.0,
+    "accuracy_reduction_when_moving": 0.0,
+    "reload_time": 2.0,
+    "setup_time": 0.0,
+    "life_leech_damage": 0.0,
+    "max_damage": 833.0,
+    "min_damage": 595.0,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 8.0,
+    "morale_damage": 180.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 80.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 63.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 70.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 65.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 50.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 40.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 30.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 49.0
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 45.0
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 55.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 70.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_armour.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_living_metal.lua",
+        "value": 30.0
+      },
+      {
+        "type": "type_armour/tp_titan.lua",
+        "value": 20.0
+      },
+      {
+        "type": "type_armour/tp_building_super.lua",
+        "value": 52.79999923706055
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 70.0
+      }
+    ],
+    "requirements": [
+      {
+        "slot": "required_2",
+        "kind": "requirements/required_research.lua",
+        "research_must_not_be_complete": false,
+        "hide_the_button_when_failed": false,
+        "research_name": "research/tyranids_assimilation_research.lua",
+        "is_display_requirement": false
+      }
+    ],
+    "cost": {
+      "requisition": 275.0,
+      "power": 0.0
+    },
+    "build_time": 15.0,
+    "name_id": "Crush Claw",
+    "name": null
+  },
+  {
+    "id": "weapon/tyranids_melee_warrior.lua",
+    "source": "weapon/tyranids_melee_warrior.rgd",
+    "editor_source": "weapon/tyranids_melee_warrior.lua",
+    "melee_weapon": true,
+    "accuracy": 1.0,
+    "accuracy_reduction_when_moving": 0.0,
+    "reload_time": 1.0,
+    "setup_time": 0.0,
+    "life_leech_damage": 0.0,
+    "max_damage": 57.0,
+    "min_damage": 45.0,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 0.0,
+    "morale_damage": 16.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 22.0
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 50.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 35.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 35.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 35.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 28.899999618530273
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 11.0
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 25.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 5.0
+      },
+      {
+        "type": "type_armour/tp_armour.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 47.5
+      }
+    ],
+    "requirements": [],
+    "cost": {
+      "requisition": 0.0,
+      "power": 0.0
+    },
+    "build_time": 0.0,
+    "name_id": "$0",
+    "name": null
+  },
+  {
+    "id": "weapon/tyranids_melee_warrior_rend.lua",
+    "source": "weapon/tyranids_melee_warrior_rend.rgd",
+    "editor_source": "weapon/tyranids_melee_warrior_rend.lua",
+    "melee_weapon": true,
+    "accuracy": 1.0,
+    "accuracy_reduction_when_moving": 0.0,
+    "reload_time": 1.0,
+    "setup_time": 0.0,
+    "life_leech_damage": 0.0,
+    "max_damage": 85.0,
+    "min_damage": 67.0,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 0.0,
+    "morale_damage": 25.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 35.0
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 45.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 50.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 40.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 40.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 45.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 25.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 32.599998474121094
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 30.0
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 18.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 20.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 5.0
+      },
+      {
+        "type": "type_armour/tp_armour.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_living_metal.lua",
+        "value": 15.399999618530273
+      },
+      {
+        "type": "type_armour/tp_titan.lua",
+        "value": 20.0
+      },
+      {
+        "type": "type_armour/tp_building_super.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 46.29999923706055
+      }
+    ],
+    "requirements": [],
+    "cost": {
+      "requisition": 25.0,
+      "power": 0.0
+    },
+    "build_time": 2.0,
+    "name_id": "$16027090",
+    "name": "Rending Claws"
+  },
+  {
+    "id": "weapon/tyranids_rending_claw_genestealer.lua",
+    "source": "weapon/tyranids_rending_claw_genestealer.rgd",
+    "editor_source": "weapon/tyranids_rending_claw_genestealer.lua",
+    "melee_weapon": true,
+    "accuracy": 1.0,
+    "accuracy_reduction_when_moving": 0.0,
+    "reload_time": 1.0,
+    "setup_time": 0.0,
+    "life_leech_damage": 0.0,
+    "max_damage": 95.0,
+    "min_damage": 75.0,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 0.0,
+    "morale_damage": 12.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 50.0
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 32.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 35.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 25.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 5.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 11.899999618530273
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 11.0
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 18.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 12.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_armour.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 39.29999923706055
+      }
+    ],
+    "requirements": [],
+    "cost": {
+      "requisition": 0.0,
+      "power": 0.0
+    },
+    "build_time": 0.0,
+    "name_id": "$0",
+    "name": null
+  },
+  {
+    "id": "weapon/tyranids_scyth_broodlord.lua",
+    "source": "weapon/tyranids_scyth_broodlord.rgd",
+    "editor_source": "weapon/tyranids_scyth_broodlord.lua",
+    "melee_weapon": true,
+    "accuracy": 1.0,
+    "accuracy_reduction_when_moving": 0.0,
+    "reload_time": 1.0,
+    "setup_time": 0.0,
+    "life_leech_damage": 0.0,
+    "max_damage": 328.0,
+    "min_damage": 275.0,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 10.0,
+    "morale_damage": 45.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 50.0
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 52.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 55.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 40.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 20.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 18.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 30.100000381469727
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 20.0
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 35.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 5.0
+      },
+      {
+        "type": "type_armour/tp_armour.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_living_metal.lua",
+        "value": 9.600000381469727
+      },
+      {
+        "type": "type_armour/tp_titan.lua",
+        "value": 8.0
+      },
+      {
+        "type": "type_armour/tp_building_super.lua",
+        "value": 4.400000095367432
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 53.79999923706055
+      }
+    ],
+    "requirements": [],
+    "cost": {
+      "requisition": 0.0,
+      "power": 0.0
+    },
+    "build_time": 0.0,
+    "name_id": "$0",
+    "name": null
+  },
+  {
+    "id": "weapon/tyranids_scyth_genestealer.lua",
+    "source": "weapon/tyranids_scyth_genestealer.rgd",
+    "editor_source": "weapon/tyranids_scyth_genestealer.lua",
+    "melee_weapon": true,
+    "accuracy": 1.0,
+    "accuracy_reduction_when_moving": 0.0,
+    "reload_time": 1.0,
+    "setup_time": 0.0,
+    "life_leech_damage": 0.0,
+    "max_damage": 155.0,
+    "min_damage": 115.0,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 0.0,
+    "morale_damage": 15.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 50.0
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 75.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 67.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 75.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 40.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 25.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 39.20000076293945
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 40.0
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 18.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 16.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 4.0
+      },
+      {
+        "type": "type_armour/tp_armour.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_living_metal.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_titan.lua",
+        "value": 15.800000190734863
+      },
+      {
+        "type": "type_armour/tp_building_super.lua",
+        "value": 3.5
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 60.29999923706055
+      }
+    ],
+    "requirements": [],
+    "cost": {
+      "requisition": 0.0,
+      "power": 0.0
+    },
+    "build_time": 0.0,
+    "name_id": "$0",
+    "name": null
+  },
+  {
+    "id": "weapon/tyranids_scyth_hivetyrant.lua",
+    "source": "weapon/tyranids_scyth_hivetyrant.rgd",
+    "editor_source": "weapon/tyranids_scyth_hivetyrant.lua",
+    "melee_weapon": true,
+    "accuracy": 1.0,
+    "accuracy_reduction_when_moving": 0.0,
+    "reload_time": 1.0,
+    "setup_time": 0.0,
+    "life_leech_damage": 0.0,
+    "max_damage": 380.0,
+    "min_damage": 245.0,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 0.0,
+    "morale_damage": 60.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 50.0
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 75.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 67.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 75.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 55.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 35.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 46.599998474121094
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 35.0
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 36.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 40.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 20.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_armour.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_living_metal.lua",
+        "value": 18.799999237060547
+      },
+      {
+        "type": "type_armour/tp_titan.lua",
+        "value": 15.800000190734863
+      },
+      {
+        "type": "type_armour/tp_building_super.lua",
+        "value": 8.800000190734863
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 66.30000305175781
+      }
+    ],
+    "requirements": [],
+    "cost": {
+      "requisition": 0.0,
+      "power": 0.0
+    },
+    "build_time": 0.0,
+    "name_id": "$0",
+    "name": null
+  },
+  {
+    "id": "weapon/tyranids_spinefist_carnifex.lua",
+    "source": "weapon/tyranids_spinefist_carnifex.rgd",
+    "editor_source": "weapon/tyranids_spinefist_carnifex.lua",
+    "melee_weapon": true,
+    "accuracy": 1.0,
+    "accuracy_reduction_when_moving": 0.0,
+    "reload_time": 1.0,
+    "setup_time": 0.0,
+    "life_leech_damage": 0.0,
+    "max_damage": 18.0,
+    "min_damage": 9.0,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 10.0,
+    "morale_damage": 10.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 52.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 50.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 45.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 25.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 42.099998474121094
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 12.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 45.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 35.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_armour.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_living_metal.lua",
+        "value": 17.100000381469727
+      },
+      {
+        "type": "type_armour/tp_titan.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_building_super.lua",
+        "value": 13.199999809265137
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 56.29999923706055
+      }
+    ],
+    "requirements": [],
+    "cost": {
+      "requisition": 0.0,
+      "power": 0.0
+    },
+    "build_time": 0.0,
+    "name_id": "$0",
+    "name": null
+  },
+  {
+    "id": "weapon/tyranids_spinefist_gaunt.lua",
+    "source": "weapon/tyranids_spinefist_gaunt.rgd",
+    "editor_source": "weapon/tyranids_spinefist_gaunt.lua",
+    "melee_weapon": false,
+    "accuracy": 0.6499999761581421,
+    "accuracy_reduction_when_moving": 0.44999998807907104,
+    "reload_time": 0.800000011920929,
+    "max_range": 25.0,
+    "min_range": 0.0,
+    "setup_time": 0.0,
+    "can_attack_air_units": true,
+    "can_attack_ground_units": true,
+    "life_leech_damage": 0.0,
+    "max_damage": 11.0,
+    "min_damage": 8.0,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 2.0,
+    "morale_damage": 1.5,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 20.799999237060547
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 43.099998474121094
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 13.899999618530273
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 6.900000095367432
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 2.4000000953674316
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 7.5
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 12.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_air_med.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 22.600000381469727
+      }
+    ],
+    "requirements": [],
+    "cost": {
+      "requisition": 0.0,
+      "power": 0.0
+    },
+    "build_time": 0.0,
+    "name_id": "$16027020",
+    "name": "Spinefist"
+  },
+  {
+    "id": "weapon/tyranids_spore_cluster.lua",
+    "source": "weapon/tyranids_spore_cluster.rgd",
+    "editor_source": "weapon/tyranids_spore_cluster.lua",
+    "melee_weapon": false,
+    "accuracy": 1.0,
+    "accuracy_reduction_when_moving": 0.0,
+    "reload_time": 0.20000000298023224,
+    "max_range": 2.0,
+    "min_range": 0.0,
+    "setup_time": 0.0,
+    "can_attack_air_units": true,
+    "can_attack_ground_units": true,
+    "max_damage": 0.0,
+    "min_damage": 0.0,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 0.0,
+    "morale_damage": 0.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 8.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_armour.lua",
+        "value": 0.0
+      }
+    ],
+    "requirements": [],
+    "cost": {
+      "requisition": 0.0,
+      "power": 0.0
+    },
+    "build_time": 0.0,
+    "name_id": "$16027045",
+    "name": "Deathspitter"
+  },
+  {
+    "id": "weapon/tyranids_turret_mine_hierophant.lua",
+    "source": "weapon/tyranids_turret_mine_hierophant.rgd",
+    "editor_source": "weapon/tyranids_turret_mine_hierophant.lua",
+    "melee_weapon": false,
+    "accuracy": 0.800000011920929,
+    "accuracy_reduction_when_moving": 0.0,
+    "reload_time": 1.0,
+    "max_range": 50.0,
+    "min_range": 0.0,
+    "setup_time": 0.0,
+    "can_attack_air_units": true,
+    "can_attack_ground_units": true,
+    "max_damage": 670.0,
+    "min_damage": 245.0,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 0.0,
+    "morale_damage": 30.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 75.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 50.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 37.29999923706055
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 30.0
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 18.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 20.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_air_med.lua",
+        "value": 80.0
+      },
+      {
+        "type": "type_armour/tp_living_metal.lua",
+        "value": 28.0
+      },
+      {
+        "type": "type_armour/tp_titan.lua",
+        "value": 8.0
+      },
+      {
+        "type": "type_armour/tp_building_super.lua",
+        "value": 13.199999809265137
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 11.300000190734863
+      }
+    ],
+    "requirements": [],
+    "cost": {
+      "requisition": 100.0,
+      "power": 0.0
+    },
+    "build_time": 1.600000023841858,
+    "name_id": "$16027110",
+    "name": "Bio Acid Spore Mine"
+  },
+  {
+    "id": "weapon/tyranids_turret_mine_launcher.lua",
+    "source": "weapon/tyranids_turret_mine_launcher.rgd",
+    "editor_source": "weapon/tyranids_turret_mine_launcher.lua",
+    "melee_weapon": false,
+    "accuracy": 1.0,
+    "accuracy_reduction_when_moving": 1.0,
+    "reload_time": 5.0,
+    "max_range": 40.0,
+    "min_range": 5.0,
+    "setup_time": 0.0,
+    "can_attack_air_units": true,
+    "can_attack_ground_units": true,
+    "life_leech_damage": 0.0,
+    "max_damage": 235.0,
+    "min_damage": 185.0,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 0.0,
+    "morale_damage": 30.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 35.0
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 70.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 46.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 50.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 35.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 20.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 21.200000762939453
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 50.0
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 18.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 25.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 20.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 5.0
+      },
+      {
+        "type": "type_armour/tp_air_med.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_living_metal.lua",
+        "value": 5.0
+      },
+      {
+        "type": "type_armour/tp_titan.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_building_super.lua",
+        "value": 4.400000095367432
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 48.79999923706055
+      }
+    ],
+    "requirements": [],
+    "cost": {
+      "requisition": 0.0,
+      "power": 0.0
+    },
+    "build_time": 0.0,
+    "name_id": "$0",
+    "name": null
+  },
+  {
+    "id": "weapon/tyranids_turret_mine_launcher_bioacid.lua",
+    "source": "weapon/tyranids_turret_mine_launcher_bioacid.rgd",
+    "editor_source": "weapon/tyranids_turret_mine_launcher_bioacid.lua",
+    "melee_weapon": false,
+    "accuracy": 1.0,
+    "accuracy_reduction_when_moving": 1.0,
+    "reload_time": 5.0,
+    "max_range": 45.0,
+    "min_range": 0.0,
+    "setup_time": 0.0,
+    "can_attack_air_units": true,
+    "can_attack_ground_units": true,
+    "life_leech_damage": 0.0,
+    "max_damage": 765.0,
+    "min_damage": 545.0,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 10.0,
+    "morale_damage": 35.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 20.0
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 14.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 50.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 25.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 35.400001525878906
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 12.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 45.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 20.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 20.0
+      },
+      {
+        "type": "type_armour/tp_air_med.lua",
+        "value": 80.0
+      },
+      {
+        "type": "type_armour/tp_living_metal.lua",
+        "value": 19.0
+      },
+      {
+        "type": "type_armour/tp_titan.lua",
+        "value": 16.799999237060547
+      },
+      {
+        "type": "type_armour/tp_building_super.lua",
+        "value": 17.600000381469727
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 22.5
+      }
+    ],
+    "requirements": [],
+    "cost": {
+      "requisition": 0.0,
+      "power": 0.0
+    },
+    "build_time": 0.0,
+    "name_id": "$0",
+    "name": null
+  },
+  {
+    "id": "weapon/tyranids_turret_mine_launcher_bioacid_improved.lua",
+    "source": "weapon/tyranids_turret_mine_launcher_bioacid_improved.rgd",
+    "editor_source": "weapon/tyranids_turret_mine_launcher_bioacid_improved.lua",
+    "melee_weapon": false,
+    "accuracy": 0.800000011920929,
+    "accuracy_reduction_when_moving": 1.0,
+    "reload_time": 5.0,
+    "max_range": 70.0,
+    "min_range": 0.0,
+    "setup_time": 0.0,
+    "can_attack_air_units": true,
+    "can_attack_ground_units": true,
+    "life_leech_damage": 0.0,
+    "max_damage": 1300.0,
+    "min_damage": 900.0,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 10.0,
+    "morale_damage": 76.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 20.0
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 12.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 50.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 25.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 31.399999618530273
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 12.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 20.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_air_med.lua",
+        "value": 80.0
+      },
+      {
+        "type": "type_armour/tp_living_metal.lua",
+        "value": 16.799999237060547
+      },
+      {
+        "type": "type_armour/tp_titan.lua",
+        "value": 16.799999237060547
+      },
+      {
+        "type": "type_armour/tp_building_super.lua",
+        "value": 8.800000190734863
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 16.299999237060547
+      }
+    ],
+    "requirements": [],
+    "cost": {
+      "requisition": 0.0,
+      "power": 0.0
+    },
+    "build_time": 0.0,
+    "name_id": "$0",
+    "name": null
+  },
+  {
+    "id": "weapon/tyranids_turret_mine_launcher_improved_hierophant.lua",
+    "source": "weapon/tyranids_turret_mine_launcher_improved_hierophant.rgd",
+    "editor_source": "weapon/tyranids_turret_mine_launcher_improved_hierophant.lua",
+    "melee_weapon": false,
+    "accuracy": 0.800000011920929,
+    "accuracy_reduction_when_moving": 0.0,
+    "reload_time": 0.5,
+    "max_range": 50.0,
+    "min_range": 0.0,
+    "setup_time": 0.0,
+    "can_attack_air_units": true,
+    "can_attack_ground_units": true,
+    "max_damage": 470.0,
+    "min_damage": 245.0,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 0.0,
+    "morale_damage": 30.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 75.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 50.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 37.29999923706055
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 30.0
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 18.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 20.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_air_med.lua",
+        "value": 80.0
+      },
+      {
+        "type": "type_armour/tp_living_metal.lua",
+        "value": 28.0
+      },
+      {
+        "type": "type_armour/tp_titan.lua",
+        "value": 8.0
+      },
+      {
+        "type": "type_armour/tp_building_super.lua",
+        "value": 13.199999809265137
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 11.300000190734863
+      }
+    ],
+    "requirements": [],
+    "cost": {
+      "requisition": 600.0,
+      "power": 0.0
+    },
+    "build_time": 20.0,
+    "name_id": "Rapid Bioacid Mine Launchers (Back)",
+    "name": null
+  },
+  {
+    "id": "weapon/tyranids_turret_mine_launcher_pivot.lua",
+    "source": "weapon/tyranids_turret_mine_launcher_pivot.rgd",
+    "editor_source": "weapon/tyranids_turret_mine_launcher_pivot.lua",
+    "melee_weapon": false,
+    "accuracy": 1.0,
+    "accuracy_reduction_when_moving": 1.0,
+    "reload_time": 5.0,
+    "max_range": 70.0,
+    "min_range": 0.0,
+    "setup_time": 0.0,
+    "can_attack_air_units": true,
+    "can_attack_ground_units": true,
+    "life_leech_damage": 0.0,
+    "max_damage": 341.0,
+    "min_damage": 261.0,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 0.0,
+    "morale_damage": 35.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 35.0
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 70.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 46.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 50.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 35.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 20.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 21.200000762939453
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 50.0
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 18.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 25.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 20.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 5.0
+      },
+      {
+        "type": "type_armour/tp_air_med.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_living_metal.lua",
+        "value": 5.0
+      },
+      {
+        "type": "type_armour/tp_titan.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_building_super.lua",
+        "value": 4.400000095367432
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 48.79999923706055
+      }
+    ],
+    "requirements": [],
+    "cost": {
+      "requisition": 0.0,
+      "power": 0.0
+    },
+    "build_time": 0.0,
+    "name_id": "$0",
+    "name": null
+  },
+  {
+    "id": "weapon/tyranids_venom_canon_carnifex.lua",
+    "source": "weapon/tyranids_venom_canon_carnifex.rgd",
+    "editor_source": "weapon/tyranids_venom_canon_carnifex.lua",
+    "melee_weapon": false,
+    "accuracy": 1.0,
+    "accuracy_reduction_when_moving": 0.0,
+    "reload_time": 2.5,
+    "max_range": 30.0,
+    "min_range": 0.0,
+    "setup_time": 0.0,
+    "can_attack_air_units": true,
+    "can_attack_ground_units": true,
+    "life_leech_damage": 0.0,
+    "max_damage": 760.0,
+    "min_damage": 543.0,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 5.0,
+    "morale_damage": 60.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 25.0
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 35.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 28.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 30.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 20.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 25.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 36.599998474121094
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 22.0
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 12.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 19.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 12.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 5.0
+      },
+      {
+        "type": "type_armour/tp_air_med.lua",
+        "value": 66.69999694824219
+      },
+      {
+        "type": "type_armour/tp_living_metal.lua",
+        "value": 15.5
+      },
+      {
+        "type": "type_armour/tp_titan.lua",
+        "value": 16.200000762939453
+      },
+      {
+        "type": "type_armour/tp_building_super.lua",
+        "value": 4.400000095367432
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 28.0
+      }
+    ],
+    "requirements": [],
+    "cost": {
+      "requisition": 120.0,
+      "power": 0.0
+    },
+    "build_time": 7.0,
+    "name_id": "$16027030",
+    "name": "Venom Cannon"
+  },
+  {
+    "id": "weapon/tyranids_venom_canon_hierophant.lua",
+    "source": "weapon/tyranids_venom_canon_hierophant.rgd",
+    "editor_source": "weapon/tyranids_venom_canon_hierophant.lua",
+    "melee_weapon": false,
+    "accuracy": 1.0,
+    "accuracy_reduction_when_moving": 0.0,
+    "reload_time": 1.0,
+    "max_range": 50.0,
+    "min_range": 0.0,
+    "setup_time": 0.0,
+    "can_attack_air_units": true,
+    "can_attack_ground_units": true,
+    "life_leech_damage": 0.0,
+    "max_damage": 242.0,
+    "min_damage": 188.0,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 5.0,
+    "morale_damage": 35.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 30.0
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 35.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 30.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 35.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 35.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 70.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 40.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 42.0
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 25.0
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 18.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 30.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 20.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_air_med.lua",
+        "value": 77.0
+      },
+      {
+        "type": "type_armour/tp_living_metal.lua",
+        "value": 21.799999237060547
+      },
+      {
+        "type": "type_armour/tp_titan.lua",
+        "value": 19.200000762939453
+      },
+      {
+        "type": "type_armour/tp_building_super.lua",
+        "value": 8.800000190734863
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 33.79999923706055
+      }
+    ],
+    "requirements": [],
+    "cost": {
+      "requisition": 100.0,
+      "power": 0.0
+    },
+    "build_time": 8.0,
+    "name_id": "$16027030",
+    "name": "Venom Cannon"
+  },
+  {
+    "id": "weapon/tyranids_venom_canon_hivetyrant.lua",
+    "source": "weapon/tyranids_venom_canon_hivetyrant.rgd",
+    "editor_source": "weapon/tyranids_venom_canon_hivetyrant.lua",
+    "melee_weapon": false,
+    "accuracy": 0.75,
+    "accuracy_reduction_when_moving": 0.3499999940395355,
+    "reload_time": 0.4000000059604645,
+    "max_range": 40.0,
+    "min_range": 0.0,
+    "setup_time": 0.0,
+    "can_attack_air_units": true,
+    "can_attack_ground_units": true,
+    "life_leech_damage": 0.0,
+    "max_damage": 350.0,
+    "min_damage": 255.0,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 0.0,
+    "morale_damage": 25.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 25.0
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 35.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 28.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 30.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 20.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 80.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 55.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 44.0
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 22.0
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 18.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 35.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 20.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 5.0
+      },
+      {
+        "type": "type_armour/tp_air_med.lua",
+        "value": 66.69999694824219
+      },
+      {
+        "type": "type_armour/tp_living_metal.lua",
+        "value": 28.0
+      },
+      {
+        "type": "type_armour/tp_titan.lua",
+        "value": 16.200000762939453
+      },
+      {
+        "type": "type_armour/tp_building_super.lua",
+        "value": 4.400000095367432
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 32.0
+      }
+    ],
+    "requirements": [],
+    "cost": {
+      "requisition": 80.0,
+      "power": 0.0
+    },
+    "build_time": 15.0,
+    "name_id": "$16027030",
+    "name": "Venom Cannon"
+  },
+  {
+    "id": "weapon/tyranids_venom_canon_improved_hierophant.lua",
+    "source": "weapon/tyranids_venom_canon_improved_hierophant.rgd",
+    "editor_source": "weapon/tyranids_venom_canon_improved_hierophant.lua",
+    "melee_weapon": false,
+    "accuracy": 1.0,
+    "accuracy_reduction_when_moving": 0.0,
+    "reload_time": 1.0,
+    "max_range": 50.0,
+    "min_range": 0.0,
+    "setup_time": 0.0,
+    "can_attack_air_units": true,
+    "can_attack_ground_units": true,
+    "life_leech_damage": 0.0,
+    "max_damage": 495.0,
+    "min_damage": 347.0,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 5.0,
+    "morale_damage": 55.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 30.0
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 35.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 30.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 35.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 35.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 70.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 40.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 42.0
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 25.0
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 18.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 30.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 20.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_air_med.lua",
+        "value": 77.0
+      },
+      {
+        "type": "type_armour/tp_living_metal.lua",
+        "value": 21.799999237060547
+      },
+      {
+        "type": "type_armour/tp_titan.lua",
+        "value": 19.200000762939453
+      },
+      {
+        "type": "type_armour/tp_building_super.lua",
+        "value": 8.800000190734863
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 33.79999923706055
+      }
+    ],
+    "requirements": [],
+    "cost": {
+      "requisition": 200.0,
+      "power": 0.0
+    },
+    "build_time": 8.0,
+    "name_id": "Venom Cannon (Right)",
+    "name": null
+  },
+  {
+    "id": "weapon/tyranids_venom_canon_improved_left_hierophant.lua",
+    "source": "weapon/tyranids_venom_canon_improved_left_hierophant.rgd",
+    "editor_source": "weapon/tyranids_venom_canon_improved_left_hierophant.lua",
+    "melee_weapon": false,
+    "accuracy": 1.0,
+    "accuracy_reduction_when_moving": 0.0,
+    "reload_time": 1.0,
+    "max_range": 50.0,
+    "min_range": 0.0,
+    "setup_time": 0.0,
+    "can_attack_air_units": true,
+    "can_attack_ground_units": true,
+    "life_leech_damage": 0.0,
+    "max_damage": 495.0,
+    "min_damage": 347.0,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 5.0,
+    "morale_damage": 55.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 30.0
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 35.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 30.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 35.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 35.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 70.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 40.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 42.0
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 25.0
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 18.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 30.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 20.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_air_med.lua",
+        "value": 77.0
+      },
+      {
+        "type": "type_armour/tp_living_metal.lua",
+        "value": 21.799999237060547
+      },
+      {
+        "type": "type_armour/tp_titan.lua",
+        "value": 19.200000762939453
+      },
+      {
+        "type": "type_armour/tp_building_super.lua",
+        "value": 8.800000190734863
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 33.79999923706055
+      }
+    ],
+    "requirements": [],
+    "cost": {
+      "requisition": 200.0,
+      "power": 0.0
+    },
+    "build_time": 8.0,
+    "name_id": "Venom Cannon (Left)",
+    "name": null
+  },
+  {
+    "id": "weapon/tyranids_venom_canon_khazi_carnifex.lua",
+    "source": "weapon/tyranids_venom_canon_khazi_carnifex.rgd",
+    "editor_source": "weapon/tyranids_venom_canon_khazi_carnifex.lua",
+    "melee_weapon": false,
+    "accuracy": 0.800000011920929,
+    "accuracy_reduction_when_moving": 0.550000011920929,
+    "reload_time": 2.5,
+    "max_range": 30.0,
+    "min_range": 0.0,
+    "setup_time": 0.0,
+    "can_attack_air_units": true,
+    "can_attack_ground_units": true,
+    "life_leech_damage": 0.0,
+    "max_damage": 665.0,
+    "min_damage": 500.0,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 5.0,
+    "morale_damage": 25.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 25.0
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 35.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 28.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 30.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 20.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 25.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 35.70000076293945
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 22.0
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 8.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 19.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 6.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 5.0
+      },
+      {
+        "type": "type_armour/tp_air_med.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_living_metal.lua",
+        "value": 15.5
+      },
+      {
+        "type": "type_armour/tp_titan.lua",
+        "value": 16.200000762939453
+      },
+      {
+        "type": "type_armour/tp_building_super.lua",
+        "value": 4.400000095367432
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 28.0
+      }
+    ],
+    "requirements": [
+      {
+        "slot": "required_2",
+        "kind": "requirements/global_required_addon.lua",
+        "global_addon_name": "addons/tyranids_hq_addon_1.lua",
+        "is_display_requirement": false
+      },
+      {
+        "slot": "required_3",
+        "kind": "requirements/required_structure.lua",
+        "structure_name": "ebps/races/tyranids/structures/tyranids_biomorph_hive.lua",
+        "is_display_requirement": false
+      }
+    ],
+    "cost": {
+      "requisition": 80.0,
+      "power": 0.0
+    },
+    "build_time": 4.0,
+    "name_id": "$16027030",
+    "name": "Venom Cannon"
+  },
+  {
+    "id": "weapon/tyranids_venom_canon_uberfex.lua",
+    "source": "weapon/tyranids_venom_canon_uberfex.rgd",
+    "editor_source": "weapon/tyranids_venom_canon_uberfex.lua",
+    "melee_weapon": false,
+    "accuracy": 0.800000011920929,
+    "accuracy_reduction_when_moving": 0.0,
+    "reload_time": 1.5,
+    "max_range": 45.0,
+    "min_range": 0.0,
+    "setup_time": 0.0,
+    "can_attack_air_units": true,
+    "can_attack_ground_units": true,
+    "life_leech_damage": 0.0,
+    "max_damage": 1300.0,
+    "min_damage": 1100.0,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 5.0,
+    "morale_damage": 67.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 37.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 40.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 40.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 75.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 55.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 41.099998474121094
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 40.0
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 5.0
+      },
+      {
+        "type": "type_armour/tp_air_med.lua",
+        "value": 80.0
+      },
+      {
+        "type": "type_armour/tp_living_metal.lua",
+        "value": 32.0
+      },
+      {
+        "type": "type_armour/tp_titan.lua",
+        "value": 30.0
+      },
+      {
+        "type": "type_armour/tp_building_super.lua",
+        "value": 4.400000095367432
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 41.29999923706055
+      }
+    ],
+    "requirements": [],
+    "cost": {
+      "requisition": 120.0,
+      "power": 0.0
+    },
+    "build_time": 10.0,
+    "name_id": "$16027030",
+    "name": "Venom Cannon"
+  },
+  {
+    "id": "weapon/tyranids_venom_canon_warrior.lua",
+    "source": "weapon/tyranids_venom_canon_warrior.rgd",
+    "editor_source": "weapon/tyranids_venom_canon_warrior.lua",
+    "melee_weapon": false,
+    "accuracy": 0.800000011920929,
+    "accuracy_reduction_when_moving": 0.30000001192092896,
+    "reload_time": 1.5,
+    "max_range": 40.0,
+    "min_range": 0.0,
+    "setup_time": 0.0,
+    "can_attack_air_units": true,
+    "can_attack_ground_units": true,
+    "life_leech_damage": 0.0,
+    "max_damage": 210.0,
+    "min_damage": 185.0,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 5.0,
+    "morale_damage": 15.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 14.0
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 14.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 14.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 14.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 12.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 40.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 37.5
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 20.799999237060547
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 22.0
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 7.5
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 35.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 18.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 5.0
+      },
+      {
+        "type": "type_armour/tp_air_med.lua",
+        "value": 30.0
+      },
+      {
+        "type": "type_armour/tp_living_metal.lua",
+        "value": 17.700000762939453
+      },
+      {
+        "type": "type_armour/tp_titan.lua",
+        "value": 30.0
+      },
+      {
+        "type": "type_armour/tp_building_super.lua",
+        "value": 4.400000095367432
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 19.299999237060547
+      }
+    ],
+    "requirements": [
+      {
+        "slot": "required_2",
+        "kind": "requirements/global_required_addon.lua",
+        "global_addon_name": "addons/tyranids_hq_addon_1.lua",
+        "is_display_requirement": false
+      },
+      {
+        "slot": "required_3",
+        "kind": "requirements/required_structure.lua",
+        "structure_name": "ebps/races/tyranids/structures/tyranids_biomorph_hive.lua",
+        "is_display_requirement": false
+      }
+    ],
+    "cost": {
+      "requisition": 50.0,
+      "power": 0.0
+    },
+    "build_time": 4.0,
+    "name_id": "$16027030",
+    "name": "Venom Cannon"
+  },
+  {
+    "id": "weapon/tyranids_wargear_broodlord_massive_rending_claws.lua",
+    "source": "weapon/tyranids_wargear_broodlord_massive_rending_claws.rgd",
+    "editor_source": "weapon/tyranids_wargear_broodlord_massive_rending_claws.lua",
+    "melee_weapon": true,
+    "accuracy": 1.0,
+    "accuracy_reduction_when_moving": 0.0,
+    "reload_time": 1.0,
+    "setup_time": 0.0,
+    "life_leech_damage": 0.0,
+    "max_damage": 750.0,
+    "min_damage": 590.0,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 0.0,
+    "morale_damage": 80.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 80.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 67.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 75.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 65.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 40.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 25.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 45.599998474121094
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 35.0
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 32.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 50.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 30.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 20.0
+      },
+      {
+        "type": "type_armour/tp_armour.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_living_metal.lua",
+        "value": 18.200000762939453
+      },
+      {
+        "type": "type_armour/tp_titan.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_building_super.lua",
+        "value": 17.600000381469727
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 70.0
+      }
+    ],
+    "requirements": [
+      {
+        "slot": "required_1",
+        "kind": "requirements/global_required_addon.lua",
+        "global_addon_name": "addons/tyranids_hq_addon_2.lua",
+        "is_display_requirement": false
+      }
+    ],
+    "cost": {
+      "requisition": 0.0,
+      "power": 0.0
+    },
+    "build_time": 0.0,
+    "name_id": "$0",
+    "name": null
+  },
+  {
+    "id": "weapon/tyranids_wargear_broodlord_scything_talons.lua",
+    "source": "weapon/tyranids_wargear_broodlord_scything_talons.rgd",
+    "editor_source": "weapon/tyranids_wargear_broodlord_scything_talons.lua",
+    "melee_weapon": true,
+    "accuracy": 1.0,
+    "accuracy_reduction_when_moving": 0.0,
+    "reload_time": 1.0,
+    "setup_time": 0.0,
+    "life_leech_damage": 0.0,
+    "max_damage": 576.0,
+    "min_damage": 471.6000061035156,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 0.0,
+    "morale_damage": 55.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 80.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 67.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 75.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 65.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 55.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 30.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 39.70000076293945
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 30.0
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 32.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 40.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 20.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_armour.lua",
+        "value": 0.0
+      },
+      {
+        "type": "type_armour/tp_living_metal.lua",
+        "value": 11.0
+      },
+      {
+        "type": "type_armour/tp_titan.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_building_super.lua",
+        "value": 8.800000190734863
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 67.5
+      }
+    ],
+    "requirements": [],
+    "cost": {
+      "requisition": 0.0,
+      "power": 0.0
+    },
+    "build_time": 0.0,
+    "name_id": "$0",
+    "name": null
+  },
+  {
+    "id": "weapon/tyranids_zoanthropes_blast.lua",
+    "source": "weapon/tyranids_zoanthropes_blast.rgd",
+    "editor_source": "weapon/tyranids_zoanthropes_blast.lua",
+    "melee_weapon": false,
+    "accuracy": 1.0,
+    "accuracy_reduction_when_moving": 0.0,
+    "reload_time": 6.0,
+    "max_range": 65.0,
+    "min_range": 5.0,
+    "setup_time": 0.0,
+    "can_attack_air_units": true,
+    "can_attack_ground_units": true,
+    "life_leech_damage": 0.0,
+    "max_damage": 600.0,
+    "min_damage": 480.0,
+    "min_damage_value": 0.6000000238418579,
+    "armour_piercing": 10.0,
+    "morale_damage": 15.0,
+    "damage_reduction_when_moving": 0.0,
+    "armour_piercing_types": [
+      {
+        "type": "type_armour/tp_infantry_low.lua",
+        "value": 25.0
+      },
+      {
+        "type": "type_armour/tp_infantry_med.lua",
+        "value": 40.0
+      },
+      {
+        "type": "type_armour/tp_infantry_high.lua",
+        "value": 35.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_med.lua",
+        "value": 40.0
+      },
+      {
+        "type": "type_armour/tp_infantry_heavy_high.lua",
+        "value": 30.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_low.lua",
+        "value": 60.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_med.lua",
+        "value": 50.0
+      },
+      {
+        "type": "type_armour/tp_vehicle_high.lua",
+        "value": 25.0
+      },
+      {
+        "type": "type_armour/tp_monster_med.lua",
+        "value": 36.599998474121094
+      },
+      {
+        "type": "type_armour/tp_monster_high.lua",
+        "value": 25.0
+      },
+      {
+        "type": "type_armour/tp_commander.lua",
+        "value": 12.0
+      },
+      {
+        "type": "type_armour/tp_building_low.lua",
+        "value": 20.0
+      },
+      {
+        "type": "type_armour/tp_building_med.lua",
+        "value": 15.0
+      },
+      {
+        "type": "type_armour/tp_building_high.lua",
+        "value": 10.0
+      },
+      {
+        "type": "type_armour/tp_air_med.lua",
+        "value": 40.0
+      },
+      {
+        "type": "type_armour/tp_living_metal.lua",
+        "value": 16.799999237060547
+      },
+      {
+        "type": "type_armour/tp_titan.lua",
+        "value": 16.799999237060547
+      },
+      {
+        "type": "type_armour/tp_building_super.lua",
+        "value": 8.800000190734863
+      },
+      {
+        "type": "type_armour/tp_daemon_low.lua",
+        "value": 33.79999923706055
+      }
+    ],
+    "requirements": [],
+    "cost": {
+      "requisition": 0.0,
+      "power": 0.0
+    },
+    "build_time": 0.0,
+    "name_id": "$16027050",
+    "name": "Warp Blast"
+  }
+]

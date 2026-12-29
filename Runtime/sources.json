@@ -1,0 +1,32 @@
+{
+  "plugin": {
+    "Catalog.cs": "e79a881cc3e4d22c273115ae42cd4ece4b53c1b476171e5162a1993d53d953d3",
+    "Plugin.cs": "dd0a4945ccfa045b467152b9e8968b60bdd18dbd7a67ae08a5dac8ed2adaf2ba",
+    "Body.cs": "7881ea2b893731916a73ae78de3a30830d7d2f2a693529d3b904d60db320b81f",
+    "Controller.cs": "2a8df67ecd22105eb266074c74900189650f92d1efd04e5b7c2266282e71d51d",
+    "March.cs": "d587bbe12461b9b5313ef94df14f16d0accd824f782f8ead2e0c2ed0f116638d",
+    "Bank.cs": "e093bc1b539adaffe2a32eebf2b8a1ebccf119e61b965d1ac2fbda467d1547b6",
+    "Proof.cs": "6af5293746b5ea02c5d2737e2b82b95b6d8896a8e431519a416f5645a4199fb7",
+    "Armament.cs": "4e6ed341d4f2d35edebff5940fa2aa7a9d9c9c98789b11bfe30256f595a94373",
+    "DrawSet.cs": "22d45f43b78037c7f66a16042b5493b7f3eae2aa1fa52feda8618f321e76b3b4"
+  },
+  "check": {
+    "Catalog.cs": "e79a881cc3e4d22c273115ae42cd4ece4b53c1b476171e5162a1993d53d953d3",
+    "Controller.cs": "2a8df67ecd22105eb266074c74900189650f92d1efd04e5b7c2266282e71d51d",
+    "MotionTrial.cs": "510d074792fb7bd1a47a5ea4cd9b05f719e4a775849a4acb1916ccbb4f8f67d0",
+    "CheckMarch.cs": "c129838c8fe2b8c8ecda32092825e6ae53cce48ab85a07cc8bbdff2e12b33d3a",
+    "March.cs": "d587bbe12461b9b5313ef94df14f16d0accd824f782f8ead2e0c2ed0f116638d",
+    "Bank.cs": "e093bc1b539adaffe2a32eebf2b8a1ebccf119e61b965d1ac2fbda467d1547b6",
+    "Proof.cs": "6af5293746b5ea02c5d2737e2b82b95b6d8896a8e431519a416f5645a4199fb7",
+    "Armament.cs": "4e6ed341d4f2d35edebff5940fa2aa7a9d9c9c98789b11bfe30256f595a94373",
+    "SurfaceTrial.cs": "c903dc8e640c3839a9d8d1cf33e4125e2b24f836bcfb15539dd7ab4cff133d2c"
+  },
+  "core": [
+    "BepInEx.Core",
+    "BepInEx.Unity.IL2CPP",
+    "0Harmony",
+    "Il2CppInterop.Runtime",
+    "Il2CppInterop.Common"
+  ],
+  "kit": "b2aaf7a11f69d9267a2a1e11303d0e45e8dea6596aba7b1dc4a95a26f6af00d0"
+}

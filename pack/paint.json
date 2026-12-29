@@ -1,0 +1,443 @@
+{
+  "materials": [
+    {
+      "unit": "unit_tyr_ripperswarm",
+      "avatar": "nec_scarabs_standardAvatar",
+      "skin": "infantry/RipperSwarm/nec_scarabs_standardAvatar.mkskin",
+      "materials": [
+        {
+          "albedo": "infantry/RipperSwarm/Paint.png",
+          "baseColorScale": 1.0,
+          "alphaCutoff": 0.5
+        }
+      ]
+    },
+    {
+      "unit": "unit_tyr_spinegaunt",
+      "avatar": "imp_guardsman_lasgun_AAvatar",
+      "skin": "infantry/Spinegaunt/imp_guardsman_lasgun_AAvatar.mkskin",
+      "materials": [
+        {
+          "albedo": "infantry/Spinegaunt/Paint.png",
+          "baseColorScale": 1.0
+        }
+      ]
+    },
+    {
+      "unit": "unit_tyr_spinegaunt",
+      "avatar": "imp_guardsman_lasgun_BAvatar",
+      "skin": "infantry/Spinegaunt/imp_guardsman_lasgun_BAvatar.mkskin",
+      "materials": [
+        {
+          "albedo": "infantry/Spinegaunt/Paint.png",
+          "baseColorScale": 1.0
+        }
+      ]
+    },
+    {
+      "unit": "unit_tyr_spinegaunt",
+      "avatar": "imp_guardsmansgt_lasgun_AAvatar",
+      "skin": "infantry/Spinegaunt/imp_guardsmansgt_lasgun_AAvatar.mkskin",
+      "materials": [
+        {
+          "albedo": "infantry/Spinegaunt/Paint.png",
+          "baseColorScale": 1.0
+        }
+      ]
+    },
+    {
+      "unit": "unit_tyr_spinegaunt",
+      "avatar": "imp_guardsmansgt_lasgun_BAvatar",
+      "skin": "infantry/Spinegaunt/imp_guardsmansgt_lasgun_BAvatar.mkskin",
+      "materials": [
+        {
+          "albedo": "infantry/Spinegaunt/Paint.png",
+          "baseColorScale": 1.0
+        }
+      ]
+    },
+    {
+      "unit": "unit_tyr_termagant",
+      "avatar": "imp_guardsman_lasgun_AAvatar",
+      "skin": "infantry/TermagantUA/imp_guardsman_lasgun_AAvatar.mkskin",
+      "materials": [
+        {
+          "albedo": "infantry/TermagantUA/Paint.png",
+          "baseColorScale": 1.0
+        }
+      ]
+    },
+    {
+      "unit": "unit_tyr_termagant",
+      "avatar": "imp_guardsman_lasgun_BAvatar",
+      "skin": "infantry/TermagantUA/imp_guardsman_lasgun_BAvatar.mkskin",
+      "materials": [
+        {
+          "albedo": "infantry/TermagantUA/Paint.png",
+          "baseColorScale": 1.0
+        }
+      ]
+    },
+    {
+      "unit": "unit_tyr_termagant",
+      "avatar": "imp_guardsmansgt_lasgun_AAvatar",
+      "skin": "infantry/TermagantUA/imp_guardsmansgt_lasgun_AAvatar.mkskin",
+      "materials": [
+        {
+          "albedo": "infantry/TermagantUA/Paint.png",
+          "baseColorScale": 1.0
+        }
+      ]
+    },
+    {
+      "unit": "unit_tyr_termagant",
+      "avatar": "imp_guardsmansgt_lasgun_BAvatar",
+      "skin": "infantry/TermagantUA/imp_guardsmansgt_lasgun_BAvatar.mkskin",
+      "materials": [
+        {
+          "albedo": "infantry/TermagantUA/Paint.png",
+          "baseColorScale": 1.0
+        }
+      ]
+    },
+    {
+      "unit": "unit_tyr_hormagaunt",
+      "avatar": "adm_sicarian_bladesAvatar",
+      "skin": "infantry/HormagauntUA/adm_sicarian_bladesAvatar.mkskin",
+      "materials": [
+        {
+          "albedo": "infantry/HormagauntUA/Paint.png",
+          "baseColorScale": 1.0
+        }
+      ]
+    },
+    {
+      "unit": "unit_tyr_hormagaunt",
+      "avatar": "adm_sicarianalpha_clawAvatar",
+      "skin": "infantry/HormagauntUA/adm_sicarianalpha_clawAvatar.mkskin",
+      "materials": [
+        {
+          "albedo": "infantry/HormagauntUA/Paint.png",
+          "baseColorScale": 1.0
+        }
+      ]
+    },
+    {
+      "unit": "unit_tyr_vectori_broodlord",
+      "avatar": "adm_sicarian_bladesAvatar",
+      "skin": "infantry/BroodlordCommander/adm_sicarian_bladesAvatar.mkskin",
+      "materials": [
+        {
+          "albedo": "infantry/BroodlordCommander/Paint.png",
+          "baseColorScale": 1.0,
+          "alphaCutoff": 0.5
+        }
+      ]
+    },
+    {
+      "unit": "unit_tyr_vectori_broodlord",
+      "avatar": "adm_sicarianalpha_clawAvatar",
+      "skin": "infantry/BroodlordCommander/adm_sicarianalpha_clawAvatar.mkskin",
+      "materials": [
+        {
+          "albedo": "infantry/BroodlordCommander/Paint.png",
+          "baseColorScale": 1.0,
+          "alphaCutoff": 0.5
+        }
+      ]
+    },
+    {
+      "unit": "unit_tyr_spore_cluster",
+      "avatar": "nec_scarabs_standardAvatar",
+      "skin": "infantry/SporeCluster/nec_scarabs_standardAvatar.mkskin",
+      "materials": [
+        {
+          "albedo": "infantry/SporeCluster/Paint.png",
+          "baseColorScale": 1.0
+        }
+      ]
+    },
+    {
+      "unit": "unit_tyr_warrior",
+      "avatar": "adm_sicarian_bladesAvatar",
+      "skin": "infantry/Warrior/adm_sicarian_bladesAvatar.mkskin",
+      "materials": [
+        {
+          "albedo": "infantry/Warrior/Paint.png",
+          "baseColorScale": 1.0
+        }
+      ]
+    },
+    {
+      "unit": "unit_tyr_warrior",
+      "avatar": "adm_sicarianalpha_clawAvatar",
+      "skin": "infantry/Warrior/adm_sicarianalpha_clawAvatar.mkskin",
+      "materials": [
+        {
+          "albedo": "infantry/Warrior/Paint.png",
+          "baseColorScale": 1.0
+        }
+      ]
+    },
+    {
+      "unit": "unit_tyr_carnifex",
+      "avatar": "adm_sicarian_bladesAvatar",
+      "skin": "infantry/Carnifex/adm_sicarian_bladesAvatar.mkskin",
+      "materials": [
+        {
+          "albedo": "infantry/Carnifex/Paint.png",
+          "baseColorScale": 1.0
+        }
+      ]
+    },
+    {
+      "unit": "unit_tyr_carnifex",
+      "avatar": "adm_sicarianalpha_clawAvatar",
+      "skin": "infantry/Carnifex/adm_sicarianalpha_clawAvatar.mkskin",
+      "materials": [
+        {
+          "albedo": "infantry/Carnifex/Paint.png",
+          "baseColorScale": 1.0
+        }
+      ]
+    },
+    {
+      "unit": "unit_tyr_genestealers",
+      "avatar": "adm_sicarian_bladesAvatar",
+      "skin": "infantry/Genestealer/adm_sicarian_bladesAvatar.mkskin",
+      "materials": [
+        {
+          "albedo": "infantry/Genestealer/Paint.png",
+          "baseColorScale": 1.0
+        }
+      ]
+    },
+    {
+      "unit": "unit_tyr_genestealers",
+      "avatar": "adm_sicarianalpha_clawAvatar",
+      "skin": "infantry/Genestealer/adm_sicarianalpha_clawAvatar.mkskin",
+      "materials": [
+        {
+          "albedo": "infantry/Genestealer/Paint.png",
+          "baseColorScale": 1.0
+        }
+      ]
+    },
+    {
+      "unit": "unit_tyr_lictor",
+      "avatar": "adm_sicarian_bladesAvatar",
+      "skin": "infantry/Lictor/adm_sicarian_bladesAvatar.mkskin",
+      "materials": [
+        {
+          "albedo": "infantry/Lictor/Paint.png",
+          "baseColorScale": 1.0
+        }
+      ]
+    },
+    {
+      "unit": "unit_tyr_lictor",
+      "avatar": "adm_sicarianalpha_clawAvatar",
+      "skin": "infantry/Lictor/adm_sicarianalpha_clawAvatar.mkskin",
+      "materials": [
+        {
+          "albedo": "infantry/Lictor/Paint.png",
+          "baseColorScale": 1.0
+        }
+      ]
+    },
+    {
+      "unit": "unit_tyr_hive_tyrant",
+      "avatar": "adm_sicarian_bladesAvatar",
+      "skin": "infantry/HiveTyrant/adm_sicarian_bladesAvatar.mkskin",
+      "materials": [
+        {
+          "albedo": "infantry/HiveTyrant/Paint.png",
+          "baseColorScale": 1.0
+        }
+      ]
+    },
+    {
+      "unit": "unit_tyr_hive_tyrant",
+      "avatar": "adm_sicarianalpha_clawAvatar",
+      "skin": "infantry/HiveTyrant/adm_sicarianalpha_clawAvatar.mkskin",
+      "materials": [
+        {
+          "albedo": "infantry/HiveTyrant/Paint.png",
+          "baseColorScale": 1.0
+        }
+      ]
+    },
+    {
+      "unit": "unit_tyr_tyrant_guard",
+      "avatar": "adm_sicarian_bladesAvatar",
+      "skin": "infantry/TyrantGuard/adm_sicarian_bladesAvatar.mkskin",
+      "materials": [
+        {
+          "albedo": "infantry/TyrantGuard/Paint.png",
+          "baseColorScale": 1.0,
+          "alphaCutoff": 0.5
+        }
+      ]
+    },
+    {
+      "unit": "unit_tyr_tyrant_guard",
+      "avatar": "adm_sicarianalpha_clawAvatar",
+      "skin": "infantry/TyrantGuard/adm_sicarianalpha_clawAvatar.mkskin",
+      "materials": [
+        {
+          "albedo": "infantry/TyrantGuard/Paint.png",
+          "baseColorScale": 1.0,
+          "alphaCutoff": 0.5
+        }
+      ]
+    },
+    {
+      "unit": "unit_tyr_ravener",
+      "avatar": "adm_sicarian_bladesAvatar",
+      "skin": "infantry/Ravener/adm_sicarian_bladesAvatar.mkskin",
+      "materials": [
+        {
+          "albedo": "infantry/Ravener/Paint.png",
+          "baseColorScale": 1.0
+        }
+      ]
+    },
+    {
+      "unit": "unit_tyr_ravener",
+      "avatar": "adm_sicarianalpha_clawAvatar",
+      "skin": "infantry/Ravener/adm_sicarianalpha_clawAvatar.mkskin",
+      "materials": [
+        {
+          "albedo": "infantry/Ravener/Paint.png",
+          "baseColorScale": 1.0
+        }
+      ]
+    },
+    {
+      "unit": "unit_tyr_zoanthropes",
+      "avatar": "imp_guardsman_lasgun_AAvatar",
+      "skin": "infantry/Zoanthrope/imp_guardsman_lasgun_AAvatar.mkskin",
+      "materials": [
+        {
+          "albedo": "infantry/Zoanthrope/Paint.png",
+          "baseColorScale": 1.0
+        }
+      ]
+    },
+    {
+      "unit": "unit_tyr_zoanthropes",
+      "avatar": "imp_guardsman_lasgun_BAvatar",
+      "skin": "infantry/Zoanthrope/imp_guardsman_lasgun_BAvatar.mkskin",
+      "materials": [
+        {
+          "albedo": "infantry/Zoanthrope/Paint.png",
+          "baseColorScale": 1.0
+        }
+      ]
+    },
+    {
+      "unit": "unit_tyr_zoanthropes",
+      "avatar": "imp_guardsmansgt_lasgun_AAvatar",
+      "skin": "infantry/Zoanthrope/imp_guardsmansgt_lasgun_AAvatar.mkskin",
+      "materials": [
+        {
+          "albedo": "infantry/Zoanthrope/Paint.png",
+          "baseColorScale": 1.0
+        }
+      ]
+    },
+    {
+      "unit": "unit_tyr_zoanthropes",
+      "avatar": "imp_guardsmansgt_lasgun_BAvatar",
+      "skin": "infantry/Zoanthrope/imp_guardsmansgt_lasgun_BAvatar.mkskin",
+      "materials": [
+        {
+          "albedo": "infantry/Zoanthrope/Paint.png",
+          "baseColorScale": 1.0
+        }
+      ]
+    }
+  ],
+  "appearance": [
+    {
+      "op": "setUnitAppearance",
+      "unit": "unit_tyr_ripperswarm",
+      "portrait": "portraits/unit_tyr_ripperswarm.png"
+    },
+    {
+      "op": "setUnitAppearance",
+      "unit": "unit_tyr_spinegaunt",
+      "portrait": "portraits/unit_tyr_spinegaunt.png"
+    },
+    {
+      "op": "setUnitAppearance",
+      "unit": "unit_tyr_termagant",
+      "portrait": "portraits/unit_tyr_termagant.png"
+    },
+    {
+      "op": "setUnitAppearance",
+      "unit": "unit_tyr_hormagaunt",
+      "portrait": "portraits/unit_tyr_hormagaunt.png"
+    },
+    {
+      "op": "setUnitAppearance",
+      "unit": "bdg_tyr_hq_s1",
+      "portrait": "portraits/bdg_tyr_hq_s1.png"
+    },
+    {
+      "op": "setUnitAppearance",
+      "unit": "bdg_tyr_gaunt_hive_s1",
+      "portrait": "portraits/bdg_tyr_gaunt_hive_s1.png"
+    },
+    {
+      "op": "setUnitAppearance",
+      "unit": "unit_tyr_vectori_broodlord",
+      "portrait": "portraits/unit_tyr_vectori_broodlord.png"
+    },
+    {
+      "op": "setUnitAppearance",
+      "unit": "unit_tyr_spore_cluster",
+      "portrait": "portraits/unit_tyr_spore_cluster.png"
+    },
+    {
+      "op": "setUnitAppearance",
+      "unit": "unit_tyr_warrior",
+      "portrait": "portraits/unit_tyr_warrior.png"
+    },
+    {
+      "op": "setUnitAppearance",
+      "unit": "unit_tyr_carnifex",
+      "portrait": "portraits/unit_tyr_carnifex.png"
+    },
+    {
+      "op": "setUnitAppearance",
+      "unit": "unit_tyr_genestealers",
+      "portrait": "portraits/unit_tyr_genestealers.png"
+    },
+    {
+      "op": "setUnitAppearance",
+      "unit": "unit_tyr_lictor",
+      "portrait": "portraits/unit_tyr_lictor.png"
+    },
+    {
+      "op": "setUnitAppearance",
+      "unit": "unit_tyr_hive_tyrant",
+      "portrait": "portraits/unit_tyr_hive_tyrant.png"
+    },
+    {
+      "op": "setUnitAppearance",
+      "unit": "unit_tyr_tyrant_guard",
+      "portrait": "portraits/unit_tyr_tyrant_guard.png"
+    },
+    {
+      "op": "setUnitAppearance",
+      "unit": "unit_tyr_ravener",
+      "portrait": "portraits/unit_tyr_ravener.png"
+    },
+    {
+      "op": "setUnitAppearance",
+      "unit": "unit_tyr_zoanthropes",
+      "portrait": "portraits/unit_tyr_zoanthropes.png"
+    }
+  ]
+}

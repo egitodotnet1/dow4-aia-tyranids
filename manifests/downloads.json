@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "repo": "dow4-aia-tyranids",
+  "tag": "v0.1.0-council.6",
+  "files": [
+    {
+      "name": "AIA-Tyranids-Workshop-0.1.0-council.6.zip",
+      "description": "Tyranids models, animation, textures, source, build guide, roster and offline gallery",
+      "url": "https://github.com/egitodotnet1/dow4-aia-tyranids/releases/download/v0.1.0-council.6/AIA-Tyranids-Workshop-0.1.0-council.6.zip",
+      "bytes": 123123414,
+      "sha256": "b4b740cafc5dff0589bb38dcd583033b94e7e6c19b83611a33e269838e0cf40f",
+      "members": 242,
+      "unpackedBytes": 201157948
+    },
+    {
+      "name": "AIA-Council-0.1.0-council.6.zip",
+      "description": "Both factions and one C# renderer for an offline test profile",
+      "url": "https://github.com/egitodotnet1/dow4-aia-tyranids/releases/download/v0.1.0-council.6/AIA-Council-0.1.0-council.6.zip",
+      "bytes": 51545002,
+      "sha256": "5e8ddcfb030abc91c898be320efdf5475c5ea3140f7e84d508d469d8949b386a",
+      "members": 208,
+      "unpackedBytes": 144093996
+    }
+  ]
+}
